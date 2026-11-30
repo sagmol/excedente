@@ -739,6 +739,1158 @@
    "dato": "dato"
   }
  ],
+ "subsidiarias": [
+  {
+   "n": "Aero Taxis Metropolitanos SA de CV",
+   "act": "Taxi aéreo; Totalplay le paga por vuelos",
+   "c": "interno",
+   "rama": "Grupo Elektra",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Elektra informe anual 2025, partes relacionadas (taxi aéreo)"
+  },
+  {
+   "n": "Afore Azteca SA de CV",
+   "act": "Administradora de fondos de pensiones",
+   "c": "dinerario",
+   "rama": "Grupo Elektra",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Elektra informe anual 2025 p.78 y p.154-155 (subsidiarias importantes)"
+  },
+  {
+   "n": "Banco Azteca Panama Sa",
+   "act": "Banco",
+   "c": "dinerario",
+   "rama": "Grupo Elektra",
+   "p": "Panama",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Elektra informe anual 2025 p.78 y p.154-155 (subsidiarias importantes)"
+  },
+  {
+   "n": "Banco Azteca SA Institucion de Banca Multiple",
+   "act": "Banco Azteca México",
+   "c": "dinerario",
+   "rama": "Grupo Elektra",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Elektra informe anual 2025 p.78 y p.154-155 (subsidiarias importantes)"
+  },
+  {
+   "n": "Banco Azteca de Guatemala S A",
+   "act": "Banco",
+   "c": "dinerario",
+   "rama": "Grupo Elektra",
+   "p": "Guatemala",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Elektra informe anual 2025 p.78 y p.154-155 (subsidiarias importantes)"
+  },
+  {
+   "n": "Banco Azteca de Honduras SA",
+   "act": "Banco",
+   "c": "dinerario",
+   "rama": "Grupo Elektra",
+   "p": "Honduras",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Elektra informe anual 2025 p.78 y p.154-155 (subsidiarias importantes)"
+  },
+  {
+   "n": "Blockbuster de Mexico SA de CV",
+   "act": "Renta de películas; tiendas convertidas a The B-Store",
+   "c": "mercantil",
+   "rama": "Grupo Elektra",
+   "p": "Mexico",
+   "e": "convertida",
+   "conf": "alta",
+   "ev": "Elektra informe anual 2016 p.29, cronología"
+  },
+  {
+   "n": "Comercializadora De Motocicletas De Calidad SA de CV",
+   "act": "Italika: comercializadora de motocicletas (Refinitiv la pone como fabricante)",
+   "c": "mercantil",
+   "rama": "Grupo Elektra",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Elektra informe anual 2025 p.78 y p.154-155 (subsidiarias importantes)"
+  },
+  {
+   "n": "Compania Operadora De Teatros SA de CV",
+   "act": "COTSA: adquirida en 1999 (90%); en 2005 su actividad es arrendamiento de inmuebles",
+   "c": "interno",
+   "rama": "Grupo Elektra",
+   "p": "Mexico",
+   "e": "vigente?",
+   "conf": "alta",
+   "ev": "Elektra informe anual 2002 (adquisición) y 2005 (tabla de subsidiarias)"
+  },
+  {
+   "n": "Comunicaciones Avanzadas SA de CV",
+   "act": "CASA: controladora privada de TV Azteca; Elektra tiene acciones sin voto",
+   "c": "sin control",
+   "rama": "Grupo Elektra",
+   "p": "Mexico",
+   "e": "asociada",
+   "conf": "alta",
+   "ev": "Elektra informe anual 2016-2025; TV Azteca informe anual 2022 p.78"
+  },
+  {
+   "n": "Deler Consultoria SA",
+   "act": "Antes Banco Azteca do Brasil; licencia bancaria cancelada",
+   "c": "dinerario",
+   "rama": "Grupo Elektra",
+   "p": "Brazil",
+   "e": "en liquidación",
+   "conf": "alta",
+   "ev": "Elektra informe anual 2019-2025, retiro de Brasil"
+  },
+  {
+   "n": "Direccion De Administracion Central SA de CV",
+   "act": "Administración central del grupo",
+   "c": "interno",
+   "rama": "Grupo Elektra",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "baja",
+   "ev": "TRBC Business Support + nombre"
+  },
+  {
+   "n": "Eagle US Sub Inc",
+   "act": "Sociedad intermedia en EUA",
+   "c": "tenencia",
+   "rama": "Grupo Elektra",
+   "p": "United States of America",
+   "e": "vigente",
+   "conf": "baja",
+   "ev": "TRBC Business Support + nombre"
+  },
+  {
+   "n": "Elektra Trading & Consulting Group SA de CV",
+   "act": "Escindida de Elektra del Milenio en la reestructura de 2003; actividad no descrita",
+   "c": "interno",
+   "rama": "Grupo Elektra",
+   "p": "Mexico",
+   "e": "?",
+   "conf": "media",
+   "ev": "Elektra informe anual 2005 y 2008"
+  },
+  {
+   "n": "GS Distribucion SA de CV",
+   "act": "Importación y venta de autos; registro de fabricante no renovado, planta en Michoacán nunca construida",
+   "c": "mercantil",
+   "rama": "Grupo Elektra",
+   "p": "Mexico",
+   "e": "inactiva?",
+   "conf": "alta",
+   "ev": "Elektra informe anual 2016 p.48-49, contingencias (GS Motors y GS Distribución)"
+  },
+  {
+   "n": "Grupo Elektra Global SLU",
+   "act": "Sociedad intermedia en España",
+   "c": "tenencia",
+   "rama": "Grupo Elektra",
+   "p": "Spain",
+   "e": "vigente",
+   "conf": "baja",
+   "ev": "TRBC Business Support + nombre"
+  },
+  {
+   "n": "Grupo Elektra SAB de CV",
+   "act": "Controladora: comercio y servicios financieros",
+   "c": "cabeza",
+   "rama": "Grupo Elektra",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Elektra informe anual 2025 p.78 y p.154-155 (subsidiarias importantes)"
+  },
+  {
+   "n": "Grupo Proasa SA de CV",
+   "act": "Sin descripción (TRBC: Business Support Services)",
+   "c": "interno",
+   "rama": "Grupo Elektra",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "baja",
+   "ev": "TRBC"
+  },
+  {
+   "n": "Intra Mexicana SA de CV",
+   "act": "Transferencias de dinero",
+   "c": "dinerario",
+   "rama": "Grupo Elektra",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Elektra informe anual 2025 p.78 y p.154-155 (subsidiarias importantes)"
+  },
+  {
+   "n": "Mercadotecnia Tezontle SA de CV",
+   "act": "Casa de empeño: opera la sucursal Presta Prenda de Ameca, Jal. (DENUE, SCIAN 522452). El nombre y la TRBC (Business Support Services) apuntaban a mercadotecnia",
+   "c": "dinerario",
+   "rama": "Grupo Elektra",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "media",
+   "ev": "DENUE (INEGI, consulta 2026-11-28, razón social exacta, revisada; ver denue_evaluacion/denue_cruce.csv). Antes: mercantil/baja por TRBC + nombre"
+  },
+  {
+   "n": "Nueva Elektra del Milenio SA de CV",
+   "act": "Tiendas Elektra: comercializadora y prestadora de servicios; emite bonos del grupo",
+   "c": "mercantil",
+   "rama": "Grupo Elektra",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Elektra informe anual 2025 p.78 y p.154-155 (subsidiarias importantes)"
+  },
+  {
+   "n": "Operadoras en Servicios Comerciales SA de CV",
+   "act": "Ensambladora de motocicletas Italika («Ensamblika», desde 2015)",
+   "c": "productivo",
+   "rama": "Grupo Elektra",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Elektra informe anual 2025 p.78 y p.154-155 (subsidiarias importantes)"
+  },
+  {
+   "n": "Punto Casa de Bolsa SA de CV",
+   "act": "Casa de bolsa",
+   "c": "dinerario",
+   "rama": "Grupo Elektra",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Elektra informe anual 2025 p.78 y p.154-155 (subsidiarias importantes)"
+  },
+  {
+   "n": "Purpose Financial Inc",
+   "act": "Préstamos no bancarios de corto plazo en EUA (antes Advance America)",
+   "c": "dinerario",
+   "rama": "Grupo Elektra",
+   "p": "United States of America",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Elektra informe anual 2025 p.78 y p.154-155 (subsidiarias importantes); Elektra informe anual 2016 p.46"
+  },
+  {
+   "n": "Salinas Y Rocha Sa",
+   "act": "Comercializadora (tiendas Salinas y Rocha)",
+   "c": "mercantil",
+   "rama": "Grupo Elektra",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Elektra informe anual 2025 p.78 y p.154-155 (subsidiarias importantes)"
+  },
+  {
+   "n": "Seguros Azteca Danos SA de CV",
+   "act": "Aseguradora de daños",
+   "c": "dinerario",
+   "rama": "Grupo Elektra",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Elektra informe anual 2025 p.78 y p.154-155 (subsidiarias importantes)"
+  },
+  {
+   "n": "Seguros Azteca SA de CV",
+   "act": "Aseguradora de vida",
+   "c": "dinerario",
+   "rama": "Grupo Elektra",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Elektra informe anual 2025 p.78 y p.154-155 (subsidiarias importantes)"
+  },
+  {
+   "n": "Servicios Laborales y Ejecutivos SA de CV",
+   "act": "Empresa de personal de Banco Azteca",
+   "c": "interno",
+   "rama": "Grupo Elektra",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "baja",
+   "ev": "nombre"
+  },
+  {
+   "n": "Administradora Grupo Tva SA de CV",
+   "act": "Administración",
+   "c": "interno",
+   "rama": "TV Azteca",
+   "p": "Mexico",
+   "e": "fusionada 2022",
+   "conf": "alta",
+   "ev": "TV Azteca informe anual 2022 p.45 (fusión por absorción en TV Azteca, efectiva 1-ene-2022)"
+  },
+  {
+   "n": "Alpamayo Entertainment",
+   "act": "Entretenimiento",
+   "c": "cultural",
+   "rama": "TV Azteca",
+   "p": "Mexico",
+   "e": "asociada",
+   "conf": "baja",
+   "ev": "nombre"
+  },
+  {
+   "n": "Alta Empresa Holdings BV",
+   "act": "Subsidiaria holandesa al 100%: comercializa y vende la programación de TV Azteca en EUA (contrato de 2001)",
+   "c": "cultural",
+   "rama": "TV Azteca",
+   "p": "Netherlands",
+   "e": "?",
+   "conf": "alta",
+   "ev": "TV Azteca informe anual 2007"
+  },
+  {
+   "n": "Alta Empresa International BV",
+   "act": "Sociedad intermedia en Países Bajos",
+   "c": "tenencia",
+   "rama": "TV Azteca",
+   "p": "Netherlands",
+   "e": "?",
+   "conf": "baja",
+   "ev": "nombre"
+  },
+  {
+   "n": "Alta Empresa SA de CV",
+   "act": "Sociedad intermedia (Alta Empresa II se fusionó en 2022)",
+   "c": "tenencia",
+   "rama": "TV Azteca",
+   "p": "Mexico",
+   "e": "?",
+   "conf": "baja",
+   "ev": "nombre; TV Azteca informe anual 2022 p.45 (fusión por absorción en TV Azteca, efectiva 1-ene-2022)"
+  },
+  {
+   "n": "Arena Monterrey",
+   "act": "Super Espectáculos SA de CV (Arena Monterrey), asociada al 20%: arena de espectáculos",
+   "c": "cultural",
+   "rama": "TV Azteca",
+   "p": "Mexico",
+   "e": "asociada",
+   "conf": "alta",
+   "ev": "TV Azteca informe anual 2013 (infoanua, estados 2012)"
+  },
+  {
+   "n": "Asesoria Especializada en Aviacion SA de CV",
+   "act": "Aviación del grupo",
+   "c": "interno",
+   "rama": "TV Azteca",
+   "p": "Mexico",
+   "e": "?",
+   "conf": "baja",
+   "ev": "nombre"
+  },
+  {
+   "n": "Atletico Morelia",
+   "act": "Equipo de fútbol, hoy Mazatlán F.C.",
+   "c": "cultural",
+   "rama": "TV Azteca",
+   "p": "Mexico",
+   "e": "renombrada",
+   "conf": "alta",
+   "ev": "TV Azteca informe anual 2022 p.284-285 (tabla de subsidiarias)"
+  },
+  {
+   "n": "Azteca Comunicaciones Colombia",
+   "act": "Construcción y explotación de red de fibra óptica",
+   "c": "productivo",
+   "rama": "TV Azteca",
+   "p": "Colombia",
+   "e": "control perdido 2016",
+   "conf": "alta",
+   "ev": "TV Azteca informe anual 2016 p.273-274 (tabla de subsidiarias)"
+  },
+  {
+   "n": "Azteca Comunicaciones Peru SAC",
+   "act": "Construcción y operación de la Red Dorsal de fibra óptica del Estado peruano (80%)",
+   "c": "productivo",
+   "rama": "TV Azteca",
+   "p": "Peru",
+   "e": "vendida/terminada?",
+   "conf": "alta",
+   "ev": "TV Azteca informe anual 2016 p.273-274 (tabla de subsidiarias); TV Azteca informe anual 2022 p.284-285 (tabla de subsidiarias), nota 5"
+  },
+  {
+   "n": "Azteca International Corp",
+   "act": "Antes Azteca América (TV en EUA); hoy compraventa de derechos de exhibición",
+   "c": "cultural",
+   "rama": "TV Azteca",
+   "p": "United States of America",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "TV Azteca informe anual 2016 p.273-274 (tabla de subsidiarias); TV Azteca informe anual 2022 p.284-285 (tabla de subsidiarias)"
+  },
+  {
+   "n": "Azteca Media Promotoring SA de CV",
+   "act": "Promoción de medios",
+   "c": "cultural",
+   "rama": "TV Azteca",
+   "p": "Mexico",
+   "e": "?",
+   "conf": "baja",
+   "ev": "nombre"
+  },
+  {
+   "n": "Azteca Novelas II SAPI de CV",
+   "act": "Arrendamiento de bienes (escisión 2021); opera estaciones con TV Azteca III",
+   "c": "cultural",
+   "rama": "TV Azteca",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "TV Azteca informe anual 2022 p.284-285 (tabla de subsidiarias); TV Azteca informe anual 2022 p.36"
+  },
+  {
+   "n": "Azteca Novelas SA de CV",
+   "act": "Producción de programas; escindida en Azteca Novelas II (2021)",
+   "c": "cultural",
+   "rama": "TV Azteca",
+   "p": "Mexico",
+   "e": "fusionada 2022",
+   "conf": "alta",
+   "ev": "TV Azteca informe anual 2022 p.284-285 (tabla de subsidiarias); TV Azteca informe anual 2022 p.45 (fusión por absorción en TV Azteca, efectiva 1-ene-2022)"
+  },
+  {
+   "n": "Azteca Records SA de CV",
+   "act": "Disquera; desde 2003 promoción de eventos",
+   "c": "cultural",
+   "rama": "TV Azteca",
+   "p": "Mexico",
+   "e": "?",
+   "conf": "alta",
+   "ev": "TV Azteca informe anual 2007"
+  },
+  {
+   "n": "Azteca Stations LLC",
+   "act": "Estaciones de TV en EUA",
+   "c": "cultural",
+   "rama": "TV Azteca",
+   "p": "United States of America",
+   "e": "?",
+   "conf": "media",
+   "ev": "TRBC Broadcasting"
+  },
+  {
+   "n": "Azteca Telecasting LP",
+   "act": "TV en EUA (Azteca Telecasting S. de R.L. se fusionó en 2022)",
+   "c": "cultural",
+   "rama": "TV Azteca",
+   "p": "United States of America",
+   "e": "?",
+   "conf": "baja",
+   "ev": "nombre; TV Azteca informe anual 2022 p.45 (fusión por absorción en TV Azteca, efectiva 1-ene-2022)"
+  },
+  {
+   "n": "Azteca Telecomunicaciones Colombia",
+   "act": "Prestación de servicios de telecomunicaciones",
+   "c": "productivo",
+   "rama": "TV Azteca",
+   "p": "Colombia",
+   "e": "control perdido 2016",
+   "conf": "alta",
+   "ev": "TV Azteca informe anual 2016 p.273-274 (tabla de subsidiarias)"
+  },
+  {
+   "n": "Azteca Web SA de CV",
+   "act": "Portal de internet (escisión de Todito.com, 2005)",
+   "c": "cultural",
+   "rama": "TV Azteca",
+   "p": "Mexico",
+   "e": "fusionada 2022",
+   "conf": "alta",
+   "ev": "Elektra informe anual 2005; TV Azteca informe anual 2022 p.45 (fusión por absorción en TV Azteca, efectiva 1-ene-2022)"
+  },
+  {
+   "n": "Club de Futbol Rojinegros (Atlas)",
+   "act": "Equipo de fútbol Atlas",
+   "c": "cultural",
+   "rama": "TV Azteca",
+   "p": "Mexico",
+   "e": "vendida 2019 (queda 33% en sociedad de Grupo Orlegi)",
+   "conf": "alta",
+   "ev": "TV Azteca informe anual 2016 p.273-274 (tabla de subsidiarias); TV Azteca informe anual 2022"
+  },
+  {
+   "n": "Comerciacom SA de CV",
+   "act": "Transmisión y producción de programas, Canal 7",
+   "c": "cultural",
+   "rama": "TV Azteca",
+   "p": "Mexico",
+   "e": "fusionada 2022",
+   "conf": "alta",
+   "ev": "TV Azteca informe anual 2022 p.284-285 (tabla de subsidiarias); TV Azteca informe anual 2022 p.45 (fusión por absorción en TV Azteca, efectiva 1-ene-2022)"
+  },
+  {
+   "n": "Comercializadora de Publicidad Azteca SA de CV",
+   "act": "Venta de publicidad",
+   "c": "cultural",
+   "rama": "TV Azteca",
+   "p": "Mexico",
+   "e": "fusionada 2022",
+   "conf": "alta",
+   "ev": "TV Azteca informe anual 2022 p.45 (fusión por absorción en TV Azteca, efectiva 1-ene-2022)"
+  },
+  {
+   "n": "Comercializadora de TV de Honduras SA de CV",
+   "act": "TV en Honduras",
+   "c": "cultural",
+   "rama": "TV Azteca",
+   "p": "Honduras",
+   "e": "vigente",
+   "conf": "media",
+   "ev": "TV Azteca informe anual 2022 p.78"
+  },
+  {
+   "n": "Comercializadora en Medios de Comunicacion de Tv Azteca SA de CV",
+   "act": "Venta de tiempo de publicidad",
+   "c": "cultural",
+   "rama": "TV Azteca",
+   "p": "Mexico",
+   "e": "fusionada 2022",
+   "conf": "alta",
+   "ev": "TV Azteca informe anual 2022 p.284-285 (tabla de subsidiarias); TV Azteca informe anual 2022 p.45 (fusión por absorción en TV Azteca, efectiva 1-ene-2022)"
+  },
+  {
+   "n": "Comercializadora y Desarrollo Azteca SA de CV",
+   "act": "Sin descripción",
+   "c": "sin clasificar",
+   "rama": "TV Azteca",
+   "p": "Mexico",
+   "e": "?",
+   "conf": "baja",
+   "ev": "ninguna"
+  },
+  {
+   "n": "Corporacion de Asesoria Tecnica y de Produccion SA de CV",
+   "act": "Prestación de servicios",
+   "c": "interno",
+   "rama": "TV Azteca",
+   "p": "Mexico",
+   "e": "?",
+   "conf": "alta",
+   "ev": "TV Azteca informe anual 2016 p.273-274 (tabla de subsidiarias)"
+  },
+  {
+   "n": "Dracco LLC",
+   "act": "Sin descripción",
+   "c": "sin clasificar",
+   "rama": "TV Azteca",
+   "p": "United States of America",
+   "e": "?",
+   "conf": "baja",
+   "ev": "ninguna"
+  },
+  {
+   "n": "Estudios Azteca SA de CV",
+   "act": "Venta de tiempo de publicidad",
+   "c": "cultural",
+   "rama": "TV Azteca",
+   "p": "Mexico",
+   "e": "fusionada 2022",
+   "conf": "alta",
+   "ev": "TV Azteca informe anual 2022 p.284-285 (tabla de subsidiarias); TV Azteca informe anual 2022 p.45 (fusión por absorción en TV Azteca, efectiva 1-ene-2022)"
+  },
+  {
+   "n": "Globo Re",
+   "act": "Asociada residente en el extranjero; actividad no descrita",
+   "c": "sin clasificar",
+   "rama": "TV Azteca",
+   "p": "Mexico",
+   "e": "asociada",
+   "conf": "media",
+   "ev": "TV Azteca informe anual 2013 (infoanua, estados 2012); TV Azteca informe anual 2016"
+  },
+  {
+   "n": "Grupo TV Azteca SA de CV",
+   "act": "Sociedad del grupo TV Azteca",
+   "c": "tenencia",
+   "rama": "TV Azteca",
+   "p": "Mexico",
+   "e": "fusionada 2022",
+   "conf": "media",
+   "ev": "TV Azteca informe anual 2022 p.45 (fusión por absorción en TV Azteca, efectiva 1-ene-2022)"
+  },
+  {
+   "n": "Incotel",
+   "act": "Incotel en Costa Rica: sin descripción",
+   "c": "cultural",
+   "rama": "TV Azteca",
+   "p": "Costa Rica",
+   "e": "?",
+   "conf": "baja",
+   "ev": "nombre (Incotel Guatemala es TV)"
+  },
+  {
+   "n": "Incotel SA",
+   "act": "Estaciones de TV y venta de publicidad en Guatemala",
+   "c": "cultural",
+   "rama": "TV Azteca",
+   "p": "Guatemala",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "TV Azteca informe anual 2022 p.284-285 (tabla de subsidiarias)"
+  },
+  {
+   "n": "Inkstar Enterprises LLP",
+   "act": "Sin descripción",
+   "c": "sin clasificar",
+   "rama": "TV Azteca",
+   "p": "United Kingdom",
+   "e": "?",
+   "conf": "baja",
+   "ev": "ninguna"
+  },
+  {
+   "n": "Inversora Mexicana de Produccion SA de CV",
+   "act": "Prestación de servicios",
+   "c": "interno",
+   "rama": "TV Azteca",
+   "p": "Mexico",
+   "e": "fusionada 2022",
+   "conf": "alta",
+   "ev": "TV Azteca informe anual 2022 p.284-285 (tabla de subsidiarias); TV Azteca informe anual 2022 p.45 (fusión por absorción en TV Azteca, efectiva 1-ene-2022)"
+  },
+  {
+   "n": "KAZA Azteca America Inc",
+   "act": "Estación de TV en EUA",
+   "c": "cultural",
+   "rama": "TV Azteca",
+   "p": "United States of America",
+   "e": "?",
+   "conf": "alta",
+   "ev": "TV Azteca informe anual 2016 p.273-274 (tabla de subsidiarias)"
+  },
+  {
+   "n": "Lasimex SA de CV",
+   "act": "Prestación de servicios, Perú; listada como subsidiaria",
+   "c": "interno",
+   "rama": "TV Azteca",
+   "p": "Mexico",
+   "e": "?",
+   "conf": "media",
+   "ev": "TV Azteca informe anual 2007; TV Azteca informe anual 2013 (infoanua, estados 2012); TV Azteca informe anual 2016"
+  },
+  {
+   "n": "Multimedia Espectaculos y Atracciones SA de CV",
+   "act": "Promoción de conciertos (Azteca Música)",
+   "c": "cultural",
+   "rama": "TV Azteca",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "TV Azteca informe anual 2022, Azteca Música"
+  },
+  {
+   "n": "Operadora Mexicana de Television SA de CV",
+   "act": "Transmisión de programas, canal adn40",
+   "c": "cultural",
+   "rama": "TV Azteca",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "TV Azteca informe anual 2022 p.284-285 (tabla de subsidiarias)"
+  },
+  {
+   "n": "Phoenix Books Inc",
+   "act": "Editorial en EUA",
+   "c": "cultural",
+   "rama": "TV Azteca",
+   "p": "United States of America",
+   "e": "?",
+   "conf": "baja",
+   "ev": "nombre"
+  },
+  {
+   "n": "Producciones Azteca Digital SA de CV",
+   "act": "Una de las seis subsidiarias mexicanas principales",
+   "c": "cultural",
+   "rama": "TV Azteca",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "TV Azteca informe anual 2022 p.78"
+  },
+  {
+   "n": "Producciones Dopamina SA de CV",
+   "act": "Producción de contenido audiovisual",
+   "c": "cultural",
+   "rama": "TV Azteca",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "TV Azteca informe anual 2022 p.284-285 (tabla de subsidiarias)"
+  },
+  {
+   "n": "Producciones Especializadas SA de CV",
+   "act": "Prestación de servicios",
+   "c": "interno",
+   "rama": "TV Azteca",
+   "p": "Mexico",
+   "e": "?",
+   "conf": "alta",
+   "ev": "TV Azteca informe anual 2016 p.273-274 (tabla de subsidiarias)"
+  },
+  {
+   "n": "Productora de Television Regional de TV Azteca SA de CV",
+   "act": "Producción regional de TV",
+   "c": "cultural",
+   "rama": "TV Azteca",
+   "p": "Mexico",
+   "e": "?",
+   "conf": "baja",
+   "ev": "nombre"
+  },
+  {
+   "n": "Profesionales y Administrativos en Servicios",
+   "act": "Servicios inmobiliarios",
+   "c": "interno",
+   "rama": "TV Azteca",
+   "p": "Mexico",
+   "e": "fusionada 2022",
+   "conf": "alta",
+   "ev": "TV Azteca informe anual 2022 p.45 (fusión por absorción en TV Azteca, efectiva 1-ene-2022)"
+  },
+  {
+   "n": "Promotora Especializada de Publicidad Regional de",
+   "act": "Publicidad regional",
+   "c": "cultural",
+   "rama": "TV Azteca",
+   "p": "Mexico",
+   "e": "?",
+   "conf": "baja",
+   "ev": "nombre"
+  },
+  {
+   "n": "Promotora de Futbol de Morelia",
+   "act": "Fútbol (Monarcas Morelia), 100% de TV Azteca",
+   "c": "cultural",
+   "rama": "TV Azteca",
+   "p": "Mexico",
+   "e": "?",
+   "conf": "alta",
+   "ev": "TV Azteca informe anual 2007"
+  },
+  {
+   "n": "Promotora de Torneos y Espectaculos Publicos SA de CV",
+   "act": "Organización de eventos deportivos (torneo de golf)",
+   "c": "cultural",
+   "rama": "TV Azteca",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "TV Azteca informe anual 2022 p.284-285 (tabla de subsidiarias)"
+  },
+  {
+   "n": "Publicidad Especializada en Medios de Comunicacion",
+   "act": "Una de las seis subsidiarias mexicanas principales (publicidad)",
+   "c": "cultural",
+   "rama": "TV Azteca",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "TV Azteca informe anual 2022 p.78"
+  },
+  {
+   "n": "Red Azteca Internacional SA de CV",
+   "act": "Transmisión de programas, Canal 7",
+   "c": "cultural",
+   "rama": "TV Azteca",
+   "p": "Mexico",
+   "e": "fusionada 2022",
+   "conf": "alta",
+   "ev": "TV Azteca informe anual 2022 p.284-285 (tabla de subsidiarias); TV Azteca informe anual 2022 p.45 (fusión por absorción en TV Azteca, efectiva 1-ene-2022)"
+  },
+  {
+   "n": "Redes Opticas Peru",
+   "act": "Construcción y explotación de red de fibra óptica",
+   "c": "productivo",
+   "rama": "TV Azteca",
+   "p": "Peru",
+   "e": "?",
+   "conf": "alta",
+   "ev": "TV Azteca informe anual 2016 p.273-274 (tabla de subsidiarias)"
+  },
+  {
+   "n": "SCI de Mexico SA de CV",
+   "act": "Asesoría y consultoría",
+   "c": "interno",
+   "rama": "TV Azteca",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "TV Azteca informe anual 2022 p.284-285 (tabla de subsidiarias)"
+  },
+  {
+   "n": "Sander RE Developments CV",
+   "act": "Inmobiliaria",
+   "c": "sin clasificar",
+   "rama": "TV Azteca",
+   "p": "Mexico",
+   "e": "?",
+   "conf": "baja",
+   "ev": "nombre"
+  },
+  {
+   "n": "Servicios Administrativos Para TV SA de CV",
+   "act": "Administración",
+   "c": "interno",
+   "rama": "TV Azteca",
+   "p": "Mexico",
+   "e": "?",
+   "conf": "baja",
+   "ev": "nombre"
+  },
+  {
+   "n": "Servicios Aereos Noticiosos SA de CV",
+   "act": "Servicios de taxi aéreo",
+   "c": "interno",
+   "rama": "TV Azteca",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "TV Azteca informe anual 2022 p.284-285 (tabla de subsidiarias)"
+  },
+  {
+   "n": "Servicios Especializados Taz SA de CV",
+   "act": "Prestación de servicios",
+   "c": "interno",
+   "rama": "TV Azteca",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "TV Azteca informe anual 2022 p.284-285 (tabla de subsidiarias)"
+  },
+  {
+   "n": "Servicios Foraneos de Administracion SA de CV",
+   "act": "Prestación de servicios",
+   "c": "interno",
+   "rama": "TV Azteca",
+   "p": "Mexico",
+   "e": "?",
+   "conf": "alta",
+   "ev": "TV Azteca informe anual 2016 p.273-274 (tabla de subsidiarias)"
+  },
+  {
+   "n": "Servicios Locales de Produccion SA de CV",
+   "act": "Prestación de servicios",
+   "c": "interno",
+   "rama": "TV Azteca",
+   "p": "Mexico",
+   "e": "?",
+   "conf": "alta",
+   "ev": "TV Azteca informe anual 2016 p.273-274 (tabla de subsidiarias)"
+  },
+  {
+   "n": "Servicios de Asesoria de Medios de Comunicacion De",
+   "act": "Asesoría",
+   "c": "interno",
+   "rama": "TV Azteca",
+   "p": "Mexico",
+   "e": "?",
+   "conf": "baja",
+   "ev": "nombre"
+  },
+  {
+   "n": "Servicios de Produccion TV SA de CV",
+   "act": "Servicios de producción",
+   "c": "interno",
+   "rama": "TV Azteca",
+   "p": "Mexico",
+   "e": "?",
+   "conf": "baja",
+   "ev": "nombre"
+  },
+  {
+   "n": "Servicios de Publicidad Regional de TV Azteca SA",
+   "act": "Publicidad regional",
+   "c": "cultural",
+   "rama": "TV Azteca",
+   "p": "Mexico",
+   "e": "?",
+   "conf": "baja",
+   "ev": "nombre"
+  },
+  {
+   "n": "Servicios y Desarrollos en Sistemas Azteca SA de CV",
+   "act": "Sistemas",
+   "c": "interno",
+   "rama": "TV Azteca",
+   "p": "Mexico",
+   "e": "?",
+   "conf": "baja",
+   "ev": "nombre"
+  },
+  {
+   "n": "Servicios y Mantenimiento del Futuro en Television SA de CV",
+   "act": "Listada entre las subsidiarias consolidadas; mantenimiento (por el nombre)",
+   "c": "interno",
+   "rama": "TV Azteca",
+   "p": "Mexico",
+   "e": "?",
+   "conf": "media",
+   "ev": "TV Azteca informe anual 2013 (infoanua, estados 2012)"
+  },
+  {
+   "n": "Sistemas Profesionales Avanzados SA de CV",
+   "act": "Sin descripción",
+   "c": "interno",
+   "rama": "TV Azteca",
+   "p": "Mexico",
+   "e": "?",
+   "conf": "baja",
+   "ev": "nombre"
+  },
+  {
+   "n": "Solidcargo SA de CV",
+   "act": "Listada entre las subsidiarias consolidadas; actividad no descrita",
+   "c": "sin clasificar",
+   "rama": "TV Azteca",
+   "p": "Mexico",
+   "e": "?",
+   "conf": "media",
+   "ev": "TV Azteca informe anual 2007"
+  },
+  {
+   "n": "Stations Group LLC",
+   "act": "Licencias de TV en EUA (Azteca América); fusionada con UVM en 2014",
+   "c": "cultural",
+   "rama": "TV Azteca",
+   "p": "United States of America",
+   "e": "fusionada 2014",
+   "conf": "alta",
+   "ev": "TV Azteca informe anual 2016 p.273-274 (tabla de subsidiarias)"
+  },
+  {
+   "n": "TV Azteca Chile SA",
+   "act": "TV en Chile",
+   "c": "cultural",
+   "rama": "TV Azteca",
+   "p": "Chile",
+   "e": "?",
+   "conf": "baja",
+   "ev": "nombre"
+  },
+  {
+   "n": "TV Azteca Comercializadora SA de CV",
+   "act": "Transmisión y producción de programas y servicios",
+   "c": "cultural",
+   "rama": "TV Azteca",
+   "p": "Mexico",
+   "e": "fusionada 2022",
+   "conf": "alta",
+   "ev": "TV Azteca informe anual 2016 p.273-274 (tabla de subsidiarias); TV Azteca informe anual 2022 p.45 (fusión por absorción en TV Azteca, efectiva 1-ene-2022)"
+  },
+  {
+   "n": "TV Azteca Global SL",
+   "act": "En 2016: estaciones de TV y publicidad desde España",
+   "c": "tenencia",
+   "rama": "TV Azteca",
+   "p": "Spain",
+   "e": "?",
+   "conf": "media",
+   "ev": "TV Azteca informe anual 2016 p.273-274 (tabla de subsidiarias); TRBC Investment Holding"
+  },
+  {
+   "n": "TV Azteca Honduras SA de CV",
+   "act": "Estaciones de TV y venta de publicidad",
+   "c": "cultural",
+   "rama": "TV Azteca",
+   "p": "Honduras",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "TV Azteca informe anual 2022 p.284-285 (tabla de subsidiarias)"
+  },
+  {
+   "n": "TV Azteca SAB de CV",
+   "act": "Televisión abierta",
+   "c": "cabeza",
+   "rama": "TV Azteca",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "TV Azteca informe anual 2022 p.284-285 (tabla de subsidiarias)"
+  },
+  {
+   "n": "TVA Global",
+   "act": "Sin descripción",
+   "c": "tenencia",
+   "rama": "TV Azteca",
+   "p": "Mexico",
+   "e": "?",
+   "conf": "baja",
+   "ev": "nombre"
+  },
+  {
+   "n": "Television Azteca II SA de CV",
+   "act": "Arrendamiento de bienes muebles e inmuebles (escisión 2021)",
+   "c": "interno",
+   "rama": "TV Azteca",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "TV Azteca informe anual 2022 p.284-285 (tabla de subsidiarias)"
+  },
+  {
+   "n": "Television Azteca III SA de CV",
+   "act": "Explotación de estaciones y canales de TV; dueña de las concesiones",
+   "c": "cultural",
+   "rama": "TV Azteca",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "TV Azteca informe anual 2022 p.284-285 (tabla de subsidiarias)"
+  },
+  {
+   "n": "Television Azteca SA de CV",
+   "act": "Promoción y desarrollo de empresas; escindida en Televisión Azteca II y III (2021)",
+   "c": "tenencia",
+   "rama": "TV Azteca",
+   "p": "Mexico",
+   "e": "fusionada 2022",
+   "conf": "alta",
+   "ev": "TV Azteca informe anual 2022 p.284-285 (tabla de subsidiarias); TV Azteca informe anual 2022 p.45 (fusión por absorción en TV Azteca, efectiva 1-ene-2022)"
+  },
+  {
+   "n": "Televisora del Valle de Mexico SA de CV",
+   "act": "Estaciones de TV (85% en 2022)",
+   "c": "cultural",
+   "rama": "TV Azteca",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "TV Azteca informe anual 2022 p.284-285 (tabla de subsidiarias)"
+  },
+  {
+   "n": "Tva Guatemala",
+   "act": "Transmisión de TV y venta de publicidad",
+   "c": "cultural",
+   "rama": "TV Azteca",
+   "p": "Guatemala",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "TV Azteca informe anual 2022 p.284-285 (tabla de subsidiarias)"
+  },
+  {
+   "n": "Tva Publishing SA de CV",
+   "act": "Editorial",
+   "c": "cultural",
+   "rama": "TV Azteca",
+   "p": "Mexico",
+   "e": "?",
+   "conf": "baja",
+   "ev": "nombre"
+  },
+  {
+   "n": "Gesalm Asesores SA de CV",
+   "act": "Servicios de personal (2019); sin actividades en 2025",
+   "c": "interno",
+   "rama": "Totalplay",
+   "p": "Mexico",
+   "e": "sin actividades",
+   "conf": "alta",
+   "ev": "Totalplay estados dictaminados 2019 p.11 (nota 1c); Totalplay reporte anual 2025 p.150 (nota 1c, Grupo TP)"
+  },
+  {
+   "n": "Gesalm Consultores SA de CV",
+   "act": "Servicios de personal",
+   "c": "interno",
+   "rama": "Totalplay",
+   "p": "Mexico",
+   "e": "no listada en 2025",
+   "conf": "alta",
+   "ev": "Totalplay estados dictaminados 2019 p.11 (nota 1c)"
+  },
+  {
+   "n": "Gesalm Servicios SA de CV",
+   "act": "Servicios de personal",
+   "c": "interno",
+   "rama": "Totalplay",
+   "p": "Mexico",
+   "e": "no listada en 2025",
+   "conf": "alta",
+   "ev": "Totalplay estados dictaminados 2019 p.11 (nota 1c)"
+  },
+  {
+   "n": "Iusatel USA Inc",
+   "act": "Larga distancia en EUA",
+   "c": "productivo",
+   "rama": "Totalplay",
+   "p": "United States",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Totalplay reporte anual 2025 p.150 (nota 1c, Grupo TP)"
+  },
+  {
+   "n": "Servicios y Soluciones TP SA de CV",
+   "act": "Antes Hogar Seguro; sin actividades",
+   "c": "sin clasificar",
+   "rama": "Totalplay",
+   "p": "Mexico",
+   "e": "sin actividades",
+   "conf": "alta",
+   "ev": "Totalplay reporte anual 2025 p.150 (nota 1c, Grupo TP)"
+  },
+  {
+   "n": "TP Go SA de CV",
+   "act": "Servicios financieros (constituida 2022)",
+   "c": "dinerario",
+   "rama": "Totalplay",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Totalplay reporte anual 2025 p.150 (nota 1c, Grupo TP)"
+  },
+  {
+   "n": "Tendai SA de CV",
+   "act": "Sin actividades",
+   "c": "sin clasificar",
+   "rama": "Totalplay",
+   "p": "Mexico",
+   "e": "sin actividades",
+   "conf": "alta",
+   "ev": "Totalplay reporte anual 2025 p.150 (nota 1c, Grupo TP)"
+  },
+  {
+   "n": "Total Box SA de CV",
+   "act": "Renta de decodificadores y equipo terminal a los clientes; garante de los bonos",
+   "c": "productivo",
+   "rama": "Totalplay",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Totalplay reporte anual 2025 p.150 (nota 1c, Grupo TP)"
+  },
+  {
+   "n": "Total Play Telecomunicaciones SAPI de CV",
+   "act": "Internet, TV de paga y telefonía residencial y empresarial (5.4 m de suscriptores, 2025)",
+   "c": "cabeza",
+   "rama": "Totalplay",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Totalplay reporte anual 2025"
+  },
+  {
+   "n": "Total Telecom Play SA de CV",
+   "act": "Sin actividades",
+   "c": "sin clasificar",
+   "rama": "Totalplay",
+   "p": "Mexico",
+   "e": "sin actividades",
+   "conf": "alta",
+   "ev": "Totalplay reporte anual 2025 p.150 (nota 1c, Grupo TP)"
+  }
+ ],
  "graficas": {
   "auto_renta": {
    "tipo": "lineas",

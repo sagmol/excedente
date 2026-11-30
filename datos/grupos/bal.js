@@ -928,6 +928,1218 @@
    "dato": "dato"
   }
  ],
+ "subsidiarias": [
+  {
+   "n": "AgroBal",
+   "act": "Agropecuario",
+   "c": "productivo",
+   "rama": "BAL fuera de emisoras",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "media",
+   "ev": "GNP RA 2025, estructura corporativa (sector agropecuario)"
+  },
+  {
+   "n": "ElectroBal",
+   "act": "Energía",
+   "c": "productivo",
+   "rama": "BAL fuera de emisoras",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "media",
+   "ev": "GNP RA 2025, estructura corporativa (sector energético)"
+  },
+  {
+   "n": "Operadora Valmex de Fondos de Inversión",
+   "act": "Operadora de fondos de inversión",
+   "c": "dinerario",
+   "rama": "BAL fuera de emisoras",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "GNP RA 2025, estructura corporativa (empresas de Grupo BAL)"
+  },
+  {
+   "n": "Tane SA de CV",
+   "act": "Platería y joyería (comercio)",
+   "c": "mercantil",
+   "rama": "BAL fuera de emisoras",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "media",
+   "ev": "GNP RA 2025, estructura corporativa (sector comercial); Palacio RA 2025, partes relacionadas"
+  },
+  {
+   "n": "Valores Mexicanos Casa de Bolsa",
+   "act": "Casa de bolsa",
+   "c": "dinerario",
+   "rama": "BAL fuera de emisoras",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "GNP RA 2025, estructura corporativa (empresas de Grupo BAL)"
+  },
+  {
+   "n": "Caja de Ahorros Fresnillo SC",
+   "act": "Caja de ahorro de los trabajadores (servicios administrativos)",
+   "c": "interno",
+   "rama": "Fresnillo",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Fresnillo Annual Report 2025, p.274-275 del PDF (subsidiarias de la matriz)"
+  },
+  {
+   "n": "Comercializadora de Metales Fresnillo SA de CV",
+   "act": "Tiene los derechos sobre la plata de la mina Sabinas de Peñoles (contrato Silverstream): transferencia dentro del grupo",
+   "c": "interno",
+   "rama": "Fresnillo",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Fresnillo Annual Report 2025, p.274 del PDF (contrato Silverstream con la mina Sabinas de Peñoles)"
+  },
+  {
+   "n": "Compania Minera Las Torres SA de CV",
+   "act": "Proyecto minero",
+   "c": "productivo",
+   "rama": "Fresnillo",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Fresnillo Annual Report 2025, p.274-275 del PDF (subsidiarias de la matriz)"
+  },
+  {
+   "n": "Equipos Chaparral SA de CV",
+   "act": "Arrendamiento de equipo minero a las minas del grupo",
+   "c": "interno",
+   "rama": "Fresnillo",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Fresnillo Annual Report 2025, p.274-275 del PDF (subsidiarias de la matriz)"
+  },
+  {
+   "n": "Equipos Mineros Nazas SA de CV",
+   "act": "Arrendamiento de equipo minero a las minas del grupo",
+   "c": "interno",
+   "rama": "Fresnillo",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Fresnillo Annual Report 2025, p.274-275 del PDF (subsidiarias de la matriz)"
+  },
+  {
+   "n": "Equipos Mineros la Hacienda SA de CV",
+   "act": "Arrendamiento de equipo minero a las minas del grupo",
+   "c": "interno",
+   "rama": "Fresnillo",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Fresnillo Annual Report 2025, p.274-275 del PDF (subsidiarias de la matriz)"
+  },
+  {
+   "n": "Exploraciones Mineras Parrena SA de CV",
+   "act": "Servicios de exploración",
+   "c": "productivo",
+   "rama": "Fresnillo",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Fresnillo Annual Report 2025, p.274-275 del PDF (subsidiarias de la matriz)"
+  },
+  {
+   "n": "Exploraciones Y Desarrollos Mineros Coneto SAPI De CV",
+   "act": "Servicios de exploración",
+   "c": "productivo",
+   "rama": "Fresnillo",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Fresnillo Annual Report 2025, p.274-275 del PDF (subsidiarias de la matriz)"
+  },
+  {
+   "n": "FRESNILLO MANAGEMENT SERVICES LIMITED",
+   "act": "Servicios administrativos (Reino Unido)",
+   "c": "interno",
+   "rama": "Fresnillo",
+   "p": "United Kingdom",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Fresnillo Annual Report 2025, p.274-275 del PDF (subsidiarias de la matriz)"
+  },
+  {
+   "n": "Fresbal Investments Ltd",
+   "act": "Tenedora de inversiones mineras (Canadá)",
+   "c": "tenencia",
+   "rama": "Fresnillo",
+   "p": "Canada",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Fresnillo Annual Report 2025, p.274-275 del PDF (subsidiarias de la matriz)"
+  },
+  {
+   "n": "Fresnillo Chile Spa",
+   "act": "Servicios de exploración en Chile",
+   "c": "productivo",
+   "rama": "Fresnillo",
+   "p": "Chile",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Fresnillo Annual Report 2025, p.274-275 del PDF (subsidiarias de la matriz)"
+  },
+  {
+   "n": "Fresnillo PLC",
+   "act": "Controladora minera (plata y oro); 74.99% de Peñoles",
+   "c": "tenencia",
+   "rama": "Fresnillo",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Fresnillo Annual Report 2025, p.274-275 del PDF (subsidiarias de la matriz)"
+  },
+  {
+   "n": "Fresnillo Peru SAC",
+   "act": "Servicios de exploración en Perú",
+   "c": "productivo",
+   "rama": "Fresnillo",
+   "p": "Peru",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Fresnillo Annual Report 2025, p.274-275 del PDF (subsidiarias de la matriz)"
+  },
+  {
+   "n": "Minera Capricornio SpA",
+   "act": "Exploración en Chile (empresa conjunta con SQM desde 2024)",
+   "c": "productivo",
+   "rama": "Fresnillo",
+   "p": "Chile",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Fresnillo Annual Report 2025, p.274-275 del PDF (subsidiarias de la matriz)"
+  },
+  {
+   "n": "Minera El Bermejal S de RL de CV",
+   "act": "Arrendamiento de equipo minero",
+   "c": "interno",
+   "rama": "Fresnillo",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Fresnillo Annual Report 2025, p.274-275 del PDF (subsidiarias de la matriz)"
+  },
+  {
+   "n": "Minera Fresnillo SA de CV",
+   "act": "Producción de concentrados de plomo/plata y zinc",
+   "c": "productivo",
+   "rama": "Fresnillo",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Fresnillo Annual Report 2025, p.274-275 del PDF (subsidiarias de la matriz)"
+  },
+  {
+   "n": "Minera Juanicipio SA de CV",
+   "act": "Producción de concentrados de plomo/plata y zinc (56%)",
+   "c": "productivo",
+   "rama": "Fresnillo",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Fresnillo Annual Report 2025, p.274-275 del PDF (subsidiarias de la matriz)"
+  },
+  {
+   "n": "Minera Mexicana La Cienega SA de CV",
+   "act": "Producción de concentrados de plomo y zinc y precipitados de plata",
+   "c": "productivo",
+   "rama": "Fresnillo",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Fresnillo Annual Report 2025, p.274-275 del PDF (subsidiarias de la matriz)"
+  },
+  {
+   "n": "Minera Penmont S de RL de CV",
+   "act": "Producción de barras doré (oro y plata)",
+   "c": "productivo",
+   "rama": "Fresnillo",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Fresnillo Annual Report 2025, p.274-275 del PDF (subsidiarias de la matriz)"
+  },
+  {
+   "n": "Minera San Julian SA de CV",
+   "act": "Producción de concentrados de plomo/plata y zinc",
+   "c": "productivo",
+   "rama": "Fresnillo",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Fresnillo Annual Report 2025, p.274-275 del PDF (subsidiarias de la matriz)"
+  },
+  {
+   "n": "Minera Saucito SA de CV",
+   "act": "Producción de concentrados de plomo y zinc",
+   "c": "productivo",
+   "rama": "Fresnillo",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Fresnillo Annual Report 2025, p.274-275 del PDF (subsidiarias de la matriz)"
+  },
+  {
+   "n": "OPERACIONES FRESNILLO SA DE CV",
+   "act": "Servicios administrativos",
+   "c": "interno",
+   "rama": "Fresnillo",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Fresnillo Annual Report 2025, p.274-275 del PDF (subsidiarias de la matriz)"
+  },
+  {
+   "n": "Parrena Peru SAC",
+   "act": "Servicios de exploración en Perú",
+   "c": "productivo",
+   "rama": "Fresnillo",
+   "p": "Peru",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Fresnillo Annual Report 2025, p.274-275 del PDF (subsidiarias de la matriz)"
+  },
+  {
+   "n": "Prestadora de Servicios Jarillas SA de CV",
+   "act": "Servicios administrativos",
+   "c": "interno",
+   "rama": "Fresnillo",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Fresnillo Annual Report 2025, p.274-275 del PDF (subsidiarias de la matriz)"
+  },
+  {
+   "n": "Proveedora de Equipos Fresne S de RL de CV",
+   "act": "Arrendamiento de equipo minero a las minas del grupo",
+   "c": "interno",
+   "rama": "Fresnillo",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Fresnillo Annual Report 2025, p.274-275 del PDF (subsidiarias de la matriz)"
+  },
+  {
+   "n": "Proveedora de Equipos Jerez SA de CV",
+   "act": "Arrendamiento de equipo minero a las minas del grupo",
+   "c": "interno",
+   "rama": "Fresnillo",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Fresnillo Annual Report 2025, p.274-275 del PDF (subsidiarias de la matriz)"
+  },
+  {
+   "n": "Servicios Administrativos Fresnillo SA de CV",
+   "act": "Servicios administrativos",
+   "c": "interno",
+   "rama": "Fresnillo",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Fresnillo Annual Report 2025, p.274-275 del PDF (subsidiarias de la matriz)"
+  },
+  {
+   "n": "Servicios de Exploracion Fresnillo SA de CV",
+   "act": "Servicios administrativos",
+   "c": "interno",
+   "rama": "Fresnillo",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Fresnillo Annual Report 2025, p.274-275 del PDF (subsidiarias de la matriz)"
+  },
+  {
+   "n": "Aerovics SA de CV",
+   "act": "Transporte aéreo privado del grupo; Peñoles 63%, Palacio 19.1%, GNP salió en 2025",
+   "c": "interno",
+   "rama": "GNP",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Peñoles RA 2025 (JSON), estructura corporativa (subsidiarias y asociadas); Palacio RA 2025, estructura corporativa (asociadas); GNP RA 2025, historia de la emisora (subsidiarias 2008-2025)"
+  },
+  {
+   "n": "Corporación GNP SA de CV",
+   "act": "Promoción y tenencia de sociedades; dueña de GNP International (miembro corporativo de Lloyd's)",
+   "c": "tenencia",
+   "rama": "GNP",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "GNP RA 2025, estructura corporativa (tabla de subsidiarias y objeto social); GNP RA 2025, historia de la emisora (subsidiarias 2008-2025)"
+  },
+  {
+   "n": "Credito Afianzador SA Compania Mexicana de Garantias",
+   "act": "Fianzas de fidelidad, judiciales y administrativas para las empresas del grupo BAL",
+   "c": "dinerario",
+   "rama": "GNP",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "GNP RA 2025, estructura corporativa (tabla de subsidiarias y objeto social)"
+  },
+  {
+   "n": "GNP Administracion de Venta Masiva SA de CV",
+   "act": "Servicios de apoyo a los negocios (venta masiva de seguros de GNP)",
+   "c": "interno",
+   "rama": "GNP",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "GNP RA 2025, estructura corporativa (tabla de subsidiarias y objeto social)"
+  },
+  {
+   "n": "GNP Arrendamiento y Administracion de Flotillas SA de CV",
+   "act": "Administración y arrendamiento de flotillas de autos (hoy Solvimás Arrendamiento Puro, 99.8%)",
+   "c": "dinerario",
+   "rama": "GNP",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "GNP RA 2025, historia de la emisora (subsidiarias 2008-2025); GNP RA 2025, estructura corporativa (tabla de subsidiarias y objeto social)"
+  },
+  {
+   "n": "GNP Comercializadora de Salvamentos SA de CV",
+   "act": "Venta de salvamentos de siniestros; fusionada en Servicios Administrativos en Reclamaciones",
+   "c": "interno",
+   "rama": "GNP",
+   "p": "Mexico",
+   "e": "fusionada 2013",
+   "conf": "alta",
+   "ev": "GNP RA 2025, historia de la emisora (subsidiarias 2008-2025)"
+  },
+  {
+   "n": "Grupo Nacional Provincial SAB",
+   "act": "Aseguradora: vida, gastos médicos, autos y daños",
+   "c": "dinerario",
+   "rama": "GNP",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "GNP RA 2025, estructura corporativa (tabla de subsidiarias y objeto social)"
+  },
+  {
+   "n": "Medica Integral GNP SA de CV",
+   "act": "Atención médica; cerró sus cinco clínicas",
+   "c": "interno",
+   "rama": "GNP",
+   "p": "Mexico",
+   "e": "clínicas cerradas",
+   "conf": "alta",
+   "ev": "GNP RA 2025, historia de la emisora (subsidiarias 2008-2025)"
+  },
+  {
+   "n": "Medica Movil SA de CV",
+   "act": "Transporte médico de urgencia y atención prehospitalaria",
+   "c": "mercantil",
+   "rama": "GNP",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "GNP RA 2025, estructura corporativa (tabla de subsidiarias y objeto social)"
+  },
+  {
+   "n": "Servicios Administrativos en Reclamaciones SA de CV",
+   "act": "Control de médicos y ajustadores de siniestros; fusionada en Médica Móvil",
+   "c": "interno",
+   "rama": "GNP",
+   "p": "Mexico",
+   "e": "fusionada 2023",
+   "conf": "alta",
+   "ev": "GNP RA 2025, historia de la emisora (subsidiarias 2008-2025)"
+  },
+  {
+   "n": "Servicios Especializados en Venta de Seguros SA de CV",
+   "act": "Administración de los agentes de seguros de GNP (constituida 2008)",
+   "c": "interno",
+   "rama": "GNP",
+   "p": "Mexico",
+   "e": "vigente?",
+   "conf": "alta",
+   "ev": "GNP RA 2025, historia de la emisora (subsidiarias 2008-2025)"
+  },
+  {
+   "n": "Servicios Saaex SA de CV",
+   "act": "Personal médico de Médica Integral GNP; fusionada en Servicios Administrativos en Reclamaciones",
+   "c": "interno",
+   "rama": "GNP",
+   "p": "Mexico",
+   "e": "fusionada 2013",
+   "conf": "alta",
+   "ev": "GNP RA 2025, historia de la emisora (subsidiarias 2008-2025)"
+  },
+  {
+   "n": "Servicios de Administracion de Agentes Provisionales de Seguros SA de CV",
+   "act": "Administración de agentes de seguros de GNP y Médica Integral (constituida 2008)",
+   "c": "interno",
+   "rama": "GNP",
+   "p": "Mexico",
+   "e": "vigente?",
+   "conf": "alta",
+   "ev": "GNP RA 2025, historia de la emisora (subsidiarias 2008-2025)"
+  },
+  {
+   "n": "Solvimas SA de CV SOFOM ENR",
+   "act": "Sociedad financiera de objeto múltiple: crédito y arrendamiento (antes Valmex Soluciones Financieras)",
+   "c": "dinerario",
+   "rama": "GNP",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "GNP RA 2025, estructura corporativa (tabla de subsidiarias y objeto social); GNP RA 2025, historia de la emisora (subsidiarias 2008-2025)"
+  },
+  {
+   "n": "Administradora de Centros Comerciales Santa Barbara SA de CV",
+   "act": "Administración de centros comerciales (50%)",
+   "c": "mercantil",
+   "rama": "Palacio",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "media",
+   "ev": "Palacio RA 2025, estructura corporativa (asociadas) (renta; actividad por el nombre)"
+  },
+  {
+   "n": "Administradora de Riesgos Bal SA de CV",
+   "act": "Administración de riesgos del grupo (GNP 35%, Peñoles 35%, Palacio 20%)",
+   "c": "interno",
+   "rama": "Palacio",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "GNP RA 2025, estructura corporativa (tabla de subsidiarias y objeto social); Peñoles RA 2025 (JSON), estructura corporativa (subsidiarias y asociadas); Palacio RA 2025, estructura corporativa (asociadas)"
+  },
+  {
+   "n": "Albago SA de CV",
+   "act": "Arrendamiento del terreno del Centro Comercial Santa Fe",
+   "c": "mercantil",
+   "rama": "Palacio",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Palacio RA 2025, estructura corporativa (subsidiarias, actividad y tenencia) (renta)"
+  },
+  {
+   "n": "Altertour SA de CV",
+   "act": "Agencia de viajes",
+   "c": "mercantil",
+   "rama": "Palacio",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Palacio RA 2025, estructura corporativa (subsidiarias, actividad y tenencia)"
+  },
+  {
+   "n": "Alvain SA de CV",
+   "act": "Arrendamiento de la tienda Polanco",
+   "c": "interno",
+   "rama": "Palacio",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Palacio RA 2025, estructura corporativa (subsidiarias, actividad y tenencia)"
+  },
+  {
+   "n": "Clibe SA de CV",
+   "act": "Fusionada en Geres",
+   "c": "interno",
+   "rama": "Palacio",
+   "p": "Mexico",
+   "e": "fusionada 2021",
+   "conf": "alta",
+   "ev": "Palacio RA 2024, fusión en Geres el 31-dic-2021"
+  },
+  {
+   "n": "Comercializadora 1888 SA de CV",
+   "act": "Compra, venta, importación y exportación de mercancías",
+   "c": "mercantil",
+   "rama": "Palacio",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Palacio RA 2025, estructura corporativa (subsidiarias, actividad y tenencia)"
+  },
+  {
+   "n": "Comercializadora el Palacio de Hierro SA de CV",
+   "act": "Otros servicios de apoyo a los negocios",
+   "c": "interno",
+   "rama": "Palacio",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Palacio RA 2025, estructura corporativa (subsidiarias, actividad y tenencia)"
+  },
+  {
+   "n": "Distribuidora PH SA de CV",
+   "act": "Compra, venta, importación y exportación de mercancías",
+   "c": "mercantil",
+   "rama": "Palacio",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Palacio RA 2025, estructura corporativa (subsidiarias, actividad y tenencia)"
+  },
+  {
+   "n": "El Palacio de Hierro SA de CV",
+   "act": "Tiendas departamentales (incluye crédito con tarjeta propia)",
+   "c": "mercantil",
+   "rama": "Palacio",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Palacio RA 2025, estructura corporativa (subsidiarias, actividad y tenencia)"
+  },
+  {
+   "n": "Estacionamientos Comerciales SA",
+   "act": "Otros servicios de apoyo a los negocios (estacionamientos)",
+   "c": "interno",
+   "rama": "Palacio",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Palacio RA 2025, estructura corporativa (subsidiarias, actividad y tenencia)"
+  },
+  {
+   "n": "Fideicomiso Bancomer",
+   "act": "Fideicomiso BBVA 24773-4 (35%); objeto no descrito",
+   "c": "tenencia",
+   "rama": "Palacio",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "baja",
+   "ev": "Palacio RA 2025, estructura corporativa (asociadas)"
+  },
+  {
+   "n": "Geres SA de CV",
+   "act": "Otros servicios de apoyo a los negocios; absorbió a Serdi, Clibe y Palacio Importaciones (2021)",
+   "c": "interno",
+   "rama": "Palacio",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Palacio RA 2025, estructura corporativa (subsidiarias, actividad y tenencia); Palacio RA 2024, fusión en Geres el 31-dic-2021"
+  },
+  {
+   "n": "Grupo Palacio de Hierro SAB de CV",
+   "act": "Controladora de tiendas departamentales",
+   "c": "tenencia",
+   "rama": "Palacio",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Palacio RA 2025, estructura corporativa (subsidiarias, actividad y tenencia)"
+  },
+  {
+   "n": "Importaciones PH SA de CV",
+   "act": "Compra, venta, importación y exportación de mercancías",
+   "c": "mercantil",
+   "rama": "Palacio",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Palacio RA 2025, estructura corporativa (subsidiarias, actividad y tenencia)"
+  },
+  {
+   "n": "Impulsora Diserta SA de CV",
+   "act": "Otros servicios de apoyo a los negocios",
+   "c": "interno",
+   "rama": "Palacio",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Palacio RA 2025, estructura corporativa (subsidiarias, actividad y tenencia)"
+  },
+  {
+   "n": "Inmobiliaria PH Polanco SA de CV",
+   "act": "Arrendar y construir inmuebles",
+   "c": "interno",
+   "rama": "Palacio",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Palacio RA 2025, estructura corporativa (subsidiarias, actividad y tenencia)"
+  },
+  {
+   "n": "Inmobiliaria PH Puebla SA de CV",
+   "act": "Venta y renta de inmuebles",
+   "c": "interno",
+   "rama": "Palacio",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Palacio RA 2025, estructura corporativa (subsidiarias, actividad y tenencia)"
+  },
+  {
+   "n": "Inmobiliaria PH Salamanca SA de CV",
+   "act": "Compra, venta y renta de inmuebles",
+   "c": "interno",
+   "rama": "Palacio",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Palacio RA 2025, estructura corporativa (subsidiarias, actividad y tenencia)"
+  },
+  {
+   "n": "Inmobiliaria PH Santa Fe SA de CV",
+   "act": "Compra, venta y renta de inmuebles",
+   "c": "interno",
+   "rama": "Palacio",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Palacio RA 2025, estructura corporativa (subsidiarias, actividad y tenencia)"
+  },
+  {
+   "n": "Inmobiliaria PH Satelite SA de CV",
+   "act": "Venta y renta de inmuebles",
+   "c": "interno",
+   "rama": "Palacio",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Palacio RA 2025, estructura corporativa (subsidiarias, actividad y tenencia)"
+  },
+  {
+   "n": "Inmobiliaria Serdi SA de CV",
+   "act": "Fusionada en Geres",
+   "c": "interno",
+   "rama": "Palacio",
+   "p": "Mexico",
+   "e": "fusionada 2021",
+   "conf": "alta",
+   "ev": "Palacio RA 2024, fusión en Geres el 31-dic-2021"
+  },
+  {
+   "n": "Inmobiliaria Totolapa Santa Fe SA de CV",
+   "act": "Copropiedad del 20% del Centro Comercial Santa Fe",
+   "c": "mercantil",
+   "rama": "Palacio",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Palacio RA 2025, estructura corporativa (subsidiarias, actividad y tenencia) (renta)"
+  },
+  {
+   "n": "Magenge SA de CV",
+   "act": "Administra y transfiere inmuebles y muebles; inversiones en empresas (70.64%)",
+   "c": "tenencia",
+   "rama": "Palacio",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Palacio RA 2025, estructura corporativa (subsidiarias, actividad y tenencia)"
+  },
+  {
+   "n": "Palacio Importaciones SA de CV",
+   "act": "Fusionada en Geres",
+   "c": "mercantil",
+   "rama": "Palacio",
+   "p": "Mexico",
+   "e": "fusionada 2021",
+   "conf": "alta",
+   "ev": "Palacio RA 2024, fusión en Geres el 31-dic-2021"
+  },
+  {
+   "n": "Polanco Inmobiliaria y Comercial SA de CV",
+   "act": "Arrendamiento",
+   "c": "interno",
+   "rama": "Palacio",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Palacio RA 2025, estructura corporativa (subsidiarias, actividad y tenencia)"
+  },
+  {
+   "n": "Prestadora de Servicios PH SA de CV",
+   "act": "Otros servicios de apoyo a los negocios (personal)",
+   "c": "interno",
+   "rama": "Palacio",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Palacio RA 2025, estructura corporativa (subsidiarias, actividad y tenencia)"
+  },
+  {
+   "n": "Promotora PH Puebla SA de CV",
+   "act": "Venta y renta de inmuebles",
+   "c": "interno",
+   "rama": "Palacio",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Palacio RA 2025, estructura corporativa (subsidiarias, actividad y tenencia)"
+  },
+  {
+   "n": "Servicios Corporativos Bal SA de CV",
+   "act": "Servicios corporativos a todo el grupo; cobra a Palacio y a las demás emisoras",
+   "c": "interno",
+   "rama": "Palacio",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Palacio RA 2025, partes relacionadas; mencionada en los RA de GNP, Profuturo y Peñoles"
+  },
+  {
+   "n": "Super Almacenadora SA de CV",
+   "act": "Prestadora de servicios de personal",
+   "c": "interno",
+   "rama": "Palacio",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Palacio RA 2025, estructura corporativa (subsidiarias, actividad y tenencia)"
+  },
+  {
+   "n": "Arrendadora Mapimí SA de CV",
+   "act": "Arrendamiento",
+   "c": "interno",
+   "rama": "Peñoles",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Peñoles RA 2025 (JSON), estructura corporativa (subsidiarias y asociadas)"
+  },
+  {
+   "n": "Auto Servicio Nuevo Poblado SA de CV",
+   "act": "Sin descripción (TRBC: Advertising & Marketing)",
+   "c": "sin clasificar",
+   "rama": "Peñoles",
+   "p": "Mexico",
+   "e": "?",
+   "conf": "baja",
+   "ev": "TRBC; no aparece en los informes en disco"
+  },
+  {
+   "n": "Bal Holdings Inc",
+   "act": "Vende en EUA la producción de Peñoles",
+   "c": "productivo",
+   "rama": "Peñoles",
+   "p": "United States of America",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Peñoles RA 2025 (JSON), estructura corporativa (subsidiarias y asociadas); Peñoles RA 2025, canales de distribución"
+  },
+  {
+   "n": "Cia Minera La Parrena SA de Cv",
+   "act": "Explotación minera",
+   "c": "productivo",
+   "rama": "Peñoles",
+   "p": "Mexico",
+   "e": "?",
+   "conf": "media",
+   "ev": "TRBC"
+  },
+  {
+   "n": "Compania Minera Pegaso SA de CV",
+   "act": "Explotación minera (oro)",
+   "c": "productivo",
+   "rama": "Peñoles",
+   "p": "Mexico",
+   "e": "?",
+   "conf": "media",
+   "ev": "TRBC"
+  },
+  {
+   "n": "Compania Minera Sabinas SA de CV",
+   "act": "Explotación minera (su plata va a Fresnillo por el contrato Silverstream)",
+   "c": "productivo",
+   "rama": "Peñoles",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Peñoles RA 2025 (JSON), estructura corporativa (subsidiarias y asociadas); Fresnillo Annual Report 2025, p.274 del PDF (contrato Silverstream con la mina Sabinas de Peñoles)"
+  },
+  {
+   "n": "Desarrollos Mineros Capela SA de CV",
+   "act": "Mina polimetálica Capela",
+   "c": "productivo",
+   "rama": "Peñoles",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "media",
+   "ev": "TRBC; Peñoles RA 2025 (JSON), historia de la emisora (Capela)"
+  },
+  {
+   "n": "Desarrollos Mineros Peioles SA de CV",
+   "act": "Explotación minera (nombre con errata)",
+   "c": "productivo",
+   "rama": "Peñoles",
+   "p": "Mexico",
+   "e": "?",
+   "conf": "media",
+   "ev": "TRBC"
+  },
+  {
+   "n": "Exploraciones Mineras Penoles SA de CV",
+   "act": "Exploración minera",
+   "c": "productivo",
+   "rama": "Peñoles",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "baja",
+   "ev": "nombre"
+  },
+  {
+   "n": "Exploradora Rey De Plata SA de CV",
+   "act": "Antiguo nombre del proyecto Capela",
+   "c": "productivo",
+   "rama": "Peñoles",
+   "p": "Mexico",
+   "e": "antiguo",
+   "conf": "alta",
+   "ev": "Peñoles RA 2025 (JSON), historia de la emisora"
+  },
+  {
+   "n": "Fertirey SA de CV",
+   "act": "Fertilizantes (sulfato de amonio)",
+   "c": "productivo",
+   "rama": "Peñoles",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Peñoles RA 2025, marcas y certificaciones"
+  },
+  {
+   "n": "Fuerza Eolica del Istmo SA de CV",
+   "act": "Parque eólico; abastece de electricidad al grupo",
+   "c": "interno",
+   "rama": "Peñoles",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Peñoles RA 2025 (JSON), estructura corporativa (subsidiarias y asociadas)"
+  },
+  {
+   "n": "Industrias Penoles SAB de CV",
+   "act": "Controladora minero-metalúrgica y química",
+   "c": "tenencia",
+   "rama": "Peñoles",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Peñoles RA 2025 (JSON), estructura corporativa (subsidiarias y asociadas)"
+  },
+  {
+   "n": "Infraestructura Penoles SA de CV",
+   "act": "Tenedora de energía e infraestructura",
+   "c": "tenencia",
+   "rama": "Peñoles",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "media",
+   "ev": "TRBC"
+  },
+  {
+   "n": "Linea Coahuila Durango SA de CV",
+   "act": "Ferrocarril que lleva insumos y productos de Química del Rey y de AHMSA (50%, con Grupo Acerero del Norte)",
+   "c": "productivo",
+   "rama": "Peñoles",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Peñoles RA 2025 (JSON), estructura corporativa (subsidiarias y asociadas); Peñoles RA 2025 (JSON), historia de la emisora"
+  },
+  {
+   "n": "Magnelec SA de CV",
+   "act": "Química: óxido de magnesio (Química del Rey)",
+   "c": "productivo",
+   "rama": "Peñoles",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Peñoles RA 2025 (JSON), historia de la emisora"
+  },
+  {
+   "n": "Metalurgica Met-Mex Penoles SA de CV",
+   "act": "Planta metalúrgica no ferrosa y aleaciones (Torreón)",
+   "c": "productivo",
+   "rama": "Peñoles",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Peñoles RA 2025 (JSON), estructura corporativa (subsidiarias y asociadas)"
+  },
+  {
+   "n": "Minas Penoles SA de CV",
+   "act": "Tenedora de las minas de Peñoles",
+   "c": "tenencia",
+   "rama": "Peñoles",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Peñoles RA 2025 (JSON), estructura corporativa (subsidiarias y asociadas)"
+  },
+  {
+   "n": "Minera Bismark SA de CV",
+   "act": "Mina de zinc Bismark (1992-2020)",
+   "c": "productivo",
+   "rama": "Peñoles",
+   "p": "Mexico",
+   "e": "cerrada 2020",
+   "conf": "alta",
+   "ev": "Peñoles RA 2025 (JSON), historia de la emisora"
+  },
+  {
+   "n": "Minera Capela SA de CV",
+   "act": "Explotación minera",
+   "c": "productivo",
+   "rama": "Peñoles",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Peñoles RA 2025 (JSON), estructura corporativa (subsidiarias y asociadas)"
+  },
+  {
+   "n": "Minera Madero SA de CV",
+   "act": "Mina de zinc Francisco I. Madero; suspendida por tiempo indefinido en 2020",
+   "c": "productivo",
+   "rama": "Peñoles",
+   "p": "Mexico",
+   "e": "suspendida 2020",
+   "conf": "alta",
+   "ev": "Peñoles RA 2025 (JSON), historia de la emisora"
+  },
+  {
+   "n": "Minera Maple Unidad Naica SA de CV",
+   "act": "Mina Naica",
+   "c": "productivo",
+   "rama": "Peñoles",
+   "p": "Mexico",
+   "e": "cerrada?",
+   "conf": "media",
+   "ev": "Peñoles RA 2025 (JSON), historia de la emisora (Naica)"
+  },
+  {
+   "n": "Minera Penoles de Chile Ltda",
+   "act": "Exploración en Chile",
+   "c": "productivo",
+   "rama": "Peñoles",
+   "p": "Chile",
+   "e": "vigente",
+   "conf": "baja",
+   "ev": "nombre"
+  },
+  {
+   "n": "Minera Penoles de Peru SA",
+   "act": "Exploración en Perú",
+   "c": "productivo",
+   "rama": "Peñoles",
+   "p": "Peru",
+   "e": "vigente",
+   "conf": "media",
+   "ev": "TRBC + nombre"
+  },
+  {
+   "n": "Minera Roble SA de CV",
+   "act": "Explotación minera",
+   "c": "productivo",
+   "rama": "Peñoles",
+   "p": "Mexico",
+   "e": "?",
+   "conf": "media",
+   "ev": "TRBC"
+  },
+  {
+   "n": "Minera Tizapa SA de CV",
+   "act": "Explotación minera (51%)",
+   "c": "productivo",
+   "rama": "Peñoles",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Peñoles RA 2025 (JSON), estructura corporativa (subsidiarias y asociadas)"
+  },
+  {
+   "n": "Quimica Magna de Mexico SA de CV",
+   "act": "Compañía tenedora de la metalurgia y la química",
+   "c": "tenencia",
+   "rama": "Peñoles",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Peñoles RA 2025 (JSON), estructura corporativa (subsidiarias y asociadas)"
+  },
+  {
+   "n": "Química del Rey SA de CV",
+   "act": "Sulfato de sodio y óxido de magnesio",
+   "c": "productivo",
+   "rama": "Peñoles",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Peñoles RA 2025 (JSON), estructura corporativa (subsidiarias y asociadas)"
+  },
+  {
+   "n": "Servicios Administrativos Penoles SA de CV",
+   "act": "Servicios administrativos",
+   "c": "interno",
+   "rama": "Peñoles",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Peñoles RA 2025 (JSON), estructura corporativa (subsidiarias y asociadas)"
+  },
+  {
+   "n": "Servicios Especializados Peñoles SA de CV",
+   "act": "Servicios administrativos",
+   "c": "interno",
+   "rama": "Peñoles",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Peñoles RA 2025 (JSON), estructura corporativa (subsidiarias y asociadas)"
+  },
+  {
+   "n": "Tecnologia y Servicios del Agua SA de CV",
+   "act": "Servicios de agua",
+   "c": "productivo",
+   "rama": "Peñoles",
+   "p": "Mexico",
+   "e": "?",
+   "conf": "baja",
+   "ev": "nombre"
+  },
+  {
+   "n": "Wideco US Inc",
+   "act": "Proveedor de equipo industrial en EUA; aparece como parte relacionada de Fresnillo",
+   "c": "interno",
+   "rama": "Peñoles",
+   "p": "United States of America",
+   "e": "vigente",
+   "conf": "media",
+   "ev": "TRBC; Fresnillo AR 2025, partes relacionadas"
+  },
+  {
+   "n": "Comercializadora Integral GP SA de CV",
+   "act": "Servicios profesionales y asesoría; disolución anticipada en 2019",
+   "c": "interno",
+   "rama": "Profuturo",
+   "p": "Mexico",
+   "e": "disuelta 2019",
+   "conf": "alta",
+   "ev": "Profuturo RA 2022, subsidiarias"
+  },
+  {
+   "n": "Consultoria Porvenir SA de CV",
+   "act": "Servicios y soporte a afores, Siefores y aseguradoras de pensiones",
+   "c": "interno",
+   "rama": "Profuturo",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Profuturo RA 2025, descripción del negocio (subsidiarias)"
+  },
+  {
+   "n": "Estrategias Porvenir SA de CV",
+   "act": "Sociedad intermedia (aparece en la estructura de Profuturo)",
+   "c": "tenencia",
+   "rama": "Profuturo",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "baja",
+   "ev": "Profuturo RA 2025, descripción del negocio (subsidiarias) (solo el nombre)"
+  },
+  {
+   "n": "Estrategias Profuturo SA de CV",
+   "act": "Sociedad intermedia (sus acciones pasaron de GNP a Grupo Profuturo por escisión)",
+   "c": "tenencia",
+   "rama": "Profuturo",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Profuturo RA 2025, descripción del negocio (subsidiarias)"
+  },
+  {
+   "n": "Grupo Profuturo SAB de CV",
+   "act": "Controladora de afore, pensiones y SOFOM (2 empleados)",
+   "c": "tenencia",
+   "rama": "Profuturo",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Profuturo RA 2025, descripción del negocio (subsidiarias)"
+  },
+  {
+   "n": "Pensiones Profuturo SA de CV",
+   "act": "Nombre antiguo de la tenedora intermedia de la afore (Refinitiv 60%)",
+   "c": "tenencia",
+   "rama": "Profuturo",
+   "p": "Mexico",
+   "e": "antiguo",
+   "conf": "baja",
+   "ev": "TRBC + nombre"
+  },
+  {
+   "n": "Profuturo AFORE SA de CV",
+   "act": "Administra cuentas individuales de retiro (19.9% del mercado, 1.6 billones)",
+   "c": "dinerario",
+   "rama": "Profuturo",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Profuturo RA 2025, descripción del negocio (subsidiarias)"
+  },
+  {
+   "n": "Profuturo Capital SA de CV",
+   "act": "Inversión en capital de otras sociedades",
+   "c": "tenencia",
+   "rama": "Profuturo",
+   "p": "Mexico",
+   "e": "vigente (constituida 2025)",
+   "conf": "alta",
+   "ev": "Profuturo RA 2025, descripción del negocio (subsidiarias)"
+  },
+  {
+   "n": "Profuturo GNP Fondos SA de CV",
+   "act": "Pasó a Créditos Porvenir SOFOM (2019) y luego a Consultoría Porvenir (2020): servicios a afores y aseguradoras",
+   "c": "interno",
+   "rama": "Profuturo",
+   "p": "Mexico",
+   "e": "renombrada 2019",
+   "conf": "alta",
+   "ev": "Profuturo RA 2019; Profuturo RA 2025, descripción del negocio (subsidiarias)"
+  },
+  {
+   "n": "Profuturo GNP SA de CV SOFOM ENR",
+   "act": "Profuturo SOFOM: crédito a jubilados del IMSS y a empleados de Grupo BAL (72,286 créditos)",
+   "c": "dinerario",
+   "rama": "Profuturo",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Profuturo RA 2025, descripción del negocio (subsidiarias)"
+  },
+  {
+   "n": "Profuturo Pensiones SA de CV",
+   "act": "Seguros de pensiones: rentas vitalicias con recursos de las cuentas del IMSS e ISSSTE (35.6% del mercado)",
+   "c": "dinerario",
+   "rama": "Profuturo",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Profuturo RA 2025, descripción del negocio (subsidiarias)"
+  },
+  {
+   "n": "Servicios Integrales GP SA de CV",
+   "act": "Servicios profesionales; sin operaciones desde 2014, disolución 2019",
+   "c": "interno",
+   "rama": "Profuturo",
+   "p": "Mexico",
+   "e": "en liquidación",
+   "conf": "alta",
+   "ev": "Profuturo RA 2025, descripción del negocio (subsidiarias)"
+  }
+ ],
  "graficas": {
   "auto_renta": {
    "tipo": "lineas",

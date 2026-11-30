@@ -44,10 +44,11 @@
       ${c.arbol ? `<figure class="figura ancha arbol-fig"><div class="arbol">${arbol(c.arbol)}</div><figcaption>${c.pie || ""}</figcaption></figure>` : ""}`);
 
     /* 02 · circuitos y peso */
-    const ci = S.circuitos, gCi = ci?.grafica || (d.graficas?.auto_emisoras ? "auto_emisoras" : null);
-    agregar("circuitos", ci?.titulo || "Subsidiarias y circuitos", "Pasos 2 y 3 · subsidiarias por circuito y peso de cada división", (ci || gCi) && `
+    const ci = S.circuitos, gCi = ci?.grafica || (d.graficas?.auto_emisoras ? "auto_emisoras" : null), subs = d.subsidiarias || [];
+    agregar("circuitos", ci?.titulo || "Subsidiarias y circuitos", "Pasos 2 y 3 · subsidiarias por circuito y peso de cada división", (ci || gCi || subs.length) && `
       <div class="s-dos"><div class="s-texto">${ci?.destacado ? `<p class="destacado">${ci.destacado}</p>` : ""}${parrafos(ci?.texto)}</div>${figura(gCi)}</div>
-      ${ci?.conteos ? `<div class="sociedades">${ci.conteos.map(k => `<div style="--n:${k.n}"${k.acento ? ' class="s-prod"' : ""}><b>${k.n}</b> ${k.t}</div>`).join("")}</div><p class="fuente">${ci.pie_conteos || ""}</p>` : ""}`);
+      ${ci?.conteos ? `<div class="sociedades">${ci.conteos.map(k => `<div style="--n:${k.n}"${k.acento ? ' class="s-prod"' : ""}><b>${k.n}</b> ${k.t}</div>`).join("")}</div><p class="fuente">${ci.pie_conteos || ""}</p>` : ""}
+      ${subs.length ? tablaSociedades(subs, d.carpeta) : ""}`);
 
     /* 03 · cuenta del excedente (sale sola de sistema/cascada.csv) */
     const cu = S.cuenta || {}, ca = d.cascada;
@@ -95,7 +96,7 @@
     const fi = S.financiarizacion;
     agregar("financiarizacion", "Qué dice sobre la financiarización", "", fi && `<div class="s-texto">${fi.destacado ? `<p class="destacado">${fi.destacado}</p>` : ""}${parrafos(fi.texto)}</div>`);
     agregar("huecos", "Lo que no sabemos", "", S.huecos && `<ol class="huecos">${S.huecos.map(h => `<li>${h}</li>`).join("")}</ol>`);
-    const fu = S.fuentes || {}, archivos = [...new Set(Object.values(d.graficas || {}).map(x => x.archivo).concat(ca ? [ca.archivo] : [], ev.length ? ["acumulacion/eventos.csv"] : []))];
+    const fu = S.fuentes || {}, archivos = [...new Set(Object.values(d.graficas || {}).map(x => x.archivo).concat(ca ? [ca.archivo] : [], ev.length ? ["acumulacion/eventos.csv"] : [], subs.length ? ["subsidiarias/subsidiarias_circuitos.csv"] : []))];
     agregar("fuentes", "Documentos y fuentes", "", (fu.documentos || fu.tabla || archivos.length) && `
       ${fu.documentos ? `<div class="documentos">${fu.documentos.map(x => `<figure class="foto"><div class="marcador${x.tipo === "facsimil" ? " doc" : ""}${x.imagen ? " con-imagen" : ""}"><span>${x.tipo === "facsimil" ? "Facsímil" : "Fotografía documental"}</span>${x.imagen ? `<img src="${esc(x.imagen)}" alt="${esc(x.pie)}" loading="lazy" onerror="this.remove()">` : ""}</div><figcaption>${x.pie} <span>${x.nota || ""}</span></figcaption></figure>`).join("")}</div>` : ""}
       ${fu.tabla ? `<table class="tabla fuentes-tabla">${fu.tabla.map(f => `<tr><th>${f[0]}</th><td>${f[1]}</td><td><code>${f[2]}</code></td></tr>`).join("")}</table>` : ""}
@@ -135,6 +136,7 @@
     const fc = raiz.querySelector(".f-cascada"); if (fc) Graficas.cascada(fc, d.cascada.pasos);
     const fcomp = raiz.querySelector(".f-comparacion"); if (fcomp) Graficas.comparacion(fcomp, { resaltar: id });
     const fcir = raiz.querySelector(".f-circuito"); if (fcir) Circuitos.dibujar(fcir, id);
+    const fsoc = raiz.querySelector(".sociedades-tabla"); if (fsoc) activarSociedades(fsoc);
 
     if (window.Glosario) Glosario.activar(raiz);
 
@@ -163,6 +165,44 @@
     h += `</div><ol class="lt-lista">${ev.slice(0, corte).map(fila).join("")}</ol>`;
     if (ev.length > corte) h += `<details class="lt-mas"><summary>Ver los ${ev.length - corte} movimientos restantes</summary><ol class="lt-lista">${ev.slice(corte).map(fila).join("")}</ol></details>`;
     return h;
+  }
+
+  /* Qué hace cada sociedad: tabla filtrable por circuito, con buscador. Sale sola de subsidiarias_circuitos.csv. */
+  const ORDEN_CIRC = ["productivo", "mercantil", "dinerario", "cultural", "interno", "tenencia"];
+  const CONF = { alta: "dicho en un informe", media: "actividad en un informe; circuito deducido", baja: "solo por el nombre" };
+  function tablaSociedades(subs, carpeta) {
+    const cuenta = {};
+    subs.forEach(s => cuenta[s.c] = (cuenta[s.c] || 0) + 1);
+    const circs = Object.keys(cuenta).sort((a, b) => ((ORDEN_CIRC.indexOf(a) + 1) || 99) - ((ORDEN_CIRC.indexOf(b) + 1) || 99) || a.localeCompare(b));
+    const vigente = e => !e || /^vigente|^\?$/.test(e);
+    const fila = s => `<tr data-c="${esc(s.c)}" data-txt="${esc((s.n + " " + s.act + " " + s.rama + " " + s.p).toLowerCase())}">
+        <th>${esc(s.n)}${s.rama ? `<small>${esc(s.rama)}</small>` : ""}</th>
+        <td class="so-act">${esc(s.act) || "<span class=\"so-vacio\">sin descripción</span>"}${!vigente(s.e) ? ` <span class="so-estado">${esc(s.e)}</span>` : ""}</td>
+        <td class="so-circ">${esc(s.c)}</td><td>${esc(s.p)}</td>
+        <td class="so-conf so-${esc(s.conf)}" title="${esc(CONF[s.conf] || "")}${s.ev ? " · " + esc(s.ev) : ""}">${esc(s.conf)}</td></tr>`;
+    return `<div class="sociedades-tabla">
+      <h3>Qué hace cada sociedad</h3>
+      <div class="so-controles" role="group" aria-label="Filtrar por circuito">
+        <button type="button" class="activo" data-f="">Todas <span>${subs.length}</span></button>
+        ${circs.map(c => `<button type="button" data-f="${esc(c)}">${esc(c)} <span>${cuenta[c]}</span></button>`).join("")}
+        <input type="search" placeholder="Buscar sociedad o actividad" aria-label="Buscar sociedad o actividad">
+      </div>
+      <div class="so-marco"><table class="so-tabla">
+        <thead><tr><th>Sociedad</th><th>Qué hace</th><th>Circuito</th><th>País</th><th>Confianza</th></tr></thead>
+        <tbody>${subs.map(fila).join("")}</tbody></table></div>
+      <p class="fuente">${subs.length} sociedades, sin las sucursales ni los duplicados. Confianza: <b>alta</b>, la actividad la dice un informe anual o dictaminado; <b>media</b>, la actividad está en un informe pero el circuito es <em>inferencia</em>; <b>baja</b>, solo el nombre. Al pasar el cursor por la confianza se ve la evidencia. Fuente: <code>${esc(carpeta)}/subsidiarias/subsidiarias_circuitos.csv</code>.</p>
+    </div>`;
+  }
+  function activarSociedades(cont) {
+    let f = "", q = "";
+    const filas = [...cont.querySelectorAll("tbody tr")];
+    const aplicar = () => filas.forEach(tr => tr.hidden = (f && tr.dataset.c !== f) || (q && !tr.dataset.txt.includes(q)));
+    cont.querySelectorAll("button[data-f]").forEach(b => b.addEventListener("click", () => {
+      f = b.dataset.f;
+      cont.querySelectorAll("button[data-f]").forEach(x => x.classList.toggle("activo", x === b));
+      aplicar();
+    }));
+    cont.querySelector("input").addEventListener("input", e => { q = e.target.value.trim().toLowerCase(); aplicar(); });
   }
 
   function pendiente(d) {

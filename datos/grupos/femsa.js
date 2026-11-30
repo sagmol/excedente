@@ -1728,5 +1728,1117 @@
    "monto": "",
    "dato": "dato"
   }
+ ],
+ "subsidiarias": [
+  {
+   "n": "Beta San Miguel SA de CV",
+   "act": "Insumos de KOF (azúcar, reciclado de PET, máquinas de café)",
+   "c": "productivo",
+   "rama": "Coca-Cola FEMSA",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "baja",
+   "ev": "nombre y TRBC"
+  },
+  {
+   "n": "Coca Cola Philippines Inc",
+   "act": "Embotellado y distribución de bebidas (Coca-Cola FEMSA y asociadas)",
+   "c": "productivo",
+   "rama": "Coca-Cola FEMSA",
+   "p": "Philippines",
+   "e": "vendida 2018",
+   "conf": "media",
+   "ev": "TRBC «Non-Alcoholic Beverages»; actividad de KOF: 20-F 2025, p. F-9; venta: 20-F 2020, p. F-6 (operaciones discontinuas 2018)"
+  },
+  {
+   "n": "Compania Panamena de Bebidas SAPI SA de CV",
+   "act": "Embotellado y distribución de bebidas (Coca-Cola FEMSA y asociadas)",
+   "c": "productivo",
+   "rama": "Coca-Cola FEMSA",
+   "p": "Panama",
+   "e": "vigente",
+   "conf": "media",
+   "ev": "TRBC «Non-Alcoholic Beverages»; actividad de KOF: 20-F 2025, p. F-9"
+  },
+  {
+   "n": "Dispensadoras de Cafe SAPI de CV",
+   "act": "Insumos de KOF (azúcar, reciclado de PET, máquinas de café)",
+   "c": "productivo",
+   "rama": "Coca-Cola FEMSA",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "baja",
+   "ev": "nombre y TRBC"
+  },
+  {
+   "n": "Estancia Hidromineral De Itabirito Ltda",
+   "act": "Embotellado y distribución de bebidas (Coca-Cola FEMSA y asociadas)",
+   "c": "productivo",
+   "rama": "Coca-Cola FEMSA",
+   "p": "Brazil",
+   "e": "vigente",
+   "conf": "media",
+   "ev": "TRBC «Non-Alcoholic Beverages»; actividad de KOF: 20-F 2025, p. F-9"
+  },
+  {
+   "n": "Fountain Agua Mineral Ltda",
+   "act": "Embotellado y distribución de bebidas (Coca-Cola FEMSA y asociadas)",
+   "c": "productivo",
+   "rama": "Coca-Cola FEMSA",
+   "p": "Brazil",
+   "e": "vigente",
+   "conf": "media",
+   "ev": "TRBC «Non-Alcoholic Beverages»; actividad de KOF: 20-F 2025, p. F-9"
+  },
+  {
+   "n": "Industria Envasadora de Queretaro SA de CV",
+   "act": "Embotellado y distribución de bebidas (Coca-Cola FEMSA y asociadas)",
+   "c": "productivo",
+   "rama": "Coca-Cola FEMSA",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "media",
+   "ev": "TRBC «Non-Alcoholic Beverages»; actividad de KOF: 20-F 2025, p. F-9"
+  },
+  {
+   "n": "Industria Mexicana de Reciclaje SA de CV",
+   "act": "Insumos de KOF (azúcar, reciclado de PET, máquinas de café)",
+   "c": "productivo",
+   "rama": "Coca-Cola FEMSA",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "baja",
+   "ev": "nombre y TRBC"
+  },
+  {
+   "n": "KSP Participacoes SA",
+   "act": "Sociedad tenedora",
+   "c": "tenencia",
+   "rama": "Coca-Cola FEMSA",
+   "p": "Brazil",
+   "e": "vigente",
+   "conf": "media",
+   "ev": "TRBC «Investment Holding» o nombre; CIBSA y Emprex: 20-F 2025, p. 20"
+  },
+  {
+   "n": "Leao Alimentos e Bebidas Ltda",
+   "act": "Embotellado y distribución de bebidas (Coca-Cola FEMSA y asociadas)",
+   "c": "productivo",
+   "rama": "Coca-Cola FEMSA",
+   "p": "Brazil",
+   "e": "vigente",
+   "conf": "media",
+   "ev": "TRBC «Non-Alcoholic Beverages»; actividad de KOF: 20-F 2025, p. F-9"
+  },
+  {
+   "n": "Promotora Industrial Azucarera SA de CV",
+   "act": "Insumos de KOF (azúcar, reciclado de PET, máquinas de café)",
+   "c": "productivo",
+   "rama": "Coca-Cola FEMSA",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "baja",
+   "ev": "nombre y TRBC"
+  },
+  {
+   "n": "Ubi 3 Participacoes Ltda",
+   "act": "Sociedad tenedora",
+   "c": "tenencia",
+   "rama": "Coca-Cola FEMSA",
+   "p": "Brazil",
+   "e": "vigente",
+   "conf": "media",
+   "ev": "TRBC «Investment Holding» o nombre; CIBSA y Emprex: 20-F 2025, p. 20"
+  },
+  {
+   "n": "AGV Logistica SA",
+   "act": "Logística de carga a terceros",
+   "c": "productivo",
+   "rama": "FEMSA",
+   "p": "Brazil",
+   "e": "vendida 2025",
+   "conf": "media",
+   "ev": "TRBC «Logistics» / «Business Support»; venta: 20-F 2025, p. F-8 y nota 4.3.2"
+  },
+  {
+   "n": "Alpunto Brasil Refrigeradores E Servicos Ltda",
+   "act": "Refrigeradores comerciales y plásticos (Imbera y PTM)",
+   "c": "productivo",
+   "rama": "FEMSA",
+   "p": "Brazil",
+   "e": "vendida 2024 (Imbera) / 2025 (PTM)",
+   "conf": "media",
+   "ev": "TRBC y nombre; venta: 20-F 2025, p. F-8 y nota 4.3.2"
+  },
+  {
+   "n": "Backfactory GmbH",
+   "act": "Panadería y comida para llevar en tiendas propias (Valora, Doña Tota)",
+   "c": "mercantil",
+   "rama": "FEMSA",
+   "p": "Germany",
+   "e": "vigente",
+   "conf": "media",
+   "ev": "TRBC «Food Processing» o «Restaurants»; Valora: 20-F 2025, p. F-9"
+  },
+  {
+   "n": "Bhg Bahnhofs Handels Vertriebs",
+   "act": "Kioscos y tiendas de conveniencia (Proximidad Europa)",
+   "c": "mercantil",
+   "rama": "FEMSA",
+   "p": "Germany",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "20-F 2025, p. F-9 (marcas k kiosk, Press & Books, avec)"
+  },
+  {
+   "n": "Brezelbaeckerei Ditsch GmbH",
+   "act": "Panadería y comida para llevar en tiendas propias (Valora, Doña Tota)",
+   "c": "mercantil",
+   "rama": "FEMSA",
+   "p": "Germany",
+   "e": "vigente",
+   "conf": "media",
+   "ev": "TRBC «Food Processing» o «Restaurants»; Valora: 20-F 2025, p. F-9"
+  },
+  {
+   "n": "Brezelkonig AG",
+   "act": "Panadería y comida para llevar en tiendas propias (Valora, Doña Tota)",
+   "c": "mercantil",
+   "rama": "FEMSA",
+   "p": "Switzerland",
+   "e": "vigente",
+   "conf": "media",
+   "ev": "TRBC «Food Processing» o «Restaurants»; Valora: 20-F 2025, p. F-9"
+  },
+  {
+   "n": "CB Equity LLP",
+   "act": "Sociedad tenedora",
+   "c": "tenencia",
+   "rama": "FEMSA",
+   "p": "United Kingdom",
+   "e": "vigente",
+   "conf": "media",
+   "ev": "TRBC «Investment Holding» o nombre; CIBSA y Emprex: 20-F 2025, p. 20"
+  },
+  {
+   "n": "CVI Refrigerantes Ltda",
+   "act": "Embotellado y distribución de bebidas (Coca-Cola FEMSA y asociadas)",
+   "c": "productivo",
+   "rama": "FEMSA",
+   "p": "Brazil",
+   "e": "vigente",
+   "conf": "media",
+   "ev": "TRBC «Non-Alcoholic Beverages»; actividad de KOF: 20-F 2025, p. F-9"
+  },
+  {
+   "n": "Cadena Comercial OXXO SA de CV",
+   "act": "Tiendas de proximidad (OXXO, OK Market, Bara)",
+   "c": "mercantil",
+   "rama": "FEMSA",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "20-F 2025, p. F-9 (nota 1)"
+  },
+  {
+   "n": "Cadena Comercial Oxxo Colombia S A S",
+   "act": "Tiendas de proximidad (OXXO, OK Market, Bara)",
+   "c": "mercantil",
+   "rama": "FEMSA",
+   "p": "Colombia",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "20-F 2025, p. F-9 (nota 1)"
+  },
+  {
+   "n": "Cadena Comercial de Farmacias SAPI de CV",
+   "act": "Farmacias y cosméticos (División Salud)",
+   "c": "mercantil",
+   "rama": "FEMSA",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "media",
+   "ev": "TRBC «Drug Retailers»; 20-F 2025, p. F-9"
+  },
+  {
+   "n": "Cadena De Comida Mexicana SAPI De CV",
+   "act": "Panadería y comida para llevar en tiendas propias (Valora, Doña Tota)",
+   "c": "mercantil",
+   "rama": "FEMSA",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "media",
+   "ev": "TRBC «Food Processing» o «Restaurants»; Valora: 20-F 2025, p. F-9"
+  },
+  {
+   "n": "CeTeGe Ltd & Co. KG",
+   "act": "Panadería y comida para llevar en tiendas propias (Valora, Doña Tota)",
+   "c": "mercantil",
+   "rama": "FEMSA",
+   "p": "Germany",
+   "e": "vigente",
+   "conf": "media",
+   "ev": "TRBC «Food Processing» o «Restaurants»; Valora: 20-F 2025, p. F-9"
+  },
+  {
+   "n": "Coca Cola Femsa de Buenos Aires SA",
+   "act": "Embotellado y distribución de bebidas (Coca-Cola FEMSA y asociadas)",
+   "c": "productivo",
+   "rama": "FEMSA",
+   "p": "Argentina",
+   "e": "vigente",
+   "conf": "media",
+   "ev": "TRBC «Non-Alcoholic Beverages»; actividad de KOF: 20-F 2025, p. F-9"
+  },
+  {
+   "n": "Coca-Cola FEMSA de Venezuela SA",
+   "act": "Embotellado y distribución de bebidas (Coca-Cola FEMSA y asociadas)",
+   "c": "productivo",
+   "rama": "FEMSA",
+   "p": "Venezuela",
+   "e": "vigente",
+   "conf": "media",
+   "ev": "TRBC «Non-Alcoholic Beverages»; actividad de KOF: 20-F 2025, p. F-9"
+  },
+  {
+   "n": "Coca-Cola Femsa SAB de CV",
+   "act": "Embotellado y distribución de bebidas (Coca-Cola FEMSA y asociadas)",
+   "c": "productivo",
+   "rama": "FEMSA",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "media",
+   "ev": "TRBC «Non-Alcoholic Beverages»; actividad de KOF: 20-F 2025, p. F-9"
+  },
+  {
+   "n": "Coca-Cola Femsa de Panama SA",
+   "act": "Embotellado y distribución de bebidas (Coca-Cola FEMSA y asociadas)",
+   "c": "productivo",
+   "rama": "FEMSA",
+   "p": "Panama",
+   "e": "vigente",
+   "conf": "media",
+   "ev": "TRBC «Non-Alcoholic Beverages»; actividad de KOF: 20-F 2025, p. F-9"
+  },
+  {
+   "n": "Comercial Big John Ltda",
+   "act": "Tiendas de proximidad (OXXO, OK Market, Bara)",
+   "c": "mercantil",
+   "rama": "FEMSA",
+   "p": "Chile",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "20-F 2025, p. F-9 (nota 1)"
+  },
+  {
+   "n": "Comercial Maicao Spa",
+   "act": "Farmacias y cosméticos (División Salud)",
+   "c": "mercantil",
+   "rama": "FEMSA",
+   "p": "Chile",
+   "e": "vigente",
+   "conf": "media",
+   "ev": "TRBC «Drug Retailers»; 20-F 2025, p. F-9"
+  },
+  {
+   "n": "Comercializadora Y Productora De Bebidas Los Volcanes SA",
+   "act": "Embotellado y distribución de bebidas (Coca-Cola FEMSA y asociadas)",
+   "c": "productivo",
+   "rama": "FEMSA",
+   "p": "Guatemala",
+   "e": "vigente",
+   "conf": "media",
+   "ev": "TRBC «Non-Alcoholic Beverages»; actividad de KOF: 20-F 2025, p. F-9"
+  },
+  {
+   "n": "Compania Internacional de Bebidas SA de CV",
+   "act": "Sociedad tenedora",
+   "c": "tenencia",
+   "rama": "FEMSA",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "media",
+   "ev": "TRBC «Investment Holding» o nombre; CIBSA y Emprex: 20-F 2025, p. 20"
+  },
+  {
+   "n": "Controladora De Inversiones En Bebidas Refrescantes Sociedad Ltda",
+   "act": "Sociedad tenedora",
+   "c": "tenencia",
+   "rama": "FEMSA",
+   "p": "Spain",
+   "e": "vigente",
+   "conf": "media",
+   "ev": "TRBC «Investment Holding» o nombre; CIBSA y Emprex: 20-F 2025, p. 20"
+  },
+  {
+   "n": "Controladora Interamericana de Bebidas S de RL de CV",
+   "act": "Sociedad tenedora",
+   "c": "tenencia",
+   "rama": "FEMSA",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "media",
+   "ev": "TRBC «Investment Holding» o nombre; CIBSA y Emprex: 20-F 2025, p. 20"
+  },
+  {
+   "n": "Convenience Concept GmbH",
+   "act": "Kioscos y tiendas de conveniencia (Proximidad Europa)",
+   "c": "mercantil",
+   "rama": "FEMSA",
+   "p": "Germany",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "20-F 2025, p. F-9 (marcas k kiosk, Press & Books, avec)"
+  },
+  {
+   "n": "Corporacion Interamericana de Bebidas SA de CV",
+   "act": "Embotellado y distribución de bebidas (Coca-Cola FEMSA y asociadas)",
+   "c": "productivo",
+   "rama": "FEMSA",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "media",
+   "ev": "TRBC «Non-Alcoholic Beverages»; actividad de KOF: 20-F 2025, p. F-9"
+  },
+  {
+   "n": "Defa SA de CV",
+   "act": "Farmacias y cosméticos (División Salud)",
+   "c": "mercantil",
+   "rama": "FEMSA",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "media",
+   "ev": "TRBC «Drug Retailers»; 20-F 2025, p. F-9"
+  },
+  {
+   "n": "Distribuidora y Manufacturera del Valle de Mexico S de RL de CV",
+   "act": "Embotellado y distribución de bebidas (Coca-Cola FEMSA y asociadas)",
+   "c": "productivo",
+   "rama": "FEMSA",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "media",
+   "ev": "TRBC «Non-Alcoholic Beverages»; actividad de KOF: 20-F 2025, p. F-9"
+  },
+  {
+   "n": "Ditsch Usa LLC",
+   "act": "Panadería y comida para llevar en tiendas propias (Valora, Doña Tota)",
+   "c": "mercantil",
+   "rama": "FEMSA",
+   "p": "United States of America",
+   "e": "vigente",
+   "conf": "media",
+   "ev": "TRBC «Food Processing» o «Restaurants»; Valora: 20-F 2025, p. F-9"
+  },
+  {
+   "n": "Division Maquinaria SA de CV",
+   "act": "Refrigeradores comerciales y plásticos (Imbera y PTM)",
+   "c": "productivo",
+   "rama": "FEMSA",
+   "p": "Mexico",
+   "e": "vendida 2024 (Imbera) / 2025 (PTM)",
+   "conf": "media",
+   "ev": "TRBC y nombre; venta: 20-F 2025, p. F-8 y nota 4.3.2"
+  },
+  {
+   "n": "Embotelladora Del Huila S A",
+   "act": "Embotellado y distribución de bebidas (Coca-Cola FEMSA y asociadas)",
+   "c": "productivo",
+   "rama": "FEMSA",
+   "p": "Colombia",
+   "e": "vigente",
+   "conf": "media",
+   "ev": "TRBC «Non-Alcoholic Beverages»; actividad de KOF: 20-F 2025, p. F-9"
+  },
+  {
+   "n": "Engelschioen Marwell Hauge AS",
+   "act": "Farmacias y cosméticos (División Salud)",
+   "c": "mercantil",
+   "rama": "FEMSA",
+   "p": "Norway",
+   "e": "vigente",
+   "conf": "media",
+   "ev": "TRBC «Drug Retailers»; 20-F 2025, p. F-9"
+  },
+  {
+   "n": "FEMSA Comercio SA de CV",
+   "act": "Tiendas de proximidad (OXXO, OK Market, Bara)",
+   "c": "mercantil",
+   "rama": "FEMSA",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "20-F 2025, p. F-9 (nota 1)"
+  },
+  {
+   "n": "FarmaCon SA de CV",
+   "act": "Farmacias y cosméticos (División Salud)",
+   "c": "mercantil",
+   "rama": "FEMSA",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "media",
+   "ev": "TRBC «Drug Retailers»; 20-F 2025, p. F-9"
+  },
+  {
+   "n": "Farmacias Cruz Verde Spa",
+   "act": "Farmacias y cosméticos (División Salud)",
+   "c": "mercantil",
+   "rama": "FEMSA",
+   "p": "Chile",
+   "e": "vigente",
+   "conf": "media",
+   "ev": "TRBC «Drug Retailers»; 20-F 2025, p. F-9"
+  },
+  {
+   "n": "Farmacias Moderna SA de CV",
+   "act": "Farmacias y cosméticos (División Salud)",
+   "c": "mercantil",
+   "rama": "FEMSA",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "media",
+   "ev": "TRBC «Drug Retailers»; 20-F 2025, p. F-9"
+  },
+  {
+   "n": "Femsa Empaques SA de CV",
+   "act": "Refrigeradores comerciales y plásticos (Imbera y PTM)",
+   "c": "productivo",
+   "rama": "FEMSA",
+   "p": "Mexico",
+   "e": "vendida 2024 (Imbera) / 2025 (PTM)",
+   "conf": "media",
+   "ev": "TRBC y nombre; venta: 20-F 2025, p. F-8 y nota 4.3.2"
+  },
+  {
+   "n": "Fomento Economico Mexicano SAB de CV",
+   "act": "Controladora del grupo",
+   "c": "tenencia",
+   "rama": "FEMSA",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "20-F 2025, p. F-9 (nota 1)"
+  },
+  {
+   "n": "Frittenwerk Dortmund GmbH & Co KG",
+   "act": "Panadería y comida para llevar en tiendas propias (Valora, Doña Tota)",
+   "c": "mercantil",
+   "rama": "FEMSA",
+   "p": "Germany",
+   "e": "vigente",
+   "conf": "media",
+   "ev": "TRBC «Food Processing» o «Restaurants»; Valora: 20-F 2025, p. F-9"
+  },
+  {
+   "n": "Frittenwerk GmbH",
+   "act": "Panadería y comida para llevar en tiendas propias (Valora, Doña Tota)",
+   "c": "mercantil",
+   "rama": "FEMSA",
+   "p": "Germany",
+   "e": "vigente",
+   "conf": "media",
+   "ev": "TRBC «Food Processing» o «Restaurants»; Valora: 20-F 2025, p. F-9"
+  },
+  {
+   "n": "Frittenwerk Hamburg & GmbH Co KG",
+   "act": "Panadería y comida para llevar en tiendas propias (Valora, Doña Tota)",
+   "c": "mercantil",
+   "rama": "FEMSA",
+   "p": "Germany",
+   "e": "vigente",
+   "conf": "media",
+   "ev": "TRBC «Food Processing» o «Restaurants»; Valora: 20-F 2025, p. F-9"
+  },
+  {
+   "n": "Frittenwerk Oberhausen & GmbH Co KG",
+   "act": "Panadería y comida para llevar en tiendas propias (Valora, Doña Tota)",
+   "c": "mercantil",
+   "rama": "FEMSA",
+   "p": "Germany",
+   "e": "vigente",
+   "conf": "media",
+   "ev": "TRBC «Food Processing» o «Restaurants»; Valora: 20-F 2025, p. F-9"
+  },
+  {
+   "n": "Grupo Alimentos Mexicanos SA de CV",
+   "act": "Servicios administrativos al grupo",
+   "c": "interno",
+   "rama": "FEMSA",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "media",
+   "ev": "TRBC «Business Support Services» o nombre"
+  },
+  {
+   "n": "Grupo Embotellador Cimsa S De RL De CV",
+   "act": "Embotellado y distribución de bebidas (Coca-Cola FEMSA y asociadas)",
+   "c": "productivo",
+   "rama": "FEMSA",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "media",
+   "ev": "TRBC «Non-Alcoholic Beverages»; actividad de KOF: 20-F 2025, p. F-9"
+  },
+  {
+   "n": "Grupo Industrial Emprex SA de CV",
+   "act": "Sociedad tenedora",
+   "c": "tenencia",
+   "rama": "FEMSA",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "media",
+   "ev": "TRBC «Investment Holding» o nombre; CIBSA y Emprex: 20-F 2025, p. 20"
+  },
+  {
+   "n": "Heineken N.V. y Heineken Holding N.V. (14.76% económico; asociada hasta 2023)",
+   "act": "Cerveza (asociada; método de participación)",
+   "c": "asociada (fuera del perímetro)",
+   "rama": "FEMSA",
+   "p": "Netherlands",
+   "e": "vendida 2023",
+   "conf": "alta",
+   "ev": "Atlas FEMSA (propiedad.heineken), 20-F 2017 p. 22; venta: 20-F 2025, p. F-8 (133,222 millones en 2023; 7,598 en 2025)"
+  },
+  {
+   "n": "INDUSTRIA NACIONAL DE REFRESCOS SA",
+   "act": "Embotellado y distribución de bebidas (Coca-Cola FEMSA y asociadas)",
+   "c": "productivo",
+   "rama": "FEMSA",
+   "p": "Nicaragua",
+   "e": "vigente",
+   "conf": "media",
+   "ev": "TRBC «Non-Alcoholic Beverages»; actividad de KOF: 20-F 2025, p. F-9"
+  },
+  {
+   "n": "Impulsora Mercados De Mexico SA de CV",
+   "act": "Tiendas de proximidad (OXXO, OK Market, Bara)",
+   "c": "mercantil",
+   "rama": "FEMSA",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "20-F 2025, p. F-9 (nota 1)"
+  },
+  {
+   "n": "Industria Internacional De Refrescos SA de CV",
+   "act": "Embotellado y distribución de bebidas (Coca-Cola FEMSA y asociadas)",
+   "c": "productivo",
+   "rama": "FEMSA",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "media",
+   "ev": "TRBC «Non-Alcoholic Beverages»; actividad de KOF: 20-F 2025, p. F-9"
+  },
+  {
+   "n": "Industria Metalica De Leon S De RL De CV",
+   "act": "Refrigeradores comerciales y plásticos (Imbera y PTM)",
+   "c": "productivo",
+   "rama": "FEMSA",
+   "p": "Mexico",
+   "e": "vendida 2024 (Imbera) / 2025 (PTM)",
+   "conf": "media",
+   "ev": "TRBC y nombre; venta: 20-F 2025, p. F-8 y nota 4.3.2"
+  },
+  {
+   "n": "Industria Nacional de Gaseosas SA",
+   "act": "Embotellado y distribución de bebidas (Coca-Cola FEMSA y asociadas)",
+   "c": "productivo",
+   "rama": "FEMSA",
+   "p": "Colombia",
+   "e": "vigente",
+   "conf": "media",
+   "ev": "TRBC «Non-Alcoholic Beverages»; actividad de KOF: 20-F 2025, p. F-9"
+  },
+  {
+   "n": "Inversiones En Bebidas Refrescantes Iberica Slu",
+   "act": "Sociedad tenedora",
+   "c": "tenencia",
+   "rama": "FEMSA",
+   "p": "Spain",
+   "e": "vigente",
+   "conf": "media",
+   "ev": "TRBC «Investment Holding» o nombre; CIBSA y Emprex: 20-F 2025, p. 20"
+  },
+  {
+   "n": "Jugos del Valle SAPI de CV",
+   "act": "Embotellado y distribución de bebidas (Coca-Cola FEMSA y asociadas)",
+   "c": "productivo",
+   "rama": "FEMSA",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "media",
+   "ev": "TRBC «Non-Alcoholic Beverages»; actividad de KOF: 20-F 2025, p. F-9"
+  },
+  {
+   "n": "Juvasa Servicios SA de CV",
+   "act": "Servicios administrativos al grupo",
+   "c": "interno",
+   "rama": "FEMSA",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "media",
+   "ev": "TRBC «Business Support Services» o nombre"
+  },
+  {
+   "n": "Konrad Wittwer Bahnhofsbuchhandlungen GmbH",
+   "act": "Kioscos y tiendas de conveniencia (Proximidad Europa)",
+   "c": "mercantil",
+   "rama": "FEMSA",
+   "p": "Germany",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "20-F 2025, p. F-9 (marcas k kiosk, Press & Books, avec)"
+  },
+  {
+   "n": "Kristine Oversease SAPI De CV",
+   "act": "Sociedad tenedora",
+   "c": "tenencia",
+   "rama": "FEMSA",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "media",
+   "ev": "TRBC «Investment Holding» o nombre; CIBSA y Emprex: 20-F 2025, p. 20"
+  },
+  {
+   "n": "LS Distribution Suisse SA",
+   "act": "Kioscos y tiendas de conveniencia (Proximidad Europa)",
+   "c": "mercantil",
+   "rama": "FEMSA",
+   "p": "Switzerland",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "20-F 2025, p. F-9 (marcas k kiosk, Press & Books, avec)"
+  },
+  {
+   "n": "Messageries du Livre SARL",
+   "act": "Kioscos y tiendas de conveniencia (Proximidad Europa)",
+   "c": "mercantil",
+   "rama": "FEMSA",
+   "p": "Luxembourg",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "20-F 2025, p. F-9 (marcas k kiosk, Press & Books, avec)"
+  },
+  {
+   "n": "Metalicos Alpunto SA de CV",
+   "act": "Refrigeradores comerciales y plásticos (Imbera y PTM)",
+   "c": "productivo",
+   "rama": "FEMSA",
+   "p": "Mexico",
+   "e": "vendida 2024 (Imbera) / 2025 (PTM)",
+   "conf": "media",
+   "ev": "TRBC y nombre; venta: 20-F 2025, p. F-8 y nota 4.3.2"
+  },
+  {
+   "n": "Montevideo Refrescos SRL",
+   "act": "Embotellado y distribución de bebidas (Coca-Cola FEMSA y asociadas)",
+   "c": "productivo",
+   "rama": "FEMSA",
+   "p": "Uruguay",
+   "e": "vigente",
+   "conf": "media",
+   "ev": "TRBC «Non-Alcoholic Beverages»; actividad de KOF: 20-F 2025, p. F-9"
+  },
+  {
+   "n": "OK Market SA",
+   "act": "Tiendas de proximidad (OXXO, OK Market, Bara)",
+   "c": "mercantil",
+   "rama": "FEMSA",
+   "p": "Chile",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "20-F 2025, p. F-9 (nota 1)"
+  },
+  {
+   "n": "Operadora De Franquicias Gorditas Doia Tota SA de CV",
+   "act": "Panadería y comida para llevar en tiendas propias (Valora, Doña Tota)",
+   "c": "mercantil",
+   "rama": "FEMSA",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "media",
+   "ev": "TRBC «Food Processing» o «Restaurants»; Valora: 20-F 2025, p. F-9"
+  },
+  {
+   "n": "Plagemann Lebensmittelhandels GmbH & Co KG",
+   "act": "Panadería y comida para llevar en tiendas propias (Valora, Doña Tota)",
+   "c": "mercantil",
+   "rama": "FEMSA",
+   "p": "Austria",
+   "e": "vigente",
+   "conf": "media",
+   "ev": "TRBC «Food Processing» o «Restaurants»; Valora: 20-F 2025, p. F-9"
+  },
+  {
+   "n": "Plasticos Tecnicos Mexicanos Total SA de CV",
+   "act": "Refrigeradores comerciales y plásticos (Imbera y PTM)",
+   "c": "productivo",
+   "rama": "FEMSA",
+   "p": "Mexico",
+   "e": "vendida 2024 (Imbera) / 2025 (PTM)",
+   "conf": "media",
+   "ev": "TRBC y nombre; venta: 20-F 2025, p. F-8 y nota 4.3.2"
+  },
+  {
+   "n": "Pretzel Baron",
+   "act": "Panadería y comida para llevar en tiendas propias (Valora, Doña Tota)",
+   "c": "mercantil",
+   "rama": "FEMSA",
+   "p": "United States of America",
+   "e": "vigente",
+   "conf": "media",
+   "ev": "TRBC «Food Processing» o «Restaurants»; Valora: 20-F 2025, p. F-9"
+  },
+  {
+   "n": "Propimex S de RL de CV",
+   "act": "Embotellado y distribución de bebidas (Coca-Cola FEMSA y asociadas)",
+   "c": "productivo",
+   "rama": "FEMSA",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "media",
+   "ev": "TRBC «Non-Alcoholic Beverages»; actividad de KOF: 20-F 2025, p. F-9"
+  },
+  {
+   "n": "Restaurant Depot LLC",
+   "act": "Mayoreo para restaurantes (Jetro, EUA)",
+   "c": "mercantil",
+   "rama": "FEMSA",
+   "p": "United States of America",
+   "e": "vendida 2023-2024",
+   "conf": "media",
+   "ev": "20-F 2025, p. F-8; venta: 20-F 2025, p. F-8 (Jetro Restaurant Depot)"
+  },
+  {
+   "n": "SOC Comercial Farmaceutica SA",
+   "act": "Farmacias y cosméticos (División Salud)",
+   "c": "mercantil",
+   "rama": "FEMSA",
+   "p": "Chile",
+   "e": "vigente",
+   "conf": "media",
+   "ev": "TRBC «Drug Retailers»; 20-F 2025, p. F-9"
+  },
+  {
+   "n": "Salty Snacks Delicatessen GmbH",
+   "act": "Panadería y comida para llevar en tiendas propias (Valora, Doña Tota)",
+   "c": "mercantil",
+   "rama": "FEMSA",
+   "p": "Germany",
+   "e": "vigente",
+   "conf": "media",
+   "ev": "TRBC «Food Processing» o «Restaurants»; Valora: 20-F 2025, p. F-9"
+  },
+  {
+   "n": "Santa Clara Mercantil De Pachuca S De RL De CV",
+   "act": "Embotellado y distribución de bebidas (Coca-Cola FEMSA y asociadas)",
+   "c": "productivo",
+   "rama": "FEMSA",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "media",
+   "ev": "TRBC «Non-Alcoholic Beverages»; actividad de KOF: 20-F 2025, p. F-9"
+  },
+  {
+   "n": "Scandinavian Cosmetics AB",
+   "act": "Farmacias y cosméticos (División Salud)",
+   "c": "mercantil",
+   "rama": "FEMSA",
+   "p": "Sweden",
+   "e": "vigente",
+   "conf": "media",
+   "ev": "TRBC «Drug Retailers»; 20-F 2025, p. F-9"
+  },
+  {
+   "n": "Servicios Administrativos Jugos De Valle SA de CV",
+   "act": "Servicios administrativos al grupo",
+   "c": "interno",
+   "rama": "FEMSA",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "media",
+   "ev": "TRBC «Business Support Services» o nombre"
+  },
+  {
+   "n": "Servicios Refresqueros del Golfo y Bajio S de RL de CV",
+   "act": "Servicios administrativos al grupo",
+   "c": "interno",
+   "rama": "FEMSA",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "media",
+   "ev": "TRBC «Business Support Services» o nombre"
+  },
+  {
+   "n": "Solistica SA de CV",
+   "act": "Logística de carga a terceros",
+   "c": "productivo",
+   "rama": "FEMSA",
+   "p": "Mexico",
+   "e": "vendida 2025",
+   "conf": "media",
+   "ev": "TRBC «Logistics» / «Business Support»; venta: 20-F 2025, p. F-8 y nota 4.3.2"
+  },
+  {
+   "n": "Spaipa SA Industria Brasileira de Bebidas",
+   "act": "Embotellado y distribución de bebidas (Coca-Cola FEMSA y asociadas)",
+   "c": "productivo",
+   "rama": "FEMSA",
+   "p": "Brazil",
+   "e": "vigente",
+   "conf": "media",
+   "ev": "TRBC «Non-Alcoholic Beverages»; actividad de KOF: 20-F 2025, p. F-9"
+  },
+  {
+   "n": "Spal Industria Brasileira de Bebidas SA",
+   "act": "Embotellado y distribución de bebidas (Coca-Cola FEMSA y asociadas)",
+   "c": "productivo",
+   "rama": "FEMSA",
+   "p": "Brazil",
+   "e": "vigente",
+   "conf": "media",
+   "ev": "TRBC «Non-Alcoholic Beverages»; actividad de KOF: 20-F 2025, p. F-9"
+  },
+  {
+   "n": "Spin (Spin by OXXO, Spin Premia, NetPay, negocio de efectivo de Conekta / OXXO Pay)",
+   "act": "Monedero electrónico y tarjeta de débito, crédito al consumo, pagos para comercios, lealtad",
+   "c": "dinerario",
+   "rama": "FEMSA",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "20-F 2025, p. 46 («Spin by OXXO is a debit card and digital wallet ... consumer lending»); NetPay comprada en mar-2023 por 4,422 millones (nota 4.2.1); Conekta (efectivo de OXXO Pay) en sep-2024 (p. 19)"
+  },
+  {
+   "n": "Stilke Buchund Zeitschriftenhandels GmbH",
+   "act": "Kioscos y tiendas de conveniencia (Proximidad Europa)",
+   "c": "mercantil",
+   "rama": "FEMSA",
+   "p": "Germany",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "20-F 2025, p. F-9 (marcas k kiosk, Press & Books, avec)"
+  },
+  {
+   "n": "Sussmann's Presse & Buch GmbH",
+   "act": "Kioscos y tiendas de conveniencia (Proximidad Europa)",
+   "c": "mercantil",
+   "rama": "FEMSA",
+   "p": "Germany",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "20-F 2025, p. F-9 (marcas k kiosk, Press & Books, avec)"
+  },
+  {
+   "n": "Valora Europe Holding SA",
+   "act": "Sociedad tenedora",
+   "c": "tenencia",
+   "rama": "FEMSA",
+   "p": "Luxembourg",
+   "e": "vigente",
+   "conf": "media",
+   "ev": "TRBC «Investment Holding» o nombre; CIBSA y Emprex: 20-F 2025, p. 20"
+  },
+  {
+   "n": "Valora Food Service Deutschland GmbH",
+   "act": "Panadería y comida para llevar en tiendas propias (Valora, Doña Tota)",
+   "c": "mercantil",
+   "rama": "FEMSA",
+   "p": "Germany",
+   "e": "vigente",
+   "conf": "media",
+   "ev": "TRBC «Food Processing» o «Restaurants»; Valora: 20-F 2025, p. F-9"
+  },
+  {
+   "n": "Valora Food Service Schweiz AG",
+   "act": "Panadería y comida para llevar en tiendas propias (Valora, Doña Tota)",
+   "c": "mercantil",
+   "rama": "FEMSA",
+   "p": "Switzerland",
+   "e": "vigente",
+   "conf": "media",
+   "ev": "TRBC «Food Processing» o «Restaurants»; Valora: 20-F 2025, p. F-9"
+  },
+  {
+   "n": "Valora Holding AG",
+   "act": "Sociedad tenedora",
+   "c": "tenencia",
+   "rama": "FEMSA",
+   "p": "Switzerland",
+   "e": "vigente",
+   "conf": "media",
+   "ev": "TRBC «Investment Holding» o nombre; CIBSA y Emprex: 20-F 2025, p. 20"
+  },
+  {
+   "n": "Valora Holding Austria AG",
+   "act": "Sociedad tenedora",
+   "c": "tenencia",
+   "rama": "FEMSA",
+   "p": "Austria",
+   "e": "vigente",
+   "conf": "media",
+   "ev": "TRBC «Investment Holding» o nombre; CIBSA y Emprex: 20-F 2025, p. 20"
+  },
+  {
+   "n": "Valora Holding Finance Ltd",
+   "act": "Sociedad tenedora",
+   "c": "tenencia",
+   "rama": "FEMSA",
+   "p": "United Kingdom",
+   "e": "vigente",
+   "conf": "media",
+   "ev": "TRBC «Investment Holding» o nombre; CIBSA y Emprex: 20-F 2025, p. 20"
+  },
+  {
+   "n": "Valora Holding Germany GmbH",
+   "act": "Sociedad tenedora",
+   "c": "tenencia",
+   "rama": "FEMSA",
+   "p": "Germany",
+   "e": "vigente",
+   "conf": "media",
+   "ev": "TRBC «Investment Holding» o nombre; CIBSA y Emprex: 20-F 2025, p. 20"
+  },
+  {
+   "n": "Valora Holding Norway As",
+   "act": "Sociedad tenedora",
+   "c": "tenencia",
+   "rama": "FEMSA",
+   "p": "Norway",
+   "e": "vigente",
+   "conf": "media",
+   "ev": "TRBC «Investment Holding» o nombre; CIBSA y Emprex: 20-F 2025, p. 20"
+  },
+  {
+   "n": "Valora Holding Sweden AB",
+   "act": "Sociedad tenedora",
+   "c": "tenencia",
+   "rama": "FEMSA",
+   "p": "Sweden",
+   "e": "vigente",
+   "conf": "media",
+   "ev": "TRBC «Investment Holding» o nombre; CIBSA y Emprex: 20-F 2025, p. 20"
+  },
+  {
+   "n": "Valora International AG",
+   "act": "Sociedad tenedora",
+   "c": "tenencia",
+   "rama": "FEMSA",
+   "p": "Switzerland",
+   "e": "vigente",
+   "conf": "media",
+   "ev": "TRBC «Investment Holding» o nombre; CIBSA y Emprex: 20-F 2025, p. 20"
+  },
+  {
+   "n": "Valora Luxembourg SARL",
+   "act": "Kioscos y tiendas de conveniencia (Proximidad Europa)",
+   "c": "mercantil",
+   "rama": "FEMSA",
+   "p": "Luxembourg",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "20-F 2025, p. F-9 (marcas k kiosk, Press & Books, avec)"
+  },
+  {
+   "n": "Valora Management AG",
+   "act": "Servicios administrativos al grupo",
+   "c": "interno",
+   "rama": "FEMSA",
+   "p": "Switzerland",
+   "e": "vigente",
+   "conf": "media",
+   "ev": "TRBC «Business Support Services» o nombre"
+  },
+  {
+   "n": "Valora Retail Austria GMBH & Co KG",
+   "act": "Kioscos y tiendas de conveniencia (Proximidad Europa)",
+   "c": "mercantil",
+   "rama": "FEMSA",
+   "p": "Austria",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "20-F 2025, p. F-9 (marcas k kiosk, Press & Books, avec)"
+  },
+  {
+   "n": "Valora Retail Betriebsfuehrungs GmbH",
+   "act": "Servicios administrativos al grupo",
+   "c": "interno",
+   "rama": "FEMSA",
+   "p": "Germany",
+   "e": "vigente",
+   "conf": "media",
+   "ev": "TRBC «Business Support Services» o nombre"
+  },
+  {
+   "n": "Valora Retail Betriebsfuhrungs GmbH",
+   "act": "Servicios administrativos al grupo",
+   "c": "interno",
+   "rama": "FEMSA",
+   "p": "Germany",
+   "e": "vigente",
+   "conf": "media",
+   "ev": "TRBC «Business Support Services» o nombre"
+  },
+  {
+   "n": "Valora Retail Kiosk GmbH",
+   "act": "Kioscos y tiendas de conveniencia (Proximidad Europa)",
+   "c": "mercantil",
+   "rama": "FEMSA",
+   "p": "Germany",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "20-F 2025, p. F-9 (marcas k kiosk, Press & Books, avec)"
+  },
+  {
+   "n": "Valora Retail Services GmbH",
+   "act": "Servicios administrativos al grupo",
+   "c": "interno",
+   "rama": "FEMSA",
+   "p": "Germany",
+   "e": "vigente",
+   "conf": "media",
+   "ev": "TRBC «Business Support Services» o nombre"
+  },
+  {
+   "n": "Valora Schweiz AG",
+   "act": "Kioscos y tiendas de conveniencia (Proximidad Europa)",
+   "c": "mercantil",
+   "rama": "FEMSA",
+   "p": "Switzerland",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "20-F 2025, p. F-9 (marcas k kiosk, Press & Books, avec)"
+  },
+  {
+   "n": "Valora Services Austria GmbH",
+   "act": "Servicios administrativos al grupo",
+   "c": "interno",
+   "rama": "FEMSA",
+   "p": "Austria",
+   "e": "vigente",
+   "conf": "media",
+   "ev": "TRBC «Business Support Services» o nombre"
+  },
+  {
+   "n": "Valora Trade Austria GmbH & Co KG",
+   "act": "Panadería y comida para llevar en tiendas propias (Valora, Doña Tota)",
+   "c": "mercantil",
+   "rama": "FEMSA",
+   "p": "Austria",
+   "e": "vigente",
+   "conf": "media",
+   "ev": "TRBC «Food Processing» o «Restaurants»; Valora: 20-F 2025, p. F-9"
+  },
+  {
+   "n": "bob Finance AG",
+   "act": "Crédito al consumo de Valora (Suiza)",
+   "c": "dinerario",
+   "rama": "FEMSA",
+   "p": "Switzerland",
+   "e": "vigente",
+   "conf": "media",
+   "ev": "TRBC «Financial ... Service Providers»; nombre"
+  }
  ]
 };

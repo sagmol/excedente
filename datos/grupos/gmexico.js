@@ -1224,5 +1224,1567 @@
    "monto": "",
    "dato": "dato"
   }
+ ],
+ "subsidiarias": [
+  {
+   "n": "Grupo Mexico SAB de CV",
+   "act": "Controladora del grupo: solo tiene acciones, inversiones y préstamos a subsidiarias",
+   "c": "tenencia",
+   "rama": "Corporativo",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "GMEXICO RA 2025, estructura corporativa"
+  },
+  {
+   "n": "Grupo Mexico Servicios SA de CV",
+   "act": "Servicios corporativos al grupo (por el nombre); aparece en los 10-K de SCC",
+   "c": "interno",
+   "rama": "Corporativo",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "media",
+   "ev": "GMEXICO RA 2025, glosario (lista «Compañías subsidiarias de Grupo México»); SCC 10-K 2022-2025"
+  },
+  {
+   "n": "AP Planigrupo Ramos Arizpe",
+   "act": "Adquiere o construye inmuebles para arrendamiento (nota 1a, marca *)",
+   "c": "mercantil",
+   "rama": "Infraestructura",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Planigrupo RA 2025, dictaminado nota 1a (PDF p.439-440) (renta)"
+  },
+  {
+   "n": "Administración Plazas PG",
+   "act": "Servicios de administración al grupo Planigrupo (nota 1a, marca **)",
+   "c": "interno",
+   "rama": "Infraestructura",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Planigrupo RA 2025, dictaminado nota 1a (PDF p.439-440)"
+  },
+  {
+   "n": "Alta Dirección PG",
+   "act": "Servicios de administración al grupo Planigrupo (nota 1a, marca **)",
+   "c": "interno",
+   "rama": "Infraestructura",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Planigrupo RA 2025, dictaminado nota 1a (PDF p.439-440)"
+  },
+  {
+   "n": "Campeche Jackup SA de CV",
+   "act": "Plataforma de perforación; fusionada en PEMSAO el 11-sep-2019",
+   "c": "productivo",
+   "rama": "Infraestructura",
+   "p": "Mexico",
+   "e": "fusionada 2019",
+   "conf": "alta",
+   "ev": "GMEXICO RA 2019, historia de la emisora"
+  },
+  {
+   "n": "Capex PG",
+   "act": "Inversión en los centros (por el nombre). No está en la nota 1a de Planigrupo 2025",
+   "c": "interno",
+   "rama": "Infraestructura",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "baja",
+   "ev": "GMEXICO RA 2025, glosario (lista «Compañías subsidiarias de Grupo México») (subsidiaria de Planigrupo; actividad por el nombre)"
+  },
+  {
+   "n": "Chihuahua Jackup SA de CV",
+   "act": "Dueña de la plataforma jack-up «Chihuahua», arrendada a PEMEX",
+   "c": "productivo",
+   "rama": "Infraestructura",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "GMEXICO RA 2025, estructura corporativa"
+  },
+  {
+   "n": "Compania Perforadora Mexico Operadora SA de CV",
+   "act": "Perforación; absorbió a Yucatán y Oaxaca Jackup (2015) y a Campeche y Tabasco Jackup (2019)",
+   "c": "productivo",
+   "rama": "Infraestructura",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "GMEXICO RA 2025, estructura corporativa; GMEXICO RA 2025, historia de la emisora (fusiones y constituciones)"
+  },
+  {
+   "n": "Compania Perforadora Mexico SAPI de CV",
+   "act": "PEMSA: perforación de pozos petroleros para PEMEX (más de 50 años) y de agua para la minera; comprada en 2009-2010 al principal accionista de Grupo México",
+   "c": "productivo",
+   "rama": "Infraestructura",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "GMEXICO RA 2025, estructura corporativa; GMEXICO RA 2025, adquisición de PEMSA"
+  },
+  {
+   "n": "Concesionaria Autopista Silao SA de CV",
+   "act": "Concesión del Libramiento Silao (30 años, desde 2018)",
+   "c": "productivo",
+   "rama": "Infraestructura",
+   "p": "Mexico",
+   "e": "en venta (contrato jun-2025)",
+   "conf": "alta",
+   "ev": "GMEXICO RA 2025, historia de la emisora (fusiones y constituciones); GMEXICO dictaminado 2025, nota 1b eventos relevantes (PDF p.17-18)"
+  },
+  {
+   "n": "Concesionaria de Infraestructura del Bajio SA de CV",
+   "act": "Concesión de la autopista Salamanca–León (30 años); se vende ~80% junto con OIBSA y CAS (Ps. 7,700 millones)",
+   "c": "productivo",
+   "rama": "Infraestructura",
+   "p": "Mexico",
+   "e": "en venta (contrato jun-2025)",
+   "conf": "alta",
+   "ev": "GMEXICO RA 2025, estructura corporativa; GMEXICO dictaminado 2025, nota 1b eventos relevantes (PDF p.17-18)"
+  },
+  {
+   "n": "Controladora Inmobiliaria GMINFRA SA de CV",
+   "act": "Diseño, construcción, renta y administración de centros comerciales: 36 propios, uno con participación minoritaria y nueve administrados",
+   "c": "mercantil",
+   "rama": "Infraestructura",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "GMEXICO RA 2025, estructura corporativa (renta)"
+  },
+  {
+   "n": "Controladora de Infraestructura Energetica Mexico SA de CV",
+   "act": "Tenedora (99.99%) de las generadoras de energía",
+   "c": "tenencia",
+   "rama": "Infraestructura",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "GMEXICO RA 2025, estructura corporativa; GMEXICO RA 2025, historia de la emisora (fusiones y constituciones)"
+  },
+  {
+   "n": "Controladora de Infraestructura Petrolera Mexico SA de CV",
+   "act": "Tenedora al 100% de PEMSA, PEMSAO y las cuatro plataformas",
+   "c": "tenencia",
+   "rama": "Infraestructura",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "GMEXICO RA 2025, estructura corporativa; GMEXICO RA 2025, historia de la emisora (fusiones y constituciones)"
+  },
+  {
+   "n": "Desarrollo del Sureste Playa del Carmen Tulum SA de CV",
+   "act": "Construcción del Tramo 5 Sur del Tren Maya, con Acciona",
+   "c": "productivo",
+   "rama": "Infraestructura",
+   "p": "Mexico",
+   "e": "consorcio (50%)",
+   "conf": "alta",
+   "ev": "GMEXICO RA 2025, estructura corporativa; GMEXICO RA 2025, historia de la emisora (fusiones y constituciones)"
+  },
+  {
+   "n": "Diseño PG",
+   "act": "Servicios de administración al grupo Planigrupo (nota 1a, marca **)",
+   "c": "interno",
+   "rama": "Infraestructura",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Planigrupo RA 2025, dictaminado nota 1a (PDF p.439-440)"
+  },
+  {
+   "n": "Eolica El Retiro SAPI de CV",
+   "act": "Parque eólico en Oaxaca (37 turbinas); vende energía a IMMSA y otras subsidiarias",
+   "c": "interno",
+   "rama": "Infraestructura",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "GMEXICO RA 2025, estructura corporativa; SCC 10-K 2025, energía"
+  },
+  {
+   "n": "Fideicomiso 2854 Punto San Isidro",
+   "act": "Adquiere o construye inmuebles para arrendamiento (nota 1a, marca *) (hoy Invex F/6359)",
+   "c": "mercantil",
+   "rama": "Infraestructura",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Planigrupo RA 2025, dictaminado nota 1a (PDF p.439-440) (renta)"
+  },
+  {
+   "n": "Fideicomiso 2855 Punto Oriente",
+   "act": "Adquiere o construye inmuebles para arrendamiento (nota 1a, marca *) (hoy Invex F/6360)",
+   "c": "mercantil",
+   "rama": "Infraestructura",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Planigrupo RA 2025, dictaminado nota 1a (PDF p.439-440) (renta)"
+  },
+  {
+   "n": "Fideicomiso Maestro 2805",
+   "act": "Tiene inversiones en las demás entidades y fideicomisos de proyecto (nota 1a, marca ***) (PG CIB/2805)",
+   "c": "tenencia",
+   "rama": "Infraestructura",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Planigrupo RA 2025, dictaminado nota 1a (PDF p.439-440)"
+  },
+  {
+   "n": "Fideicomiso de Administración 5352 (AT2)",
+   "act": "Tiene inversiones en las demás entidades y fideicomisos de proyecto (nota 1a, marca ***)",
+   "c": "tenencia",
+   "rama": "Infraestructura",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Planigrupo RA 2025, dictaminado nota 1a (PDF p.439-440)"
+  },
+  {
+   "n": "Fideicomiso de Administración 5353",
+   "act": "Tiene inversiones en las demás entidades y fideicomisos de proyecto (nota 1a, marca ***)",
+   "c": "tenencia",
+   "rama": "Infraestructura",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Planigrupo RA 2025, dictaminado nota 1a (PDF p.439-440)"
+  },
+  {
+   "n": "GM Combustibles SA de CV",
+   "act": "Trasvase de petrolíferos",
+   "c": "productivo",
+   "rama": "Infraestructura",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "GMEXICO RA 2025, estructura corporativa"
+  },
+  {
+   "n": "GM Controladora de Combustibles SA de CV",
+   "act": "Tenedora de las sociedades de combustibles",
+   "c": "tenencia",
+   "rama": "Infraestructura",
+   "p": "Mexico",
+   "e": "vigente (2018)",
+   "conf": "alta",
+   "ev": "GMEXICO RA 2025, historia de la emisora (fusiones y constituciones)"
+  },
+  {
+   "n": "GM Sub-controladora de Combustibles SA de CV",
+   "act": "Tenedora intermedia (por el nombre)",
+   "c": "tenencia",
+   "rama": "Infraestructura",
+   "p": "Mexico",
+   "e": "?",
+   "conf": "baja",
+   "ev": "GMEXICO RA 2025, glosario (lista «Compañías subsidiarias de Grupo México»); solo el nombre (lista del grupo)"
+  },
+  {
+   "n": "Generadora de Energia Soyopa S de RL de CV",
+   "act": "Generadora de energía (antes La Angostura); absorbió a Picachos en 2015; el informe no describe operación",
+   "c": "interno",
+   "rama": "Infraestructura",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "media",
+   "ev": "GMEXICO RA 2025, estructura corporativa; GMEXICO RA 2025, historia de la emisora (fusiones y constituciones)"
+  },
+  {
+   "n": "Glider Cancún",
+   "act": "Adquiere o construye inmuebles para arrendamiento (nota 1a, marca *)",
+   "c": "mercantil",
+   "rama": "Infraestructura",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Planigrupo RA 2025, dictaminado nota 1a (PDF p.439-440) (renta)"
+  },
+  {
+   "n": "Glider Ciudad Juárez",
+   "act": "Adquiere o construye inmuebles para arrendamiento (nota 1a, marca *)",
+   "c": "mercantil",
+   "rama": "Infraestructura",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Planigrupo RA 2025, dictaminado nota 1a (PDF p.439-440) (renta)"
+  },
+  {
+   "n": "Glider Guadalajara",
+   "act": "Adquiere o construye inmuebles para arrendamiento (nota 1a, marca *)",
+   "c": "mercantil",
+   "rama": "Infraestructura",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Planigrupo RA 2025, dictaminado nota 1a (PDF p.439-440) (renta)"
+  },
+  {
+   "n": "Glider Hidalgo",
+   "act": "Adquiere o construye inmuebles para arrendamiento (nota 1a, marca *)",
+   "c": "mercantil",
+   "rama": "Infraestructura",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Planigrupo RA 2025, dictaminado nota 1a (PDF p.439-440) (renta)"
+  },
+  {
+   "n": "Glider Mexicali",
+   "act": "Adquiere o construye inmuebles para arrendamiento (nota 1a, marca *)",
+   "c": "mercantil",
+   "rama": "Infraestructura",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Planigrupo RA 2025, dictaminado nota 1a (PDF p.439-440) (renta)"
+  },
+  {
+   "n": "Glider Monterrey",
+   "act": "Adquiere o construye inmuebles para arrendamiento (nota 1a, marca *)",
+   "c": "mercantil",
+   "rama": "Infraestructura",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Planigrupo RA 2025, dictaminado nota 1a (PDF p.439-440) (renta)"
+  },
+  {
+   "n": "Glider Nuevo Vallarta",
+   "act": "Adquiere o construye inmuebles para arrendamiento (nota 1a, marca *)",
+   "c": "mercantil",
+   "rama": "Infraestructura",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Planigrupo RA 2025, dictaminado nota 1a (PDF p.439-440) (renta)"
+  },
+  {
+   "n": "Glider Pachuca",
+   "act": "Adquiere o construye inmuebles para arrendamiento (nota 1a, marca *)",
+   "c": "mercantil",
+   "rama": "Infraestructura",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Planigrupo RA 2025, dictaminado nota 1a (PDF p.439-440) (renta)"
+  },
+  {
+   "n": "Glider Paseo de la Reforma",
+   "act": "Adquiere o construye inmuebles para arrendamiento (nota 1a, marca *)",
+   "c": "mercantil",
+   "rama": "Infraestructura",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Planigrupo RA 2025, dictaminado nota 1a (PDF p.439-440) (renta)"
+  },
+  {
+   "n": "Glider Reynosa",
+   "act": "Adquiere o construye inmuebles para arrendamiento (nota 1a, marca *)",
+   "c": "mercantil",
+   "rama": "Infraestructura",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Planigrupo RA 2025, dictaminado nota 1a (PDF p.439-440) (renta)"
+  },
+  {
+   "n": "Glider Saltillo",
+   "act": "Adquiere o construye inmuebles para arrendamiento (nota 1a, marca *)",
+   "c": "mercantil",
+   "rama": "Infraestructura",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Planigrupo RA 2025, dictaminado nota 1a (PDF p.439-440) (renta)"
+  },
+  {
+   "n": "Glider San Juan del Río",
+   "act": "Adquiere o construye inmuebles para arrendamiento (nota 1a, marca *)",
+   "c": "mercantil",
+   "rama": "Infraestructura",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Planigrupo RA 2025, dictaminado nota 1a (PDF p.439-440) (renta)"
+  },
+  {
+   "n": "Grupo Inmobiliario UPAS SA de CV",
+   "act": "Desarrollar, comprar, vender y rentar inmuebles",
+   "c": "mercantil",
+   "rama": "Infraestructura",
+   "p": "Mexico",
+   "e": "vigente (2022)",
+   "conf": "alta",
+   "ev": "GMEXICO RA 2025, historia de la emisora (fusiones y constituciones)"
+  },
+  {
+   "n": "Grupo Mexico Servicios de Ingenieria SA de CV",
+   "act": "Exploración minera en México y Perú, servicios de ingeniería y supervisión y personal especializado; un contrato con un tercero (terminal de Altamira)",
+   "c": "interno",
+   "rama": "Infraestructura",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "media",
+   "ev": "GMEXICO RA 2025, estructura corporativa (actividad); circuito por inferencia: trabaja sobre todo para la minera"
+  },
+  {
+   "n": "MPD Terminals Inc.",
+   "act": "Terminales (por el nombre)",
+   "c": "productivo",
+   "rama": "Infraestructura",
+   "p": "United States",
+   "e": "?",
+   "conf": "baja",
+   "ev": "GMEXICO RA 2025, glosario (lista «Compañías subsidiarias de Grupo México»); solo el nombre (lista del grupo)"
+  },
+  {
+   "n": "Mexico Compania Constructora SA de CV",
+   "act": "Obras de ingeniería y construcción; sirve «principalmente a la División Minera y Transportes»; también obra pública (Tren Maya con Acciona)",
+   "c": "interno",
+   "rama": "Infraestructura",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "GMEXICO dictaminado 2025, nota 1 (p.12-16; PDF p.14-18); GMEXICO RA 2025, estructura corporativa"
+  },
+  {
+   "n": "Mexico Compania Constructora Servicios SA de CV",
+   "act": "Servicios a la constructora (por el nombre)",
+   "c": "interno",
+   "rama": "Infraestructura",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "baja",
+   "ev": "GMEXICO RA 2025, principales subsidiarias por división (solo el nombre)"
+  },
+  {
+   "n": "Mexico Constructora Industrial SA de CV",
+   "act": "Constructora; fusionada en México Compañía Constructora el 1-ene-2013",
+   "c": "interno",
+   "rama": "Infraestructura",
+   "p": "Mexico",
+   "e": "fusionada 2013",
+   "conf": "alta",
+   "ev": "GMEXICO RA 2025, historia de la emisora (fusiones y constituciones)"
+  },
+  {
+   "n": "Mexico Generadora de Energia Eolica S de RL de CV",
+   "act": "Compró el parque Eólica El Retiro en 2014",
+   "c": "tenencia",
+   "rama": "Infraestructura",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "SCC 10-K 2025, energía"
+  },
+  {
+   "n": "Mexico Generadora de Energia S de RL de CV",
+   "act": "Dos plantas de ciclo combinado en Sonora (516.2 MW); en 2025 vendió 11.5% de su energía a terceros y el resto a la minera",
+   "c": "interno",
+   "rama": "Infraestructura",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "GMEXICO RA 2025, estructura corporativa; SCC 10-K 2025, energía"
+  },
+  {
+   "n": "Mexico Proyectos y Desarrollos SA de CV",
+   "act": "Subcontroladora de la División Infraestructura (solo acciones, inversiones y préstamos)",
+   "c": "tenencia",
+   "rama": "Infraestructura",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "GMEXICO RA 2025, estructura corporativa"
+  },
+  {
+   "n": "Mexico Proyectos y Desarrollos Servicios SA de CV",
+   "act": "Servicios a la División Infraestructura (el informe la nombra entre las operadoras sin decir qué hace)",
+   "c": "interno",
+   "rama": "Infraestructura",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "baja",
+   "ev": "GMEXICO RA 2025, principales subsidiarias por división (solo el nombre)"
+  },
+  {
+   "n": "México Infraestructura Servicios de Apoyo Administrativo SA de CV",
+   "act": "Gestión de personal del corporativo y áreas de apoyo",
+   "c": "interno",
+   "rama": "Infraestructura",
+   "p": "Mexico",
+   "e": "vigente (2020)",
+   "conf": "alta",
+   "ev": "GMEXICO RA 2025, historia de la emisora (fusiones y constituciones)"
+  },
+  {
+   "n": "Operaciones Planigrupo",
+   "act": "Administración de los centros comerciales del grupo (nota 1a)",
+   "c": "interno",
+   "rama": "Infraestructura",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Planigrupo RA 2025, dictaminado nota 1a (PDF p.439-440)"
+  },
+  {
+   "n": "Operadora de Estacionamientos del Norte",
+   "act": "Operación y administración de estacionamientos públicos o privados (nota 1a)",
+   "c": "mercantil",
+   "rama": "Infraestructura",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Planigrupo RA 2025, dictaminado nota 1a (PDF p.439-440)"
+  },
+  {
+   "n": "Operadora de GM Combustibles SA de CV",
+   "act": "Operadora de combustibles (por el nombre)",
+   "c": "productivo",
+   "rama": "Infraestructura",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "baja",
+   "ev": "GMEXICO RA 2025, principales subsidiarias por división (solo el nombre)"
+  },
+  {
+   "n": "Operadora de Generadoras de Energia Mexico SA de CV",
+   "act": "Operadora de las plantas de CIEM (por el nombre)",
+   "c": "interno",
+   "rama": "Infraestructura",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "baja",
+   "ev": "GMEXICO RA 2025, estructura corporativa (solo el nombre)"
+  },
+  {
+   "n": "Operadora de Infraestructura del Bajio SAPI de CV",
+   "act": "Opera la autopista Salamanca–León; se vende con CIBSA",
+   "c": "productivo",
+   "rama": "Infraestructura",
+   "p": "Mexico",
+   "e": "en venta (contrato jun-2025)",
+   "conf": "alta",
+   "ev": "GMEXICO RA 2025, principales subsidiarias por división; GMEXICO dictaminado 2025, nota 1b eventos relevantes (PDF p.17-18)"
+  },
+  {
+   "n": "Parque Eólico de Fenicias S de RL de CV",
+   "act": "Parque eólico en Nuevo León; abastece a IMMSA desde el 1-ago-2024",
+   "c": "interno",
+   "rama": "Infraestructura",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "GMEXICO RA 2025, estructura corporativa; GMEXICO RA 2025, historia de la emisora (fusiones y constituciones)"
+  },
+  {
+   "n": "Planigrupo Latam SAB de CV",
+   "act": "Adquiere, construye y renta centros comerciales; se compró con 26 centros comerciales (US$447 millones)",
+   "c": "mercantil",
+   "rama": "Infraestructura",
+   "p": "Mexico",
+   "e": "vigente (95% desde abr-2023)",
+   "conf": "alta",
+   "ev": "GMEXICO dictaminado 2025, nota 1 (p.12-16; PDF p.14-18) (renta); GMEXICO dictaminado 2025, nota 10 propiedades de inversión"
+  },
+  {
+   "n": "Planigrupo Management",
+   "act": "Tiene inversiones en las demás entidades y fideicomisos de proyecto (nota 1a, marca ***). Además administra desde 2012 los inmuebles del Fideicomiso AT2, que Planigrupo compró en ago-2024 (RA 2025, p.33)",
+   "c": "tenencia",
+   "rama": "Infraestructura",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Planigrupo RA 2025, dictaminado nota 1a (PDF p.439-440)"
+  },
+  {
+   "n": "Planigrupo Real Estate",
+   "act": "Tiene inversiones en las demás entidades y fideicomisos de proyecto (nota 1a, marca ***)",
+   "c": "tenencia",
+   "rama": "Infraestructura",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Planigrupo RA 2025, dictaminado nota 1a (PDF p.439-440)"
+  },
+  {
+   "n": "Promotora Inmobiliaria GMInfra SA de CV",
+   "act": "Compra del 60% de cuatro fideicomisos del desarrollo City Lomas (lotes y proyectos inmobiliarios), dic-2025",
+   "c": "mercantil",
+   "rama": "Infraestructura",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "media",
+   "ev": "GMEXICO dictaminado 2025, nota 1b eventos relevantes (PDF p.17-18)"
+  },
+  {
+   "n": "Promotora de Infraestructura Renovable México SA de CV",
+   "act": "Generación distribuida fotovoltaica",
+   "c": "productivo",
+   "rama": "Infraestructura",
+   "p": "Mexico",
+   "e": "vigente (2020)",
+   "conf": "media",
+   "ev": "GMEXICO RA 2025, estructura corporativa; GMEXICO RA 2025, historia de la emisora (fusiones y constituciones) (a quién vende no se dice)"
+  },
+  {
+   "n": "Prospector Rig 2 Owning Cayman Co Ltd",
+   "act": "Vehículo dueño de una plataforma (Islas Caimán), por el nombre",
+   "c": "productivo",
+   "rama": "Infraestructura",
+   "p": "Cayman Islands",
+   "e": "?",
+   "conf": "baja",
+   "ev": "Refinitiv; no aparece en los informes"
+  },
+  {
+   "n": "Prospector Rig 4 Owning Cayman Co Ltd",
+   "act": "Vehículo dueño de una plataforma (Islas Caimán), por el nombre",
+   "c": "productivo",
+   "rama": "Infraestructura",
+   "p": "Cayman Islands",
+   "e": "?",
+   "conf": "baja",
+   "ev": "Refinitiv; no aparece en los informes"
+  },
+  {
+   "n": "Prospector Rig 4 Owning Company SARL",
+   "act": "Vehículo dueño de una plataforma de perforación (Luxemburgo); no aparece en los informes",
+   "c": "productivo",
+   "rama": "Infraestructura",
+   "p": "Luxembourg",
+   "e": "?",
+   "conf": "baja",
+   "ev": "TRBC + nombre"
+  },
+  {
+   "n": "Proyectos y Desarrollos Grupo México SAC",
+   "act": "Construcción de obras de infraestructura e industriales en Perú",
+   "c": "productivo",
+   "rama": "Infraestructura",
+   "p": "Peru",
+   "e": "vigente (2022)",
+   "conf": "alta",
+   "ev": "GMEXICO RA 2025, historia de la emisora (fusiones y constituciones)"
+  },
+  {
+   "n": "Proyectos y Desarrollos Velintonia",
+   "act": "Construcción de centros comerciales e inmuebles (nota 1a; antes Edificaciones Planigrupo). Interno por la regla S1: construye para el grupo",
+   "c": "interno",
+   "rama": "Infraestructura",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Planigrupo RA 2025, dictaminado nota 1a (PDF p.439-440)"
+  },
+  {
+   "n": "Servicios De Ingenieria Consutec SA de CV",
+   "act": "Servicios de ingeniería; fusionada en MPD Ingeniería (hoy GMSI) el 1-jul-2013",
+   "c": "interno",
+   "rama": "Infraestructura",
+   "p": "Mexico",
+   "e": "fusionada 2013",
+   "conf": "alta",
+   "ev": "GMEXICO RA 2025, historia de la emisora (fusiones y constituciones)"
+  },
+  {
+   "n": "Servicios de Asistencia PG",
+   "act": "Servicios de administración al grupo Planigrupo (nota 1a, marca **)",
+   "c": "interno",
+   "rama": "Infraestructura",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Planigrupo RA 2025, dictaminado nota 1a (PDF p.439-440)"
+  },
+  {
+   "n": "Tamaulipas Modular Rig SA de CV",
+   "act": "Dueña del equipo de perforación modular «Tamaulipas», arrendado a PEMEX",
+   "c": "productivo",
+   "rama": "Infraestructura",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "GMEXICO RA 2025, estructura corporativa"
+  },
+  {
+   "n": "Terminal de Combustibles Aguascalientes SA de CV",
+   "act": "Terminal de almacenamiento de petrolíferos (por el nombre)",
+   "c": "productivo",
+   "rama": "Infraestructura",
+   "p": "Mexico",
+   "e": "?",
+   "conf": "baja",
+   "ev": "GMEXICO RA 2025, glosario (lista «Compañías subsidiarias de Grupo México»); GMEXICO RA 2025, estructura corporativa (GMCC evalúa terminales)"
+  },
+  {
+   "n": "Terminal de Combustibles Chihuahua SA de CV",
+   "act": "Terminal de almacenamiento de petrolíferos (por el nombre)",
+   "c": "productivo",
+   "rama": "Infraestructura",
+   "p": "Mexico",
+   "e": "?",
+   "conf": "baja",
+   "ev": "GMEXICO RA 2025, glosario (lista «Compañías subsidiarias de Grupo México»); GMEXICO RA 2025, estructura corporativa (GMCC evalúa terminales)"
+  },
+  {
+   "n": "Terminal de Combustibles Guadalajara SA de CV",
+   "act": "Terminal de almacenamiento de petrolíferos (por el nombre)",
+   "c": "productivo",
+   "rama": "Infraestructura",
+   "p": "Mexico",
+   "e": "?",
+   "conf": "baja",
+   "ev": "GMEXICO RA 2025, glosario (lista «Compañías subsidiarias de Grupo México»); GMEXICO RA 2025, estructura corporativa (GMCC evalúa terminales)"
+  },
+  {
+   "n": "Terminal de Combustibles Monterrey SA de CV",
+   "act": "Terminal de almacenamiento de petrolíferos (por el nombre)",
+   "c": "productivo",
+   "rama": "Infraestructura",
+   "p": "Mexico",
+   "e": "?",
+   "conf": "baja",
+   "ev": "GMEXICO RA 2025, glosario (lista «Compañías subsidiarias de Grupo México»); GMEXICO RA 2025, estructura corporativa (GMCC evalúa terminales)"
+  },
+  {
+   "n": "Veracruz Modular Rig , S.A. de C.V.",
+   "act": "Dueña del equipo de perforación modular «Veracruz», arrendado a PEMEX",
+   "c": "productivo",
+   "rama": "Infraestructura",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "GMEXICO RA 2025, estructura corporativa"
+  },
+  {
+   "n": "WALPG MEX I S de RL de CV",
+   "act": "Subsidiaria de Planigrupo: adquiere o construye inmuebles para arrendamiento (nota 1a, marca *)",
+   "c": "mercantil",
+   "rama": "Infraestructura",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "Planigrupo RA 2025, dictaminado nota 1a (PDF p.440) (renta)"
+  },
+  {
+   "n": "Zacatecas Jackup SA de CV",
+   "act": "Dueña de la plataforma jack-up «Zacatecas», arrendada a PEMEX",
+   "c": "productivo",
+   "rama": "Infraestructura",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "GMEXICO RA 2025, estructura corporativa"
+  },
+  {
+   "n": "AMMINCO Apoyo Administrativo SA de CV",
+   "act": "Servicios administrativos; aparece como parte relacionada de SCC",
+   "c": "interno",
+   "rama": "Minera",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "media",
+   "ev": "GMEXICO RA 2025, glosario (lista «Compañías subsidiarias de Grupo México»); SCC 10-K 2025, partes relacionadas (XBRL)"
+  },
+  {
+   "n": "AR Silver Bell Inc.",
+   "act": "Tenedora del 100% de Silver Bell Mine LLC; compró el 25% de Mitsui en 2014 (US$115 millones)",
+   "c": "tenencia",
+   "rama": "Minera",
+   "p": "United States",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "GMEXICO RA 2025, principales subsidiarias por división"
+  },
+  {
+   "n": "ASARCO LLC",
+   "act": "Minas de cobre Mission, Ray y Silver Bell (Arizona); la fundición Hayden y la refinería de Amarillo están suspendidas",
+   "c": "productivo",
+   "rama": "Minera",
+   "p": "United States of America",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "GMEXICO RA 2025, estructura corporativa; GMEXICO RA 2025, principales subsidiarias por división"
+  },
+  {
+   "n": "Alta Mining and Development Co",
+   "act": "Minera (por el nombre)",
+   "c": "productivo",
+   "rama": "Minera",
+   "p": "United States of America",
+   "e": "?",
+   "conf": "baja",
+   "ev": "TRBC; no aparece en los informes"
+  },
+  {
+   "n": "Amc Mining Iberia SL",
+   "act": "Tenedora del 97.31% de Minera Los Frailes (España)",
+   "c": "tenencia",
+   "rama": "Minera",
+   "p": "Spain",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "GMEXICO RA 2025, estructura corporativa"
+  },
+  {
+   "n": "Americas Mining Corp",
+   "act": "Subcontroladora de la División Minera: SCC (88.9%), Asarco, AMC Iberia",
+   "c": "tenencia",
+   "rama": "Minera",
+   "p": "United States of America",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "GMEXICO RA 2025, estructura corporativa"
+  },
+  {
+   "n": "Americas Sales Company Inc",
+   "act": "Parte del convenio de fusión SCC–Minera México de 2004; actividad actual no descrita (TRBC: comercio mayorista)",
+   "c": "productivo",
+   "rama": "Minera",
+   "p": "United States of America",
+   "e": "?",
+   "conf": "baja",
+   "ev": "TRBC; SCC 10-K 2025, anexo 10.2"
+  },
+  {
+   "n": "Ar Mexican Explorations Inc",
+   "act": "Exploración (por el nombre)",
+   "c": "productivo",
+   "rama": "Minera",
+   "p": "United States of America",
+   "e": "?",
+   "conf": "baja",
+   "ev": "TRBC; no aparece en los informes"
+  },
+  {
+   "n": "Ar Sacaton LLC",
+   "act": "Minera (por el nombre)",
+   "c": "productivo",
+   "rama": "Minera",
+   "p": "United States of America",
+   "e": "?",
+   "conf": "baja",
+   "ev": "TRBC; no aparece en los informes"
+  },
+  {
+   "n": "Asarco Consulting Inc",
+   "act": "Consultoría (por el nombre)",
+   "c": "interno",
+   "rama": "Minera",
+   "p": "United States of America",
+   "e": "?",
+   "conf": "baja",
+   "ev": "TRBC; no aparece en los informes"
+  },
+  {
+   "n": "Asarco Inc",
+   "act": "Asarco Incorporated: opera a través de Asarco LLC",
+   "c": "tenencia",
+   "rama": "Minera",
+   "p": "United States of America",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "GMEXICO RA 2025, principales subsidiarias por división"
+  },
+  {
+   "n": "Asarco USA Inc",
+   "act": "Tenedora intermedia de la cadena Asarco (por el nombre)",
+   "c": "tenencia",
+   "rama": "Minera",
+   "p": "United States of America",
+   "e": "vigente",
+   "conf": "baja",
+   "ev": "GMEXICO RA 2025, glosario (lista «Compañías subsidiarias de Grupo México»); solo el nombre (lista del grupo)"
+  },
+  {
+   "n": "Buenavista del Cobre SA de CV",
+   "act": "Dueña de la mina Buenavista (Cananea); los activos se compraron al gobierno en 1990",
+   "c": "productivo",
+   "rama": "Minera",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "GMEXICO RA 2025, estructura corporativa; GMEXICO RA 2025, principales subsidiarias por división"
+  },
+  {
+   "n": "CIA de Terrenos e Inversiones SLP",
+   "act": "Terrenos e inversiones (por el nombre)",
+   "c": "tenencia",
+   "rama": "Minera",
+   "p": "Mexico",
+   "e": "?",
+   "conf": "baja",
+   "ev": "GMEXICO RA 2025, glosario (lista «Compañías subsidiarias de Grupo México»); solo el nombre (lista del grupo)"
+  },
+  {
+   "n": "Cia Hotelera La Caridad SA de CV",
+   "act": "Hotel (por el nombre)",
+   "c": "interno",
+   "rama": "Minera",
+   "p": "Mexico",
+   "e": "?",
+   "conf": "baja",
+   "ev": "GMEXICO RA 2025, glosario (lista «Compañías subsidiarias de Grupo México»); solo el nombre (lista del grupo)"
+  },
+  {
+   "n": "Cobrentas Arrendadora SA de CV",
+   "act": "Arrendadora (por el nombre)",
+   "c": "interno",
+   "rama": "Minera",
+   "p": "Mexico",
+   "e": "?",
+   "conf": "baja",
+   "ev": "Refinitiv; no aparece en los informes"
+  },
+  {
+   "n": "Compania Minera Los Tolmos SA",
+   "act": "Afiliada peruana de SCC; tiene acciones de inversión",
+   "c": "tenencia",
+   "rama": "Minera",
+   "p": "Peru",
+   "e": "vigente",
+   "conf": "media",
+   "ev": "SCC 10-K 2025"
+  },
+  {
+   "n": "Copper Basin Railway Inc",
+   "act": "Ferrocarril de vía corta en Arizona, parte del complejo Ray",
+   "c": "interno",
+   "rama": "Minera",
+   "p": "United States of America",
+   "e": "vigente",
+   "conf": "media",
+   "ev": "GMEXICO RA 2025, descripción de activos (complejo Ray); circuito por inferencia: mueve mineral propio"
+  },
+  {
+   "n": "Exploraciones Minerales Del Peru",
+   "act": "Exploración (por el nombre)",
+   "c": "productivo",
+   "rama": "Minera",
+   "p": "Peru",
+   "e": "?",
+   "conf": "baja",
+   "ev": "Refinitiv; no aparece en los informes"
+  },
+  {
+   "n": "Gasoductos La Caridad S de R L de CV",
+   "act": "Gasoducto Douglas (Arizona)–Nacozari que lleva gas natural al complejo La Caridad",
+   "c": "interno",
+   "rama": "Minera",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "media",
+   "ev": "GMEXICO RA 2025, glosario (lista «Compañías subsidiarias de Grupo México»); GMEXICO RA 2025, descripción de activos (gasoducto de La Caridad); que sea esta sociedad es inferencia"
+  },
+  {
+   "n": "Hospital del Ronquillo S de RL de CV",
+   "act": "Hospital (por el nombre)",
+   "c": "interno",
+   "rama": "Minera",
+   "p": "Mexico",
+   "e": "?",
+   "conf": "baja",
+   "ev": "GMEXICO RA 2025, glosario (lista «Compañías subsidiarias de Grupo México»); solo el nombre (lista del grupo)"
+  },
+  {
+   "n": "Impulsora Plaza Cananea SA de CV",
+   "act": "Hotel en Cananea, Son.: opera dos establecimientos City Express (DENUE, SCIAN 721111). No es plaza comercial, como sugería el nombre",
+   "c": "mercantil",
+   "rama": "Minera",
+   "p": "Mexico",
+   "e": "?",
+   "conf": "media",
+   "ev": "GMEXICO RA 2025, glosario (lista «Compañías subsidiarias de Grupo México»); DENUE (INEGI, consulta 2026-11-28, razón social exacta, revisada; ver denue_evaluacion/denue_cruce.csv)"
+  },
+  {
+   "n": "Indumirentas Arrendadora SA de CV",
+   "act": "Arrendadora (por el nombre)",
+   "c": "interno",
+   "rama": "Minera",
+   "p": "Mexico",
+   "e": "?",
+   "conf": "baja",
+   "ev": "Refinitiv; no aparece en los informes"
+  },
+  {
+   "n": "Industrial Minera Mexico SA de CV",
+   "act": "Cinco minas subterráneas (San Martín, Charcas…), refinería de zinc en San Luis Potosí, minas de carbón y planta de coque",
+   "c": "productivo",
+   "rama": "Minera",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "GMEXICO RA 2025, estructura corporativa; GMEXICO RA 2025, principales subsidiarias por división"
+  },
+  {
+   "n": "Metalurgica de Cobre SA de CV",
+   "act": "Metalurgia del cobre (por el nombre)",
+   "c": "productivo",
+   "rama": "Minera",
+   "p": "Mexico",
+   "e": "?",
+   "conf": "baja",
+   "ev": "GMEXICO RA 2025, glosario (lista «Compañías subsidiarias de Grupo México»); solo el nombre (lista del grupo)"
+  },
+  {
+   "n": "Mexcanrentas Arrendadora SA de CV",
+   "act": "Arrendadora (por el nombre)",
+   "c": "interno",
+   "rama": "Minera",
+   "p": "Mexico",
+   "e": "?",
+   "conf": "baja",
+   "ev": "Refinitiv; no aparece en los informes"
+  },
+  {
+   "n": "MexiCo Compania Inmobiliaria  SA",
+   "act": "Sociedad inmobiliaria de Minera México (Mexci)",
+   "c": "interno",
+   "rama": "Minera",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "media",
+   "ev": "GMEXICO RA 2025, estructura corporativa (actividad); circuito por inferencia"
+  },
+  {
+   "n": "Mexicana de Cobre SA de CV",
+   "act": "Mina y complejo La Caridad (concentradora, fundición, refinerías, alambrón); comprada al gobierno en 1988 (91%, US$680 millones)",
+   "c": "productivo",
+   "rama": "Minera",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "GMEXICO RA 2025, estructura corporativa; GMEXICO RA 2025, principales subsidiarias por división"
+  },
+  {
+   "n": "Mexicana del Arco SA de CV",
+   "act": "Sociedad de exploración (proyecto El Arco)",
+   "c": "productivo",
+   "rama": "Minera",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "GMEXICO RA 2025, estructura corporativa; GMEXICO dictaminado 2025, nota 1b eventos relevantes (PDF p.17-18)"
+  },
+  {
+   "n": "Minera Cumobabi SA de CV",
+   "act": "Minera (por el nombre)",
+   "c": "productivo",
+   "rama": "Minera",
+   "p": "Mexico",
+   "e": "?",
+   "conf": "baja",
+   "ev": "GMEXICO RA 2025, glosario (lista «Compañías subsidiarias de Grupo México»); solo el nombre (lista del grupo)"
+  },
+  {
+   "n": "Minera Los Frailes SL",
+   "act": "Proyecto Aznalcóllar (zinc, cobre, plomo, plata); concesión de 30 años desde 2015",
+   "c": "productivo",
+   "rama": "Minera",
+   "p": "Spain",
+   "e": "proyecto",
+   "conf": "alta",
+   "ev": "GMEXICO RA 2025, estructura corporativa"
+  },
+  {
+   "n": "Minera MexiCo Internacional Inc",
+   "act": "Comercializadora en EUA de la producción de Minera México",
+   "c": "productivo",
+   "rama": "Minera",
+   "p": "United States of America",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "GMEXICO RA 2025, estructura corporativa"
+  },
+  {
+   "n": "Minera Mexico SA de CV",
+   "act": "Controladora de Mexcobre, IMMSA y Buenavista; subsidiaria de SCC desde 2005",
+   "c": "tenencia",
+   "rama": "Minera",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "GMEXICO RA 2025, estructura corporativa"
+  },
+  {
+   "n": "Minera Pilares SA de CV",
+   "act": "Proyecto Pilares (el nombre coincide con el proyecto)",
+   "c": "productivo",
+   "rama": "Minera",
+   "p": "Mexico",
+   "e": "proyecto",
+   "conf": "media",
+   "ev": "GMEXICO RA 2025, glosario (lista «Compañías subsidiarias de Grupo México»); GMEXICO dictaminado 2025, nota 1b eventos relevantes (PDF p.17-18)"
+  },
+  {
+   "n": "Minera Stingray SA de CV",
+   "act": "Minera (por el nombre)",
+   "c": "productivo",
+   "rama": "Minera",
+   "p": "Mexico",
+   "e": "?",
+   "conf": "baja",
+   "ev": "GMEXICO RA 2025, glosario (lista «Compañías subsidiarias de Grupo México»); solo el nombre (lista del grupo)"
+  },
+  {
+   "n": "Ocoña Hydro S.A.",
+   "act": "Hidroeléctrica (por el nombre); el 10-K la cuenta como subsidiaria",
+   "c": "productivo",
+   "rama": "Minera",
+   "p": "Peru",
+   "e": "vigente",
+   "conf": "baja",
+   "ev": "GMEXICO RA 2025, glosario (lista «Compañías subsidiarias de Grupo México»); SCC 10-K 2025, consejeros"
+  },
+  {
+   "n": "Operaciones Mineras Metalurgicas de Sonora SA de CV",
+   "act": "Minería y metalurgia en Sonora (por el nombre)",
+   "c": "productivo",
+   "rama": "Minera",
+   "p": "Mexico",
+   "e": "?",
+   "conf": "baja",
+   "ev": "GMEXICO RA 2025, glosario (lista «Compañías subsidiarias de Grupo México»); solo el nombre (lista del grupo)"
+  },
+  {
+   "n": "Operadora de Guaymas Ometeg SA de CV",
+   "act": "Sin descripción",
+   "c": "sin clasificar",
+   "rama": "Minera",
+   "p": "Mexico",
+   "e": "?",
+   "conf": "baja",
+   "ev": "GMEXICO RA 2025, glosario (lista «Compañías subsidiarias de Grupo México»); solo el nombre (lista del grupo)"
+  },
+  {
+   "n": "Operadora de Minas de Nacozari SA de CV",
+   "act": "Minera; por contrato debe venderle a Molymex al menos 80% de su molibdeno",
+   "c": "productivo",
+   "rama": "Minera",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "GMEXICO RA 2025, ventas de molibdeno; SCC 10-K 2025"
+  },
+  {
+   "n": "Operadora de Minas e Instalaciones Mineras SA de CV",
+   "act": "Opera la mina Buenavista (Cananea), una concentradora y dos plantas ESDE",
+   "c": "productivo",
+   "rama": "Minera",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "GMEXICO RA 2025, principales subsidiarias por división"
+  },
+  {
+   "n": "Peru Mining Exploration and Development Co",
+   "act": "Exploración (por el nombre)",
+   "c": "productivo",
+   "rama": "Minera",
+   "p": "United States of America",
+   "e": "?",
+   "conf": "baja",
+   "ev": "TRBC; no aparece en los informes"
+  },
+  {
+   "n": "Proyecciones Urbanisticas S de RL de CV",
+   "act": "Urbanización e inmuebles (por el nombre)",
+   "c": "interno",
+   "rama": "Minera",
+   "p": "Mexico",
+   "e": "?",
+   "conf": "baja",
+   "ev": "GMEXICO RA 2025, glosario (lista «Compañías subsidiarias de Grupo México»); solo el nombre (lista del grupo)"
+  },
+  {
+   "n": "Recursos Stingray SA de CV",
+   "act": "Minera (por el nombre: Recursos Stingray de Cobre)",
+   "c": "productivo",
+   "rama": "Minera",
+   "p": "Mexico",
+   "e": "?",
+   "conf": "baja",
+   "ev": "GMEXICO RA 2025, glosario (lista «Compañías subsidiarias de Grupo México»); solo el nombre (lista del grupo)"
+  },
+  {
+   "n": "SDG Mexico Apoyo Administrativo SA de CV",
+   "act": "Servicios administrativos (por el nombre)",
+   "c": "interno",
+   "rama": "Minera",
+   "p": "Mexico",
+   "e": "?",
+   "conf": "baja",
+   "ev": "Refinitiv; no aparece en los informes"
+  },
+  {
+   "n": "Servicios de Apoyo Administrativo SA de CV",
+   "act": "SAASA: compañía de servicios de Minera México",
+   "c": "interno",
+   "rama": "Minera",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "GMEXICO RA 2025, estructura corporativa"
+  },
+  {
+   "n": "Silver Bell Mine LLC",
+   "act": "Opera la mina Silver Bell (Arizona)",
+   "c": "productivo",
+   "rama": "Minera",
+   "p": "United States",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "GMEXICO RA 2025, principales subsidiarias por división"
+  },
+  {
+   "n": "Southern Copper Argentina",
+   "act": "Exploración en Argentina",
+   "c": "productivo",
+   "rama": "Minera",
+   "p": "Argentina",
+   "e": "vigente",
+   "conf": "media",
+   "ev": "GMEXICO RA 2025, glosario (lista «Compañías subsidiarias de Grupo México»); GMEXICO RA 2025, principales subsidiarias por división"
+  },
+  {
+   "n": "Southern Copper Co. Chile",
+   "act": "Exploración en Chile",
+   "c": "productivo",
+   "rama": "Minera",
+   "p": "Chile",
+   "e": "vigente",
+   "conf": "media",
+   "ev": "GMEXICO RA 2025, glosario (lista «Compañías subsidiarias de Grupo México»); GMEXICO RA 2025, principales subsidiarias por división (SCC explora en Chile, Argentina y Ecuador)"
+  },
+  {
+   "n": "Southern Copper Corp",
+   "act": "Cobre, molibdeno, zinc y plata; opera en Perú por su sucursal (Toquepala, Cuajone, Ilo) y en México por Minera México",
+   "c": "productivo",
+   "rama": "Minera",
+   "p": "United States of America",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "GMEXICO dictaminado 2025, nota 1 (p.12-16; PDF p.14-18); GMEXICO RA 2025, principales subsidiarias por división"
+  },
+  {
+   "n": "Southern Ecuador Co.",
+   "act": "Exploración en Ecuador",
+   "c": "productivo",
+   "rama": "Minera",
+   "p": "Ecuador",
+   "e": "vigente",
+   "conf": "media",
+   "ev": "GMEXICO RA 2025, glosario (lista «Compañías subsidiarias de Grupo México»); GMEXICO RA 2025, principales subsidiarias por división"
+  },
+  {
+   "n": "Southern Peru Limited",
+   "act": "Subsidiaria de SCC; el 10-K no dice qué hace",
+   "c": "sin clasificar",
+   "rama": "Minera",
+   "p": "Peru",
+   "e": "vigente",
+   "conf": "baja",
+   "ev": "SCC 10-K 2025, directivos"
+  },
+  {
+   "n": "Swimming Sporting Club de Sonora SA de CV",
+   "act": "Club deportivo (por el nombre)",
+   "c": "interno",
+   "rama": "Minera",
+   "p": "Mexico",
+   "e": "?",
+   "conf": "baja",
+   "ev": "GMEXICO RA 2025, glosario (lista «Compañías subsidiarias de Grupo México»); solo el nombre (lista del grupo)"
+  },
+  {
+   "n": "Tiendas del Minero SA de CV",
+   "act": "Tiendas (por el nombre)",
+   "c": "mercantil",
+   "rama": "Minera",
+   "p": "Mexico",
+   "e": "?",
+   "conf": "baja",
+   "ev": "GMEXICO RA 2025, glosario (lista «Compañías subsidiarias de Grupo México»); solo el nombre (lista del grupo)"
+  },
+  {
+   "n": "Western Copper Supplies Inc",
+   "act": "Sin descripción; está en el glosario de 2017 y ya no en el de 2025",
+   "c": "sin clasificar",
+   "rama": "Minera",
+   "p": "United States of America",
+   "e": "no aparece después de 2017",
+   "conf": "baja",
+   "ev": "GMEXICO RA 2017, glosario"
+  },
+  {
+   "n": "CG Railway LLC",
+   "act": "Dos ferrobuques entre Coatzacoalcos y Mobile (Alabama); la nota 10 registra 60% de los activos netos (por verificar)",
+   "c": "productivo",
+   "rama": "Transportes",
+   "p": "United States",
+   "e": "vigente (comprada sep-2024)",
+   "conf": "alta",
+   "ev": "GMXT dictaminado 2024, nota 1 (subsidiarias y actividades; PDF p.11-13); GMXT dictaminado 2024, nota 10 (inversiones y compra de CGR)"
+  },
+  {
+   "n": "Chepexplora SA de CV",
+   "act": "Trenes turísticos de pasajeros (marcas Chepe Express y Chepe Xplora de Ferromex)",
+   "c": "productivo",
+   "rama": "Transportes",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "media",
+   "ev": "GMEXICO RA 2025, glosario (lista «Compañías subsidiarias de Grupo México»); GMEXICO RA 2025, marcas"
+  },
+  {
+   "n": "FEC Highway Services LLC",
+   "act": "Autotransporte de FEC (por el nombre)",
+   "c": "productivo",
+   "rama": "Transportes",
+   "p": "United States of America",
+   "e": "?",
+   "conf": "baja",
+   "ev": "TRBC + nombre; no aparece en los informes"
+  },
+  {
+   "n": "FEC PEVT Corp",
+   "act": "Sin descripción",
+   "c": "sin clasificar",
+   "rama": "Transportes",
+   "p": "United States of America",
+   "e": "?",
+   "conf": "baja",
+   "ev": "no aparece en los informes"
+  },
+  {
+   "n": "FEC PEVT LLC",
+   "act": "Sin descripción",
+   "c": "sin clasificar",
+   "rama": "Transportes",
+   "p": "United States of America",
+   "e": "?",
+   "conf": "baja",
+   "ev": "no aparece en los informes"
+  },
+  {
+   "n": "Fecr Rail Corp",
+   "act": "Antigua tenedora de FEC (contraparte del convenio de fusión de 2017)",
+   "c": "tenencia",
+   "rama": "Transportes",
+   "p": "United States of America",
+   "e": "antiguo",
+   "conf": "media",
+   "ev": "GMXT RA 2024, glosario"
+  },
+  {
+   "n": "Ferrocarril Mexicano SA de CV",
+   "act": "Ferromex: ferrocarril de carga y multimodal (Pacífico–Norte, Ojinaga–Topolobampo, Nogales–Nacozari); también trenes turísticos (marcas Chepe)",
+   "c": "productivo",
+   "rama": "Transportes",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "GMXT dictaminado 2024, nota 1 (subsidiarias y actividades; PDF p.11-13); GMEXICO RA 2025, marcas"
+  },
+  {
+   "n": "Ferrocarril y Terminal del Valle de México SA de CV",
+   "act": "Opera la terminal ferroviaria de la Ciudad de México",
+   "c": "productivo",
+   "rama": "Transportes",
+   "p": "Mexico",
+   "e": "asociada (50%)",
+   "conf": "alta",
+   "ev": "GMXT dictaminado 2024, nota 10 (inversiones y compra de CGR)"
+  },
+  {
+   "n": "Ferrosur SA de CV",
+   "act": "Concesiones ferroviarias Vía Troncal del Sureste y Oaxaca–Sur",
+   "c": "productivo",
+   "rama": "Transportes",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "GMXT dictaminado 2024, nota 1 (subsidiarias y actividades; PDF p.11-13)"
+  },
+  {
+   "n": "Florida East Coast Holdings Corp",
+   "act": "Tenedora del ferrocarril FEC (Florida); GMXT US la compró el 30-jun-2017 por US$2,003 millones",
+   "c": "tenencia",
+   "rama": "Transportes",
+   "p": "United States of America",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "GMXT dictaminado 2024, nota 1 (subsidiarias y actividades; PDF p.11-13); GMEXICO RA 2025, historia de la emisora (fusiones y constituciones)"
+  },
+  {
+   "n": "Florida East Coast Railway Corp",
+   "act": "Ferrocarril FEC: 565 km en la costa este de Florida, servicio a los puertos de Miami, Everglades y Palm Beach",
+   "c": "productivo",
+   "rama": "Transportes",
+   "p": "United States of America",
+   "e": "vigente",
+   "conf": "media",
+   "ev": "TRBC; GMXT dictaminado 2024, nota 1 (subsidiarias y actividades; PDF p.11-13)"
+  },
+  {
+   "n": "Florida East Coast Railway LLC",
+   "act": "Ferrocarril FEC (Florida)",
+   "c": "productivo",
+   "rama": "Transportes",
+   "p": "United States of America",
+   "e": "vigente",
+   "conf": "media",
+   "ev": "TRBC; GMXT dictaminado 2024, nota 1 (subsidiarias y actividades; PDF p.11-13)"
+  },
+  {
+   "n": "GMXT Marine",
+   "act": "Compró CG Railway en sep-2024",
+   "c": "tenencia",
+   "rama": "Transportes",
+   "p": "?",
+   "e": "vigente",
+   "conf": "media",
+   "ev": "GMXT dictaminado 2024, nota 1 (subsidiarias y actividades; PDF p.11-13)"
+  },
+  {
+   "n": "GMXT US Inc.",
+   "act": "Tenedora de FEC (100%)",
+   "c": "tenencia",
+   "rama": "Transportes",
+   "p": "United States",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "GMXT dictaminado 2024, nota 1 (subsidiarias y actividades; PDF p.11-13)"
+  },
+  {
+   "n": "GMexico Transportes SAB de CV",
+   "act": "Subcontroladora de la División Transportes (solo acciones)",
+   "c": "tenencia",
+   "rama": "Transportes",
+   "p": "Mexico",
+   "e": "vigente; dejó de cotizar 15-ene-2026",
+   "conf": "alta",
+   "ev": "GMXT dictaminado 2024, nota 1 (subsidiarias y actividades; PDF p.11-13); GMEXICO RA 2025, historia de la emisora (fusiones y constituciones)"
+  },
+  {
+   "n": "Grupo Ferroviario Mexicano SA de CV",
+   "act": "Tenedora de Ferromex: GMXT 74%, Union Pacific 26%",
+   "c": "tenencia",
+   "rama": "Transportes",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "GMXT dictaminado 2024, nota 1 (subsidiarias y actividades; PDF p.11-13)"
+  },
+  {
+   "n": "Imex US Inc.",
+   "act": "Subsidiaria de IMEX en EUA (por el nombre)",
+   "c": "productivo",
+   "rama": "Transportes",
+   "p": "United States",
+   "e": "?",
+   "conf": "baja",
+   "ev": "GMEXICO RA 2025, glosario (lista «Compañías subsidiarias de Grupo México»); solo el nombre (lista del grupo)"
+  },
+  {
+   "n": "Infraestructura y Transportes Ferroviarios SA de CV",
+   "act": "Tenedora de Ferrosur (comprada a Condumex y Sinca Inbursa en 2005); fusionada en GMXT el 1-dic-2017",
+   "c": "tenencia",
+   "rama": "Transportes",
+   "p": "Mexico",
+   "e": "fusionada 2017",
+   "conf": "alta",
+   "ev": "GMEXICO RA 2025, historia de la emisora (fusiones y constituciones); GMXT dictaminado 2024, nota 1 (subsidiarias y actividades; PDF p.11-13)"
+  },
+  {
+   "n": "Infraestructura y Transportes Mexico SA de CV",
+   "act": "Tenía acciones de GAP (vendidas en 2022); fusionada en GMXT el 26-abr-2022",
+   "c": "tenencia",
+   "rama": "Transportes",
+   "p": "Mexico",
+   "e": "fusionada 2022",
+   "conf": "alta",
+   "ev": "GMXT dictaminado 2024, nota 1 (subsidiarias y actividades; PDF p.11-13)"
+  },
+  {
+   "n": "Intermodal Mexico Arrendadora SA de CV",
+   "act": "Arrendadora (por el nombre); tiene marca registrada",
+   "c": "interno",
+   "rama": "Transportes",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "baja",
+   "ev": "GMEXICO RA 2024, marcas; nombre"
+  },
+  {
+   "n": "Intermodal Mexico SA de CV",
+   "act": "Tenedora de sociedades de transporte (objeto: tomar participación en el capital); marca IMEX de servicios intermodales",
+   "c": "tenencia",
+   "rama": "Transportes",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "GMXT dictaminado 2024, nota 1 (subsidiarias y actividades; PDF p.11-13)"
+  },
+  {
+   "n": "Lineas Ferroviarias de Mexico SA de CV",
+   "act": "Tenedora del 99.99% de Texas Pacifico Transportation, Texas Pacifico LP y Texas Pacifico GP",
+   "c": "tenencia",
+   "rama": "Transportes",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "GMXT dictaminado 2024, nota 1 (subsidiarias y actividades; PDF p.11-13)"
+  },
+  {
+   "n": "Terminales Transgolfo SA de CV",
+   "act": "Terminal de ferrobuques en Coatzacoalcos (cesión de la API por 20 años desde 2005)",
+   "c": "productivo",
+   "rama": "Transportes",
+   "p": "Mexico",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "GMXT dictaminado 2024, nota 1 (subsidiarias y actividades; PDF p.11-13)"
+  },
+  {
+   "n": "Texas Pacifico GP LLC",
+   "act": "Servicios ferroviarios en Texas (LFM 99.99%)",
+   "c": "productivo",
+   "rama": "Transportes",
+   "p": "United States",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "GMXT dictaminado 2024, nota 1 (subsidiarias y actividades; PDF p.11-13)"
+  },
+  {
+   "n": "Texas Pacifico LP Inc",
+   "act": "Servicios ferroviarios en Texas (LFM 99.99%)",
+   "c": "productivo",
+   "rama": "Transportes",
+   "p": "United States of America",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "GMXT dictaminado 2024, nota 1 (subsidiarias y actividades; PDF p.11-13)"
+  },
+  {
+   "n": "Texas Pacifico Transportation Ltd",
+   "act": "Servicios ferroviarios en Texas (LFM 99.99%)",
+   "c": "productivo",
+   "rama": "Transportes",
+   "p": "United States",
+   "e": "vigente",
+   "conf": "alta",
+   "ev": "GMXT dictaminado 2024, nota 1 (subsidiarias y actividades; PDF p.11-13)"
+  }
  ]
 };
