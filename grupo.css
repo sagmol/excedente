@@ -147,6 +147,15 @@
 .siguiente .sig-indice { color: var(--tinta); font-weight: 300; }
 .ar-nombre { font-weight: 600; }
 
+/* Dónde ocurre el circuito (sección 04) */
+.donde { margin: 44px 0 0 calc(90px + var(--gutter)); }
+.donde h3 { font-size: 13px; text-transform: uppercase; letter-spacing: 0.06em; font-weight: 600; margin: 0 0 14px; }
+.donde dl { margin: 0; border-top: 1px solid var(--linea); }
+.donde dl > div { display: grid; grid-template-columns: minmax(160px, 1fr) 3fr; gap: var(--gutter); padding: 12px 0; border-bottom: 1px solid var(--reja); }
+.donde dt { font-weight: 600; }
+.donde dd { margin: 0; max-width: 680px; line-height: 1.5; }
+.donde > .fuente { margin-top: 10px; }
+
 /* Qué hace cada sociedad (sección 02) */
 .sociedades-tabla { margin: 44px 0 0 calc(90px + var(--gutter)); }
 .sociedades-tabla h3 { font-size: 13px; text-transform: uppercase; letter-spacing: 0.06em; font-weight: 600; margin: 0 0 14px; }
@@ -182,7 +191,8 @@
   .s-paso { grid-column: 1; }
   .s-texto, .s-dos, .figura.ancha, .respuesta, .sociedades, .cifra-grande, .huecos, .documentos, .seccion > .fuente { margin-left: 0; }
   .fuentes-tabla { margin-left: 0; width: 100%; }
-  .sociedades-tabla { margin-left: 0; }
+  .sociedades-tabla, .donde { margin-left: 0; }
+  .donde dl > div { grid-template-columns: 1fr; gap: 4px; }
   .so-controles input { margin-left: 0; width: 100%; }
   .so-tabla td:nth-child(4), .so-tabla thead th:nth-child(4) { display: none; }
   .s-dos { grid-template-columns: 1fr; row-gap: 30px; }

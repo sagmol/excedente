@@ -65,7 +65,8 @@
       ${cp?.antes_despues ? `<div class="cifra-grande"><span class="cg-antes">${cp.antes_despues.antes}</span><span class="cg-flecha">→</span><span class="cg-despues">${cp.antes_despues.despues}</span><p>${cp.antes_despues.texto}</p></div>` : ""}
       <div class="s-dos">${g.circuito ? `<figure class="figura"><p class="f-titulo">El circuito, en esquema</p><div class="f-circuito"></div></figure>` : ""}${(cp?.graficas || []).slice(0, g.circuito ? 1 : 2).map(x => figura(x)).join("")}</div>
       ${g.circuito && cp?.graficas?.length > 1 ? `<div class="s-dos">${cp.graficas.slice(1).map(x => figura(x)).join("")}</div>` : ""}
-      <div class="s-texto">${parrafos(cp?.texto)}${cp?.inferencia ? `<p class="inferencia"><em>Inferencia:</em> ${cp.inferencia}</p>` : ""}</div>`);
+      <div class="s-texto">${parrafos(cp?.texto)}${cp?.inferencia ? `<p class="inferencia"><em>Inferencia:</em> ${cp.inferencia}</p>` : ""}</div>
+      ${cp?.donde ? `<div class="donde"><h3>${cp.donde.titulo}</h3><dl>${cp.donde.items.map(([t, x]) => `<div><dt>${t}</dt><dd>${x}</dd></div>`).join("")}</dl>${cp.donde.pie ? `<p class="fuente">${cp.donde.pie}</p>` : ""}</div>` : ""}`);
 
     /* 05 · familia */
     const fa = S.familia, gFa = fa?.grafica || (d.graficas?.auto_familia ? "auto_familia" : null);

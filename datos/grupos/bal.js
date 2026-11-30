@@ -174,7 +174,37 @@
    "texto": [
     "La entrada es en buena parte obligatoria: el ahorro para el retiro y las rentas vitalicias son por ley. La salida tiene poco riesgo: el dinero va a deuda soberana en pesos. Hay un circuito de crédito a hogares, pero chico: las reservas de GNP financian préstamos de Profuturo SOFOM a jubilados, que se cobran de la pensión."
    ],
-   "inferencia": "el rendimiento lo paga el Estado: cerca de 20 mil millones en 2025. Es una estimación, porque el rendimiento incluye ganancias por valuación."
+   "inferencia": "el rendimiento lo paga el Estado: cerca de 20 mil millones en 2025. Es una estimación, porque el rendimiento incluye ganancias por valuación.",
+   "donde": {
+    "titulo": "Dónde está el excedente minero: en qué invierte Peñoles",
+    "items": [
+     [
+      "Fresnillo plc",
+      "La filial de plata y oro, que cotiza en Londres; Peñoles tiene 75%. Sus minas son Fresnillo, Saucito, Ciénega, San Julián, Herradura y Juanicipio (esta con la canadiense MAG Silver como socia). Se lleva 426 de los 545 millones de dólares que Peñoles invirtió en 2025 (78%): obras mineras, equipo, depósitos de jales y patios de lixiviación, y el tiro Jarillas."
+     ],
+     [
+      "Met-Mex",
+      "La fundición y refinería de Peñoles en Torreón, donde se tratan los concentrados propios y de terceros: 41 millones en 2025, en reemplazo de equipo crítico y en las plantas de fundición y de zinc."
+     ],
+     [
+      "Minas propias de Peñoles",
+      "Velardeña (16 millones), Capela (12), Sabinas (11) y Tizapa (4, con huelga en 2024). Casi todo en obras mineras y maquinaria."
+     ],
+     [
+      "Química del Rey",
+      "Químicos en Coahuila; según Peñoles, tiene «la mayor capacidad de producción de sulfato de sodio del mundo occidental». 18 millones en 2025, incluido el equipo para su mina de dolomita."
+     ],
+     [
+      "Mantener, no crecer",
+      "El propio informe dice que lo de 2025 fue «principalmente para el sostenimiento de las unidades operativas». El último proyecto grande de expansión fue Juanicipio, con la planta Piritas 2 (2022). En 2018–2025, Peñoles hizo 84% de la inversión en activo fijo de todo el grupo."
+     ],
+     [
+      "La afore",
+      "Profuturo no invierte en minas sino en bonos, y crece sin comprar competidores: pasó de 12.0% a 18.5% de los recursos de todas las afores entre 2015 y 2025."
+     ]
+    ],
+    "pie": "Fuentes: Peñoles, reportes anuales 2022 y 2025, «Principales inversiones» (millones de dólares); CONSAR; acumulacion/flujos_inversion.csv."
+   }
   },
   "familia": {
    "cifra": {

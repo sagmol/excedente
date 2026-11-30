@@ -170,7 +170,37 @@
    "texto": [
     "Un banco individual puede captar más de lo que presta si sus clientes reciben ahí pagos que nacen fuera: remesas, salarios y programas sociales. La diferencia la coloca en bonos del gobierno. Los bonos de Nueva Elektra del Milenio son una bursatilización de remesas futuras: los salarios de los migrantes son la garantía de una deuda internacional."
    ],
-   "inferencia": "cuánto de las remesas se queda como depósito en Banco Azteca no lo publica nadie: el enlace está documentado en el mecanismo, no en el monto."
+   "inferencia": "cuánto de las remesas se queda como depósito en Banco Azteca no lo publica nadie: el enlace está documentado en el mecanismo, no en el monto.",
+   "donde": {
+    "titulo": "Dónde ocurre: la tienda, el banco y la fibra",
+    "items": [
+     [
+      "Tiendas Elektra",
+      "El mostrador del circuito. En la misma tienda se venden refrigeradores, motos y celulares, se cobran remesas y está la sucursal de Banco Azteca. En 2025 el banco le pagó a la parte comercial 26,664 millones de pesos por ofrecer crédito y depósitos en las tiendas, por la renta del espacio y por custodiar las prendas empeñadas."
+     ],
+     [
+      "Banco Azteca",
+      "Capta los depósitos de los mismos clientes y les presta en préstamos chicos y caros. Es el centro del grupo: el crédito a hogares da 55 a 64 de cada 100 pesos del excedente bruto de Elektra."
+     ],
+     [
+      "Italika",
+      "Motocicletas que el grupo ensambla y vende a crédito en sus tiendas. Es de lo poco productivo del grupo."
+     ],
+     [
+      "Purpose Financial",
+      "Crédito de consumo en Estados Unidos, dentro de Elektra."
+     ],
+     [
+      "Totalplay",
+      "Red de fibra óptica: internet, televisión de paga y telefonía. Es donde va la inversión: 107,409 millones de pesos en activo fijo en 2018–2025, casi dos tercios de lo que invirtieron Elektra y Totalplay juntas. Se pagó con deuda, que pasó de 10.5 a 55.4 mil millones, y perdió dinero en 7 de 8 años."
+     ],
+     [
+      "TV Azteca",
+      "Canales de televisión y contenidos. No entra en la serie de inversión."
+     ]
+    ],
+    "pie": "Fuentes: reportes anuales de Elektra y Totalplay; flujos_partes_relacionadas.csv y acumulacion/flujos_inversion.csv del expediente de Salinas."
+   }
   },
   "familia": {
    "cifra": {

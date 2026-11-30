@@ -256,7 +256,41 @@
    "texto": [
     "El molibdeno, la plata y el zinc casi pagan la operación: los subproductos cubren 73% del costo en efectivo y el costo neto de una libra en 2025 es 0.58 dólares. 78% de las ventas mineras son fuera de México. La utilidad neta de Southern Copper en 2015–2025 fue de 23,013 millones de dólares: 2,554 para los minoritarios de Nueva York y Lima y 20,458 para Grupo México."
    ],
-   "inferencia": "en términos clásicos es renta diferencial. El excedente depende del yacimiento y del precio mundial, y por eso la proporción entre excedente y salarios es tan alta."
+   "inferencia": "en términos clásicos es renta diferencial. El excedente depende del yacimiento y del precio mundial, y por eso la proporción entre excedente y salarios es tan alta.",
+   "donde": {
+    "titulo": "Dónde está la renta: las minas y en qué invierte",
+    "items": [
+     [
+      "Buenavista del Cobre",
+      "Cananea, Sonora. Es la mina más grande del grupo: 711 millones de libras de cobre extraídas en 2025, un tercio de todo lo que extrae Southern Copper. Era del Estado hasta su privatización en 1990. Allí van las mayores inversiones de 2025: un nuevo depósito de jales (252 millones de dólares) y una nueva concentradora (67 millones)."
+     ],
+     [
+      "Toquepala",
+      "Tacna, Perú. 496 millones de libras en 2025, casi una cuarta parte del total. Se amplió en 2019, el segundo salto de producción después de Buenavista (2016)."
+     ],
+     [
+      "La Caridad",
+      "Nacozari, Sonora. Mina con su fundición y refinería de cobre. Se privatizó en 1988, la primera que el grupo le compró al Estado."
+     ],
+     [
+      "Cuajone e Ilo",
+      "Moquegua, Perú. La otra mina peruana y el complejo de fundición y refinería de Ilo, a la orilla del mar."
+     ],
+     [
+      "IMMSA",
+      "Minas subterráneas de zinc, plomo y plata en el norte y centro de México. En 2025 invirtió 32.5 millones de dólares en desarrollar sus minas."
+     ],
+     [
+      "Proyectos nuevos",
+      "Tía María, en Perú, frenado durante años por la oposición de las comunidades del valle de Tambo: 117 millones de dólares en 2025. Los Chancas, en Apurímac: 44 millones."
+     ],
+     [
+      "El total",
+      "Southern Copper invirtió 1,325 millones de dólares en 2025: 837 en México y 489 en Perú. 45% fue mantenimiento y reemplazo de equipo; el resto, proyectos."
+     ]
+    ],
+    "pie": "Fuente: Southern Copper, 10-K 2025, «Capital Investment Program» y «Summary operating data»; fechas de privatización, paso 8 del expediente."
+   }
   },
   "familia": {
    "cifra": {

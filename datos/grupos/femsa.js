@@ -240,7 +240,37 @@
     "En 2010 FEMSA cambió su cervecería por 20% de Heineken, y durante diez años cobró dividendos y su parte de la utilidad. En 2023 vendió 133,222 millones y en 2025 el resto (7,598). En 2024–2025 repartió 92,779 millones en dividendos y recompras, y compró empresas por 14,280.",
     "OXXO también cobra recibos, recibe depósitos para bancos y paga remesas, y Spin da crédito al consumo. El 20-F no publica ningún monto de eso."
    ],
-   "inferencia": "TCCC cobra una renta de marca sin embotellar ni distribuir; y el valor de la cervecería volvió al accionista más que a nueva inversión."
+   "inferencia": "TCCC cobra una renta de marca sin embotellar ni distribuir; y el valor de la cervecería volvió al accionista más que a nueva inversión.",
+   "donde": {
+    "titulo": "En qué invierte: la embotelladora y las tiendas",
+    "items": [
+     [
+      "Coca-Cola FEMSA",
+      "La embotelladora, con operaciones en México y Sudamérica. Se lleva 27,059 de los 45,315 millones de pesos que FEMSA invirtió en activo fijo en 2025 (60%)."
+     ],
+     [
+      "OXXO y Proximidad Américas",
+      "Las tiendas de cercanía: 13,721 millones en 2025 (30%). En México pasaron de 17,839 tiendas en 2018 a 24,297 en 2025. Cerca de 15% las operan comisionistas, que son los patrones de su personal."
+     ],
+     [
+      "Valora (Proximidad Europa)",
+      "Tiendas de cercanía en Europa, de la empresa suiza Valora, comprada en 2022: 1,938 millones."
+     ],
+     [
+      "Salud",
+      "Las farmacias Cruz Verde (Chile), Fybeca (Ecuador) y YZA (México): 1,608 millones."
+     ],
+     [
+      "OXXO Gas",
+      "Las gasolineras: 208 millones."
+     ],
+     [
+      "Compras de empresas",
+      "Además del activo fijo, en 2018–2025 compró empresas por 82,091 millones (frente a 247,078 de activo fijo): tiendas, farmacias y embotelladoras, casi todas fuera de México."
+     ]
+    ],
+    "pie": "Fuente: FEMSA, 20-F 2025, nota de segmentos (p. F-116), tomada del Atlas FEMSA; tiendas OXXO, 20-F; acumulacion/flujos_inversion.csv."
+   }
   },
   "familia": {
    "cifra": {
