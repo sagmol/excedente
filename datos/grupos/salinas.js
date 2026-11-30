@@ -1,0 +1,953 @@
+/* Generado por herramientas/construir_datos.py. No editar a mano. */
+(window.EXCEDENTE_PAGINAS = window.EXCEDENTE_PAGINAS || {})["salinas"] = {
+ "id": "salinas",
+ "carpeta": "08_grupo_salinas",
+ "clave": "Salinas",
+ "nombre": "Grupo Salinas",
+ "sigla": "GS",
+ "familia": "Salinas Pliego",
+ "color": "#c0143c",
+ "orden": 3,
+ "estado": "publicado",
+ "actualizado": "2026-11-23",
+ "fuente_sintesis": "08_grupo_salinas/SINTESIS.md",
+ "forma": "Financiarización «hacia abajo»",
+ "forma_larga": "Crédito caro a los hogares que depositan en el mismo banco",
+ "titulo": "El crédito a los hogares",
+ "tesis": "Un sistema para cobrar intereses a los hogares de bajos ingresos. La tienda es el canal; el banco, el centro; las remesas, la materia prima.",
+ "cifra": {
+  "valor": "54%",
+  "unidad": "tasa promedio del crédito personal",
+  "texto": "Banco Azteca (sistema: 40.5%). Da 83% de los créditos personales del país.",
+  "tipo": "dato"
+ },
+ "portada": {
+  "resumen": "Entre 55% y 64% del excedente bruto de Elektra sale del crédito a hogares; vender mercancía aporta 13–15%. Banco Azteca da 83% de los créditos personales del país, a una tasa promedio de 54% (sistema: 40.5%), y se fondea con los depósitos de sus propios clientes, muchos de ellos receptores de remesas."
+ },
+ "circuito": {
+  "centro": [
+   "hacia",
+   "abajo"
+  ],
+  "nodos": [
+   [
+    "Remesas, salarios",
+    "y transferencias"
+   ],
+   [
+    "Depósitos en",
+    "Banco Azteca"
+   ],
+   [
+    "Crédito a los",
+    "mismos hogares"
+   ],
+   [
+    "Interés a 54%",
+    "promedio"
+   ]
+  ],
+  "notas": [
+   "240,847 mdp en 2025",
+   "cartera 208,486 mdp",
+   "55–64% del excedente bruto de Elektra",
+   ""
+  ],
+  "salida": "recompras → salida de bolsa",
+  "palabra": "crédito a hogares"
+ },
+ "bajada": "Grupo Salinas no es una empresa: es el conjunto de sociedades que controla Ricardo B. Salinas Pliego con su familia. Su centro es un banco dentro de una cadena de tiendas, que presta caro a los mismos hogares que depositan en él.",
+ "ficha": [
+  {
+   "dt": "Elektra, familia",
+   "dd": "73.9",
+   "sufijo": "%",
+   "p": "directamente (Refinitiv, 2024)"
+  },
+  {
+   "dt": "Negocio financiero",
+   "dd": "80",
+   "sufijo": "%",
+   "p": "de los activos de Elektra (2025)"
+  },
+  {
+   "dt": "Créditos personales",
+   "dd": "83",
+   "sufijo": "%",
+   "p": "de los otorgados en el país, por Banco Azteca"
+  },
+  {
+   "dt": "Recompras, 2016–2025",
+   "dd": "19,750",
+   "p": "millones de pesos, contra 8,803 de dividendos"
+  }
+ ],
+ "secciones": {
+  "respuesta": [
+   {
+    "t": "Un sistema para cobrar intereses a los hogares de bajos ingresos.",
+    "d": "La tienda es el canal, el banco es el centro y las remesas son la materia prima. El 55–64% del excedente bruto de Elektra sale del crédito a hogares; vender mercancía aporta 13–15%."
+   },
+   {
+    "t": "El dinero para prestar viene de sus propios clientes.",
+    "d": "Banco Azteca capta más de lo que presta. Esos depósitos entran en buena parte por las remesas que pagan sus tiendas: casi la mitad de las remesas que llegan a México en número de operaciones y 27% en monto."
+   },
+   {
+    "t": "Es una financiarización «hacia abajo».",
+    "d": "Un grupo comercial que se vuelve financiero para apropiarse de una parte de los salarios, las remesas y las transferencias de sus clientes."
+   },
+   {
+    "t": "TV Azteca y Totalplay no generan excedente para la familia: lo consumen.",
+    "d": "TV Azteca entrega a sus acreedores 44% de su excedente y pierde dinero en 5 de 9 años. Totalplay construyó su red de fibra con deuda (de 10.5 a 55.4 mil millones)."
+   },
+   {
+    "t": "La familia recibe por Elektra, y más por recompras que por dividendos.",
+    "d": "Entre 2016 y 2025 Elektra devolvió 28,553 millones: 8,803 en dividendos y 19,750 en recompras netas, 77% de su utilidad neta. Las recompras prepararon la salida de bolsa (2025–2026)."
+   }
+  ],
+  "control": {
+   "destacado": "No hay una holding que cotice. Cada empresa cuelga de la familia por un camino distinto.",
+   "texto": [
+    "Elektra tiene 35.85% de CASA en acciones sin voto. Por eso Refinitiv pone a Elektra como holding y cuelga de ella a TV Azteca, pero es una participación económica, no de control. De aquí salió la regla del paso 1: delimitar el grupo con los informes, no con Refinitiv."
+   ],
+   "arbol": {
+    "nombre": "Familia Salinas Pliego",
+    "tipo": "familia",
+    "hijos": [
+     {
+      "nombre": "Grupo Elektra",
+      "tipo": "grupo",
+      "pct": "73.9%",
+      "nota": "directo (Refinitiv, 2024); salida de bolsa 2025–2026",
+      "hijos": [
+       {
+        "nombre": "Banco Azteca"
+       },
+       {
+        "nombre": "Tiendas Elektra e Italika"
+       },
+       {
+        "nombre": "Purpose Financial, EUA"
+       },
+       {
+        "nombre": "Nueva Elektra del Milenio",
+        "nota": "remesas; bonos garantizados con remesas futuras"
+       }
+      ]
+     },
+     {
+      "nombre": "TV Azteca",
+      "tipo": "grupo",
+      "nota": "vía Comunicaciones Avanzadas (CASA); concurso mercantil en 2026"
+     },
+     {
+      "nombre": "Totalplay",
+      "tipo": "grupo",
+      "nota": "vía Corporación RBS y Carey Propco Investments (España); hoy fideicomisos F/1402 y F/1410"
+     }
+    ]
+   },
+   "pie": "Fuente: informes anuales de Elektra, TV Azteca y Totalplay."
+  },
+  "circuitos": {
+   "titulo": "La tienda se volvió un canal de crédito",
+   "destacado": "En 2002 el 69% de las ventas de mercancía de Elektra eran a crédito en abonos semanales. Banco Azteca, abierto ese año, formalizó ese circuito.",
+   "texto": [
+    "El negocio financiero pasó de 20% de los ingresos de Elektra en 2002 a 64% en 2025, y es 80% de sus activos. Las comisiones y servicios, donde entran las remesas, ya superan al comercio."
+   ],
+   "grafica": "auto_destinos"
+  },
+  "circuito_propio": {
+   "titulo": "Remesa → depósito → crédito → interés",
+   "antes_despues": {
+    "antes": "2.6%",
+    "despues": "6.4%",
+    "texto": "morosidad de Banco Azteca, 2016 → 2025. Cuatro de cada cinco préstamos personales del país los da Azteca, por menos de la mitad del monto promedio y a una tasa 13.5 puntos más alta que el sistema."
+   },
+   "graficas": [
+    "auto_renta"
+   ],
+   "texto": [
+    "Un banco individual puede captar más de lo que presta si sus clientes reciben ahí pagos que nacen fuera: remesas, salarios y programas sociales. La diferencia la coloca en bonos del gobierno. Los bonos de Nueva Elektra del Milenio son una bursatilización de remesas futuras: los salarios de los migrantes son la garantía de una deuda internacional."
+   ],
+   "inferencia": "cuánto de las remesas se queda como depósito en Banco Azteca no lo publica nadie: el enlace está documentado en el mecanismo, no en el monto."
+  },
+  "familia": {
+   "cifra": {
+    "valor": "19,750",
+    "unidad": "millones de pesos en recompras netas, 2016–2025"
+   },
+   "destacado": "contra 8,803 de dividendos. Las recompras subieron la parte de la familia sin que pusiera dinero y prepararon la salida de bolsa.",
+   "tabla": {
+    "caption": "Canales, 2016–2025, millones de pesos",
+    "filas": [
+     [
+      "Dividendos (≈74% a la familia)",
+      "8,803"
+     ],
+     [
+      "Recompras netas",
+      "19,750"
+     ],
+     [
+      "Pagos de Elektra a otras empresas de la familia (piso)",
+      "33,311"
+     ]
+    ]
+   },
+   "grafica": "auto_familia",
+   "pregunta": {
+    "titulo": "El dinero también sube dentro del grupo",
+    "texto": [
+     "Nueva Elektra del Milenio ganó 3,802 millones en 2019–2025 y le pagó a Grupo Elektra 13,883 en dividendos. Que esos dividendos financiaran las recompras es una <em>inferencia</em>, no un dato."
+    ]
+   }
+  },
+  "financiarizacion": {
+   "destacado": "La financiarización ocurre dentro de la empresa y sobre el consumo popular.",
+   "texto": [
+    "No es una empresa productiva que deja de invertir: es un comerciante que descubrió que el crédito rinde más que la mercancía. El reparto no viene de dejar de invertir, y el destino final de las recompras no fue un mercado de accionistas dispersos sino la salida de bolsa: devolverle a la familia el control total."
+   ]
+  },
+  "huecos": [
+   "Cuánto de las remesas se queda como depósito en Banco Azteca.",
+   "El renglón «Operación» de Elektra, el gasto que más crece y no se desglosa.",
+   "Qué parte de la remuneración a consejeros y directivos recibe la familia.",
+   "De dónde salió el dinero de Carey Propco para Totalplay.",
+   "TV Azteca después de 2022: no hay estados."
+  ],
+  "fuentes": {
+   "documentos": [
+    {
+     "tipo": "foto",
+     "imagen": "imagenes/salinas_elektra_banamex.jpg",
+     "pie": "El antiguo edificio del Banco Nacional de México en el centro de Aguascalientes (fachada fechada en 1906), hoy ocupado por una tienda Elektra y una sucursal de Banco Azteca. Julio de 2019.",
+     "nota": "Foto: Luis Alvaz, vía Wikimedia Commons, CC BY-SA 4.0"
+    },
+    {
+     "tipo": "facsimil",
+     "pie": "Reporte de servicio del bono de remesas de Nueva Elektra del Milenio.",
+     "nota": "Documento público · reproducir página"
+    }
+   ],
+   "tabla": [
+    [
+     "Peso del banco",
+     "Nueve informes anuales de Elektra",
+     "serie_negocio_financiero.csv"
+    ],
+    [
+     "Cuenta del excedente",
+     "Estados de Elektra, TV Azteca y Totalplay",
+     "cuenta_excedente/"
+    ],
+    [
+     "Circuito del banco y las remesas",
+     "Banxico, NEM, reportes del bono",
+     "serie_circuito_banco.csv"
+    ],
+    [
+     "Familia",
+     "Dividendos, recompras y partes relacionadas",
+     "elektra_dividendos_recompras.csv"
+    ]
+   ]
+  }
+ },
+ "canal": {
+  "titulo": "Recompras → salida de bolsa",
+  "texto": "Elektra recompró 19,750 millones y pagó 8,803 de dividendos en 2016–2025. Las recompras subieron la parte de la familia sin que pusiera dinero."
+ },
+ "explicacion": [
+  "Muchas familias de ingresos bajos cobran en una tienda Elektra las remesas que les mandan sus parientes desde Estados Unidos. Una parte de ese dinero se queda depositada en Banco Azteca, que está dentro de la misma tienda.",
+  "El banco les presta ese dinero a los mismos hogares, en préstamos chicos y caros: 54% de interés promedio al año, cuando el promedio de los bancos es 40.5%. Azteca da cuatro de cada cinco préstamos personales que se otorgan en el país.",
+  "Por eso, de cada 100 pesos de [[excedente-bruto|excedente bruto]] de Elektra (lo que le queda después de pagar la mercancía y los demás insumos), entre 55 y 64 vienen de los intereses que cobra a esos hogares. Vender refrigeradores, motos y celulares aporta solo 13 a 15."
+ ],
+ "medidas": {
+  "brazo_pct_activos_ultimo": 80.2,
+  "salarios_pct_bruto": 34.3,
+  "acreedores_pct_exc_oper": 48.0,
+  "estado_pct_exc_oper": 45.6,
+  "pagos_familia_pct_exc_oper": 25.9,
+  "inversion_pct_exc_oper": 148.7,
+  "reparto_pct_un": null
+ },
+ "cascada": {
+  "pasos": [
+   {
+    "t": "Excedente bruto",
+    "v": 100.0,
+    "total": true,
+    "mdp": 664180
+   },
+   {
+    "t": "Salarios",
+    "v": -34.3,
+    "estado": false,
+    "mdp": -228010
+   },
+   {
+    "t": "Gastos de circulación y otros",
+    "v": -40.9,
+    "estado": false,
+    "mdp": -271384
+   },
+   {
+    "t": "Estado: derechos y contribuciones",
+    "v": -0.7,
+    "estado": true,
+    "mdp": -4920
+   },
+   {
+    "t": "Depreciación",
+    "v": -9.7,
+    "mdp": -64617
+   },
+   {
+    "t": "Excedente de operación",
+    "v": 14.3,
+    "total": true,
+    "mdp": 95249
+   },
+   {
+    "t": "Acreedores, neto",
+    "v": -3.8,
+    "estado": false,
+    "mdp": -24979
+   },
+   {
+    "t": "Asociadas y papeles",
+    "v": -2.0,
+    "estado": false,
+    "mdp": -13375
+   },
+   {
+    "t": "Estado: impuestos a la utilidad",
+    "v": -6.1,
+    "estado": true,
+    "mdp": -40509
+   },
+   {
+    "t": "Utilidad neta",
+    "v": 2.5,
+    "total": true,
+    "mdp": 16386
+   },
+   {
+    "t": "Dividendos a los accionistas de la controladora",
+    "v": -1.1,
+    "mdp": -7463
+   },
+   {
+    "t": "Recompras",
+    "v": -2.4,
+    "mdp": -15880
+   },
+   {
+    "t": "Retención",
+    "v": -1.0,
+    "total": true,
+    "mdp": -6957
+   }
+  ],
+  "emisoras": [
+   "Elektra"
+  ],
+  "notas": [
+   "Pagos a empresas de la familia: 28,856 millones, ya incluidos en los gastos de operación.",
+   "TVAzteca no entra: su cuenta no separa el excedente bruto",
+   "Totalplay no entra: su cuenta no separa el excedente bruto"
+  ],
+  "archivo": "sistema/cascada.csv",
+  "resumen": {
+   "bruto": 664180,
+   "salarios_pct": 34.3,
+   "acreedores_pct": 3.8,
+   "estado_pct": 6.8,
+   "un_pct": 2.5
+  }
+ },
+ "eventos": [
+  {
+   "a": 1993,
+   "t": "Canales 7 y 13 (Imevisión)",
+   "d": "Un grupo encabezado por Ricardo Salinas Pliego paga al gobierno unos 642 millones de dólares en la privatización",
+   "lugar": "México",
+   "tipo": "estado",
+   "forma": "compra",
+   "monto": "642 USD",
+   "dato": "dato"
+  },
+  {
+   "a": 1996,
+   "t": "CASA (controladora de TV Azteca)",
+   "d": "Grupo Elektra adquiere 35.85% de CASA capitalizando cuentas por cobrar",
+   "lugar": "México",
+   "tipo": "otro",
+   "forma": "reorganiza",
+   "monto": "",
+   "dato": "dato"
+  },
+  {
+   "a": 1997,
+   "t": "Elektra en Centroamérica y el Caribe",
+   "d": "Primeras tiendas fuera de México: Guatemala, El Salvador, Honduras y República Dominicana",
+   "lugar": "Guatemala, El Salvador, Honduras y República Dominicana",
+   "tipo": "otro",
+   "forma": "crea",
+   "monto": "",
+   "dato": "dato"
+  },
+  {
+   "a": 1998,
+   "t": "Elektra Perú",
+   "d": "Inicia operaciones comerciales en Perú",
+   "lugar": "Perú",
+   "tipo": "otro",
+   "forma": "crea",
+   "monto": "",
+   "dato": "dato"
+  },
+  {
+   "a": 1999,
+   "t": "Grupo SyR (Salinas y Rocha)",
+   "d": "Elektra gana la subasta de Grupo SyR, cuya principal subsidiaria era Salinas y Rocha; consolida sus 86 tiendas",
+   "lugar": "México",
+   "tipo": "compra",
+   "forma": "compra",
+   "monto": "",
+   "dato": "dato"
+  },
+  {
+   "a": 1999,
+   "t": "Diez tiendas departamentales de Salinas y Rocha",
+   "d": "Vende a Liverpool diez tiendas departamentales de Salinas y Rocha",
+   "lugar": "México",
+   "tipo": "venta",
+   "forma": "vende",
+   "monto": "",
+   "dato": "dato"
+  },
+  {
+   "a": 2000,
+   "t": "Grupo Elektra (fusión con Grupo SyR)",
+   "d": "Fusión de Grupo Elektra con Grupo SyR, que subsiste con el nombre de Grupo Elektra",
+   "lugar": "México",
+   "tipo": "otro",
+   "forma": "reorganiza",
+   "monto": "",
+   "dato": "dato"
+  },
+  {
+   "a": 2002,
+   "t": "Banco Azteca",
+   "d": "Constitución e inicio de operaciones de Banco Azteca",
+   "lugar": "México",
+   "tipo": "otro",
+   "forma": "crea",
+   "monto": "",
+   "dato": "dato"
+  },
+  {
+   "a": 2002,
+   "t": "Elektra Dominicana",
+   "d": "Vende su participación en Elektra Dominicana, con pérdida de 31.2 millones",
+   "lugar": "República Dominicana",
+   "tipo": "venta",
+   "forma": "vende",
+   "monto": "86 MXN",
+   "dato": "dato"
+  },
+  {
+   "a": 2002,
+   "t": "Tiendas en El Salvador",
+   "d": "Cierre de operaciones comerciales en El Salvador",
+   "lugar": "El Salvador",
+   "tipo": "venta",
+   "forma": "cierra",
+   "monto": "",
+   "dato": "dato"
+  },
+  {
+   "a": 2003,
+   "t": "Afore Azteca",
+   "d": "Constituye e inicia la Afore Azteca",
+   "lugar": "México",
+   "tipo": "otro",
+   "forma": "crea",
+   "monto": "",
+   "dato": "dato"
+  },
+  {
+   "a": 2003,
+   "t": "Cigna Seguros (hoy Seguros Azteca)",
+   "d": "Compra Cigna Seguros, que pasa a llamarse Seguros Azteca",
+   "lugar": "México",
+   "tipo": "compra",
+   "forma": "compra",
+   "monto": "",
+   "dato": "dato"
+  },
+  {
+   "a": 2005,
+   "t": "Banco Azteca Panamá",
+   "d": "Inicia operaciones Banco Azteca Panamá; se reanudan las operaciones financieras en El Salvador",
+   "lugar": "Panamá",
+   "tipo": "otro",
+   "forma": "crea",
+   "monto": "",
+   "dato": "dato"
+  },
+  {
+   "a": 2005,
+   "t": "Italika",
+   "d": "Lanza la línea propia de motocicletas Italika",
+   "lugar": "México",
+   "tipo": "otro",
+   "forma": "crea",
+   "monto": "",
+   "dato": "dato"
+  },
+  {
+   "a": 2006,
+   "t": "Elektricity y Bodega de Remates",
+   "d": "Se descontinúan los formatos Elektricity (abierto en 2003) y Bodega de Remates",
+   "lugar": "México",
+   "tipo": "venta",
+   "forma": "cierra",
+   "monto": "",
+   "dato": "dato"
+  },
+  {
+   "a": 2007,
+   "t": "Banco Azteca Honduras y Guatemala",
+   "d": "Inicia Banco Azteca Honduras y obtiene la autorización para Banco Azteca Guatemala",
+   "lugar": "Honduras y Guatemala",
+   "tipo": "otro",
+   "forma": "crea",
+   "monto": "",
+   "dato": "dato"
+  },
+  {
+   "a": 2007,
+   "t": "Elektra Argentina",
+   "d": "Inicia operaciones comerciales en Argentina",
+   "lugar": "Argentina",
+   "tipo": "otro",
+   "forma": "crea",
+   "monto": "",
+   "dato": "dato"
+  },
+  {
+   "a": 2007,
+   "t": "Automóviles FAW",
+   "d": "Lanza la línea de automóviles FAW en México",
+   "lugar": "México",
+   "tipo": "otro",
+   "forma": "crea",
+   "monto": "",
+   "dato": "dato"
+  },
+  {
+   "a": 2008,
+   "t": "Banco Azteca del Perú",
+   "d": "Inicia operaciones Banco Azteca del Perú",
+   "lugar": "Perú",
+   "tipo": "otro",
+   "forma": "crea",
+   "monto": "",
+   "dato": "dato"
+  },
+  {
+   "a": 2008,
+   "t": "Lojas Elektra y Banco Azteca en Brasil",
+   "d": "Inicia operaciones de Lojas Elektra y Banco Azteca en Brasil",
+   "lugar": "Brasil",
+   "tipo": "otro",
+   "forma": "crea",
+   "monto": "",
+   "dato": "dato"
+  },
+  {
+   "a": 2008,
+   "t": "Ensamblika",
+   "d": "Inicia la ensambladora de motocicletas Italika «Ensamblika»",
+   "lugar": "México",
+   "tipo": "otro",
+   "forma": "crea",
+   "monto": "",
+   "dato": "dato"
+  },
+  {
+   "a": 2009,
+   "t": "Automóviles FAW",
+   "d": "Cancela su registro como productor de vehículos por la contracción mundial del sector",
+   "lugar": "México",
+   "tipo": "venta",
+   "forma": "cierra",
+   "monto": "",
+   "dato": "dato"
+  },
+  {
+   "a": 2010,
+   "t": "Totalplay",
+   "d": "Con la infraestructura de Grupo Iusacell empieza a ofrecer internet, televisión restringida y telefonía fija; en 2011 lanza fibra directa al hogar",
+   "lugar": "México",
+   "tipo": "otro",
+   "forma": "crea",
+   "monto": "",
+   "dato": "dato"
+  },
+  {
+   "a": 2011,
+   "t": "38 puntos de venta y un centro de distribución",
+   "d": "Compra 38 puntos comerciales y un centro de distribución en Brasil",
+   "lugar": "Brasil",
+   "tipo": "compra",
+   "forma": "compra",
+   "monto": "",
+   "dato": "dato"
+  },
+  {
+   "a": 2012,
+   "t": "Advance America (hoy Purpose Financial)",
+   "d": "Compra Advance America, Cash Advance Centers, Inc.",
+   "lugar": "Estados Unidos",
+   "tipo": "compra",
+   "forma": "compra",
+   "monto": "",
+   "dato": "dato"
+  },
+  {
+   "a": 2013,
+   "t": "Elektra Argentina",
+   "d": "Retiro y liquidación de operaciones en Argentina",
+   "lugar": "Argentina",
+   "tipo": "venta",
+   "forma": "cierra",
+   "monto": "",
+   "dato": "dato"
+  },
+  {
+   "a": 2013,
+   "t": "TV Azteca Honduras",
+   "d": "Obtiene una concesión de televisión digital nacional en Honduras por 15 años",
+   "lugar": "Honduras",
+   "tipo": "otro",
+   "forma": "crea",
+   "monto": "",
+   "dato": "dato"
+  },
+  {
+   "a": 2014,
+   "t": "Blockbuster México",
+   "d": "Compra Blockbuster en México; en 2015 convierte las tiendas a The B-Store",
+   "lugar": "México",
+   "tipo": "compra",
+   "forma": "compra",
+   "monto": "",
+   "dato": "dato"
+  },
+  {
+   "a": 2015,
+   "t": "Subsidiarias en Brasil",
+   "d": "Inicia el retiro de sus subsidiarias en Brasil (sigue en 2017)",
+   "lugar": "Brasil",
+   "tipo": "venta",
+   "forma": "cierra",
+   "monto": "",
+   "dato": "dato"
+  },
+  {
+   "a": 2015,
+   "t": "Grupo Iusacell",
+   "d": "Grupo Salinas vende Grupo Iusacell a AT&T; Totalplay se escinde antes de la venta y se queda en el grupo",
+   "lugar": "México",
+   "tipo": "venta",
+   "forma": "vende",
+   "monto": "",
+   "dato": "dato"
+  },
+  {
+   "a": 2016,
+   "t": "B-Store",
+   "d": "Cierre de operaciones de B-Store; en 2017 se fusiona con la comercializadora de motocicletas",
+   "lugar": "México",
+   "tipo": "venta",
+   "forma": "cierra",
+   "monto": "",
+   "dato": "dato"
+  },
+  {
+   "a": 2017,
+   "t": "Azteca America",
+   "d": "Vende a HC2 los activos de Azteca America (transmisión, producción y publicidad)",
+   "lugar": "Estados Unidos",
+   "tipo": "venta",
+   "forma": "vende",
+   "monto": "",
+   "dato": "dato"
+  },
+  {
+   "a": 2017,
+   "t": "Azteca Comunicaciones Colombia",
+   "d": "Desinversión en el negocio de telecomunicaciones en Colombia (deterioro de 1,376.5 millones en 2016)",
+   "lugar": "Colombia",
+   "tipo": "venta",
+   "forma": "vende",
+   "monto": "",
+   "dato": "dato"
+  },
+  {
+   "a": 2019,
+   "t": "Banco Azteca El Salvador",
+   "d": "Anuncia la venta total de las acciones de Banco Azteca El Salvador",
+   "lugar": "El Salvador",
+   "tipo": "venta",
+   "forma": "vende",
+   "monto": "",
+   "dato": "dato"
+  },
+  {
+   "a": 2020,
+   "t": "Banco Azteca del Perú",
+   "d": "Anuncia la venta de la totalidad de Banco Azteca del Perú",
+   "lugar": "Perú",
+   "tipo": "venta",
+   "forma": "vende",
+   "monto": "",
+   "dato": "dato"
+  },
+  {
+   "a": 2020,
+   "t": "Club de Fútbol Rojinegros (Atlas)",
+   "d": "Pierde el control del club Atlas",
+   "lugar": "México",
+   "tipo": "venta",
+   "forma": "vende",
+   "monto": "",
+   "dato": "dato"
+  },
+  {
+   "a": 2021,
+   "t": "Azteca Comunicaciones Perú",
+   "d": "Terminación anticipada del contrato de concesión de la red dorsal de fibra en Perú",
+   "lugar": "Perú",
+   "tipo": "venta",
+   "forma": "cierra",
+   "monto": "",
+   "dato": "dato"
+  }
+ ],
+ "graficas": {
+  "auto_renta": {
+   "tipo": "lineas",
+   "titulo": "Excedente bruto y salarios, miles de millones de pesos",
+   "x": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "archivo": "sistema/resumen_anual.csv",
+   "y": {
+    "min": 0
+   },
+   "series": [
+    {
+     "nombre": "excedente bruto",
+     "valores": [
+      50.6,
+      57.7,
+      63.7,
+      68.0,
+      60.8,
+      76.8,
+      85.2,
+      89.7,
+      104.2,
+      115.7
+     ],
+     "acento": true
+    },
+    {
+     "nombre": "salarios",
+     "valores": [
+      20.0,
+      21.5,
+      26.6,
+      29.8,
+      34.8,
+      34.4,
+      35.1,
+      34.2,
+      34.4,
+      34.0
+     ]
+    }
+   ]
+  },
+  "auto_destinos": {
+   "tipo": "lineas",
+   "titulo": "Acreedores y Estado, % del excedente de operación",
+   "x": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "archivo": "sistema/resumen_anual.csv",
+   "y": {
+    "min": 0,
+    "sufijo": "%"
+   },
+   "series": [
+    {
+     "nombre": "Estado",
+     "valores": [
+      25.0,
+      45.1,
+      46.1,
+      42.8,
+      5.9,
+      40.4,
+      5.1,
+      52.0,
+      -15.7,
+      144.0
+     ],
+     "acento": true
+    },
+    {
+     "nombre": "acreedores",
+     "valores": [
+      25.1,
+      10.3,
+      16.4,
+      26.4,
+      176.2,
+      41.7,
+      57.4,
+      59.8,
+      73.7,
+      45.7
+     ]
+    }
+   ]
+  },
+  "auto_familia": {
+   "tipo": "barras",
+   "titulo": "Pagos a empresas de la familia, miles de millones de pesos",
+   "x": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "archivo": "sistema/resumen_anual.csv",
+   "decimales": 1,
+   "series": [
+    {
+     "nombre": "Pagos a empresas de la familia",
+     "valores": [
+      0.6,
+      3.8,
+      4.6,
+      5.6,
+      5.0,
+      3.9,
+      2.0,
+      2.6,
+      2.9,
+      2.3
+     ]
+    }
+   ]
+  },
+  "auto_emisoras": {
+   "tipo": "lineas",
+   "titulo": "Excedente de operación por emisora, miles de millones de pesos",
+   "x": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "archivo": "sistema/resumen_anual.csv",
+   "series": [
+    {
+     "nombre": "Elektra",
+     "valores": [
+      12.1,
+      14.2,
+      15.0,
+      12.3,
+      2.1,
+      13.7,
+      8.0,
+      9.3,
+      17.5,
+      17.4
+     ],
+     "acento": true
+    },
+    {
+     "nombre": "TVAzteca",
+     "valores": [
+      2.9,
+      2.6,
+      1.6,
+      1.5,
+      0.5,
+      3.0,
+      2.1,
+      null,
+      null,
+      null
+     ],
+     "acento": false
+    },
+    {
+     "nombre": "Totalplay",
+     "valores": [
+      null,
+      null,
+      -0.2,
+      1.1,
+      0.9,
+      3.1,
+      3.1,
+      2.3,
+      3.8,
+      2.1
+     ],
+     "acento": false
+    }
+   ]
+  }
+ }
+};

@@ -1,0 +1,1171 @@
+/* Generado por herramientas/construir_datos.py. No editar a mano. */
+(window.EXCEDENTE_PAGINAS = window.EXCEDENTE_PAGINAS || {})["bal"] = {
+ "id": "bal",
+ "carpeta": "09_grupo_bal",
+ "clave": "BAL",
+ "nombre": "Grupo BAL",
+ "sigla": "BAL",
+ "familia": "Baillères",
+ "color": "#1e3f7a",
+ "orden": 2,
+ "estado": "publicado",
+ "actualizado": "2026-11-25",
+ "fuente_sintesis": "09_grupo_bal/SINTESIS.md",
+ "forma": "Financiarización «como acreedor»",
+ "forma_larga": "El ahorro obligatorio se convierte en deuda pública",
+ "titulo": "El ahorro obligatorio",
+ "tesis": "La minería produce el excedente; el brazo financiero lo estabiliza con dinero ajeno que le presta al Estado.",
+ "cifra": {
+  "valor": "358",
+  "unidad": "mil millones de pesos en reservas",
+  "texto": "GNP y Profuturo Pensiones, 2025; eran 124 en 2015. Entre 78% y 97% está en deuda del gobierno.",
+  "tipo": "dato"
+ },
+ "portada": {
+  "resumen": "Las reservas de GNP y Profuturo Pensiones pasaron de 124 a 358 mil millones de pesos entre 2015 y 2025; entre 78% y 97% está en deuda del gobierno. Peñoles produce el excedente y se mueve con los metales; el brazo financiero lo estabiliza.",
+  "inferencia": "unos 20 mil millones de su excedente de 2025 son intereses que paga el presupuesto público."
+ },
+ "circuito": {
+  "centro": [
+   "como",
+   "acreedor"
+  ],
+  "nodos": [
+   [
+    "Ahorro obligatorio",
+    "y primas"
+   ],
+   [
+    "Reservas de",
+    "GNP y Profuturo"
+   ],
+   [
+    "Deuda del",
+    "gobierno federal"
+   ],
+   [
+    "Interés que paga",
+    "el presupuesto"
+   ]
+  ],
+  "notas": [
+   "afore: 1.6 billones administrados",
+   "358,014 mdp en 2025",
+   "78–97% de las reservas",
+   "~20 mil mdp en 2025, inferencia"
+  ],
+  "salida": "dividendos + cuota a SCB",
+  "palabra": "ahorro forzoso"
+ },
+ "bajada": "Grupo BAL es un sistema con dos motores. Peñoles produce el excedente y se mueve con el precio de los metales. GNP y Profuturo guardan el dinero que la ley o el contrato obligan a apartar y se lo prestan al Estado. La familia cobra por dividendos y por una cuota corporativa.",
+ "ficha": [
+  {
+   "dt": "Fideicomiso de control",
+   "dd": "F/32986-2",
+   "p": "BBVA México fiduciario; Alejandro Baillères, beneficiario del 83%"
+  },
+  {
+   "dt": "Emisoras",
+   "dd": "5",
+   "p": "Peñoles, Fresnillo, GNP, Profuturo y Palacio de Hierro"
+  },
+  {
+   "dt": "Reservas, 2025",
+   "dd": "358",
+   "p": "mil millones de pesos; 9.5 veces el capital propio del brazo"
+  },
+  {
+   "dt": "A la familia, 2017–2025",
+   "dd": "52,077",
+   "p": "millones: dividendos y cuota a SCB, 33% de la utilidad neta"
+  }
+ ],
+ "secciones": {
+  "respuesta": [
+   {
+    "t": "Un sistema con dos motores: la minería produce el excedente y el brazo financiero lo estabiliza.",
+    "d": "Peñoles (con Fresnillo) genera 61% del excedente de operación de 2016–2025, pero se mueve con el precio de los metales: 1,695 millones en 2023 y 48,344 en 2025. GNP y Profuturo generan 28%, de forma estable."
+   },
+   {
+    "t": "El brazo financiero no presta a los hogares: guarda el dinero que la ley obliga a apartar y se lo presta al Estado.",
+    "d": "Las reservas pasan de 124 a 358 mil millones entre 2015 y 2025, y la afore administra además 1.6 billones. Entre 78% y 97% de las reservas está en deuda del gobierno."
+   },
+   {
+    "t": "Es una financiarización «como acreedor».",
+    "d": "El grupo casi no debe: los acreedores se llevan 13% de su excedente de operación. <em>Inferencia:</em> una parte creciente de su excedente son intereses que paga el presupuesto público (unos 20 mil millones en 2025) y comisiones sobre el ahorro obligatorio."
+   },
+   {
+    "t": "La familia cobra por dos canales de tamaño parecido.",
+    "d": "Dividendos al fideicomiso y la cuota a Servicios Corporativos BAL: 52,077 millones en 2017–2025 (35,732 y 16,345), 33% de la utilidad neta. No hay recompras."
+   },
+   {
+    "t": "El grupo retiene y reinvierte.",
+    "d": "Entre 2018 y 2025 retuvo 56% de su utilidad neta. Peñoles reparte apenas 15% de la suya. Es lo contrario del reparto al accionista que describe la literatura."
+   }
+  ],
+  "control": {
+   "destacado": "No hay una holding que cotice. Desde 2022 las cinco emisoras cuelgan del mismo fideicomiso, el F/32986-2, creado por la sucesión de Alberto Baillères González. Alejandro Baillères es beneficiario del 83%.",
+   "texto": [
+    "Fuera de bolsa quedan Valmex, Tane, ElectroBal, AgroBal, el ITAM, la fundación y Servicios Corporativos BAL (SCB), la oficina corporativa que cobra a todas las emisoras. Hay muchos lazos entre emisoras: la plata de Sabinas va a Fresnillo, GNP asegura al resto del grupo y Peñoles le vende electricidad eólica a las demás."
+   ],
+   "arbol": {
+    "nombre": "Familia Baillères",
+    "tipo": "familia",
+    "hijos": [
+     {
+      "nombre": "Fideicomiso F/32986-2",
+      "tipo": "grupo",
+      "nota": "BBVA México fiduciario; Alejandro Baillères, beneficiario del 83%",
+      "hijos": [
+       {
+        "nombre": "Industrias Peñoles",
+        "pct": "52.8%",
+        "nota": "19.3% directo + 33.5% vía Albacor",
+        "hijos": [
+         {
+          "nombre": "Fresnillo plc (Londres)",
+          "pct": "75%"
+         }
+        ]
+       },
+       {
+        "nombre": "GNP",
+        "pct": "72.47%",
+        "nota": "seguros"
+       },
+       {
+        "nombre": "Profuturo",
+        "pct": "76.4%",
+        "nota": "afore, rentas vitalicias, SOFOM"
+       },
+       {
+        "nombre": "Palacio de Hierro",
+        "pct": "82.8%",
+        "nota": "tiendas y tarjeta de crédito"
+       },
+       {
+        "nombre": "Servicios Corporativos BAL",
+        "nota": "fuera de bolsa; cobra a todas las emisoras"
+       }
+      ]
+     }
+    ]
+   },
+   "pie": "Participaciones del fideicomiso, 2025. Fuente: <code>control_grupo.csv</code> y reportes anuales de cada emisora."
+  },
+  "circuitos": {
+   "titulo": "Cuatro empresas, cuatro circuitos",
+   "destacado": "Peñoles es productiva; GNP gana invirtiendo las reservas, no asegurando; Profuturo vive de una tarifa sobre el ahorro obligatorio; Palacio es comercio con crédito a hogares.",
+   "texto": [
+    "GNP tuvo resultado de operación negativo los once años (−57,296 millones) y resultado de financiamiento positivo todos (+99,105). La comisión de la afore bajó a la mitad, pero el ingreso por comisiones subió de 3,400 a 7,900 millones porque el saldo se multiplicó por 4.9."
+   ],
+   "grafica": "auto_emisoras"
+  },
+  "circuito_propio": {
+   "titulo": "Ahorro obligatorio → deuda pública",
+   "antes_despues": {
+    "antes": "124",
+    "despues": "358",
+    "texto": "mil millones de pesos de reservas de GNP y Profuturo Pensiones, 2015 → 2025: 9.5 veces su capital propio."
+   },
+   "graficas": [
+    "auto_renta"
+   ],
+   "texto": [
+    "La entrada es en buena parte obligatoria: el ahorro para el retiro y las rentas vitalicias son por ley. La salida tiene poco riesgo: el dinero va a deuda soberana en pesos. Hay un circuito de crédito a hogares, pero chico: las reservas de GNP financian préstamos de Profuturo SOFOM a jubilados, que se cobran de la pensión."
+   ],
+   "inferencia": "el rendimiento lo paga el Estado: cerca de 20 mil millones en 2025. Es una estimación, porque el rendimiento incluye ganancias por valuación."
+  },
+  "familia": {
+   "cifra": {
+    "valor": "52,077",
+    "unidad": "millones de pesos, 2017–2025"
+   },
+   "destacado": "por dos canales de tamaño parecido: dividendos al fideicomiso y la cuota a Servicios Corporativos BAL. Son 33% de la utilidad neta del grupo.",
+   "tabla": {
+    "caption": "Canales, 2017–2025, millones de pesos",
+    "filas": [
+     [
+      "Dividendos al fideicomiso",
+      "35,732"
+     ],
+     [
+      "Cuota a Servicios Corporativos BAL",
+      "16,345"
+     ],
+     [
+      "Total hacia la familia",
+      "52,077",
+      true
+     ],
+     [
+      "Recompras",
+      "ninguna"
+     ]
+    ]
+   },
+   "grafica": "auto_familia",
+   "pregunta": {
+    "titulo": "Un flujo estable aunque la utilidad no lo sea",
+    "texto": [
+     "Son 4,100–7,800 millones al año, mientras la utilidad neta va de 7,600 a 45,000. Desde 2020 casi todos los dividendos salen de GNP y Profuturo, y Peñoles le paga cada año más a SCB aunque no reparta.",
+     "<em>Inferencia:</em> cuando la minería retiene su utilidad, el canal hacia la familia es la cuota corporativa, que se cobra antes de la utilidad y no depende de que la haya."
+    ]
+   }
+  },
+  "sistema": {
+   "destacado": "El brazo financiero pasa de 51% a 60% de los activos y le da al grupo un flujo estable, pero no desplaza a la producción: Peñoles sigue invirtiendo y dando la mayor parte del excedente."
+  },
+  "acumulacion": {
+   "destacado": "BAL les compra a sus socios extranjeros dentro de México: es lo contrario de Grupo México, que compra afuera."
+  },
+  "financiarizacion": {
+   "destacado": "Una financiarización «como acreedor», sobre el ahorro obligatorio y sobre el Estado.",
+   "texto": [
+    "No hay recompras, los dividendos son 32% de la utilidad neta y la deuda pesa poco. El canal que crece es la cuota corporativa, que ni la literatura de reparto al accionista ni los estados consolidados registran como reparto.",
+    "Salinas presta a los hogares; BAL guarda el dinero que la ley obliga a ahorrar y se lo presta al Estado."
+   ]
+  },
+  "huecos": [
+   "Qué porcentaje de SCB tiene la familia: es el segundo canal hacia la familia.",
+   "Qué parte de lo que cobra SCB es costo real y qué parte es margen.",
+   "Quién suscribió los aumentos de capital de Palacio en 2015.",
+   "Cuánto del rendimiento de las reservas son intereses de deuda pública y cuánto es valuación.",
+   "Pesos constantes: las series nominales exageran el crecimiento."
+  ],
+  "fuentes": {
+   "documentos": [
+    {
+     "tipo": "foto",
+     "pie": "Oficinas de GNP Seguros en la Ciudad de México.",
+     "nota": "Pie sugerido · foto por conseguir con licencia"
+    },
+    {
+     "tipo": "facsimil",
+     "pie": "Reporte de solvencia y condición financiera de GNP: composición de las inversiones.",
+     "nota": "Documento público · reproducir página"
+    }
+   ],
+   "tabla": [
+    [
+     "Control",
+     "Reportes anuales de las cinco emisoras",
+     "control_grupo.csv"
+    ],
+    [
+     "Cuenta del excedente",
+     "Estados dictaminados 2015–2025",
+     "cuenta_excedente/"
+    ],
+    [
+     "Circuito propio",
+     "Reportes anuales, RSCF; CONSAR",
+     "circuito/circuito_bal.csv"
+    ],
+    [
+     "Familia",
+     "Notas de partes relacionadas",
+     "familia/flujos_familia.csv"
+    ]
+   ]
+  }
+ },
+ "canal": {
+  "titulo": "Dividendos y cuota a SCB",
+  "texto": "52,077 millones en 2017–2025: 35,732 de dividendos al fideicomiso y 16,345 a Servicios Corporativos BAL. Sin recompras."
+ },
+ "explicacion": [
+  "Por ley, quien tiene un empleo formal ahorra para su retiro en una afore, y muchas personas y empresas pagan seguros. Grupo BAL administra ese dinero con Profuturo y GNP.",
+  "Las [[reservas|reservas]] que guarda para pagar pensiones y seguros pasaron de 124 mil millones de pesos en 2015 a 358 mil millones en 2025. Entre 78 y 97 de cada 100 pesos de esas reservas se los presta al gobierno federal, comprando sus bonos, y el gobierno le paga intereses: unos 20 mil millones de pesos en 2025, según nuestra estimación.",
+  "Así, una parte de la ganancia del grupo sale del ahorro obligatorio de los trabajadores y del presupuesto público. La mayor parte la producen las minas de Peñoles, pero esa sube y baja con el precio de los metales; el ahorro y los seguros dan una parte más estable."
+ ],
+ "medidas": {
+  "brazo_pct_activos_ultimo": 59.7,
+  "salarios_pct_bruto": 16.2,
+  "acreedores_pct_exc_oper": 13.9,
+  "estado_pct_exc_oper": 28.4,
+  "pagos_familia_pct_exc_oper": 6.8,
+  "inversion_pct_exc_oper": 69.6,
+  "reparto_pct_un": 43.5
+ },
+ "cascada": {
+  "pasos": [
+   {
+    "t": "Excedente bruto",
+    "v": 100.0,
+    "total": true,
+    "mdp": 871913
+   },
+   {
+    "t": "Salarios",
+    "v": -16.2,
+    "estado": false,
+    "mdp": -141552
+   },
+   {
+    "t": "Trabajo comprado (contratistas, agentes)",
+    "v": -25.6,
+    "estado": false,
+    "mdp": -223173
+   },
+   {
+    "t": "Gastos de circulación y otros",
+    "v": -14.7,
+    "estado": false,
+    "mdp": -128560
+   },
+   {
+    "t": "Estado: derechos y contribuciones",
+    "v": -1.2,
+    "estado": true,
+    "mdp": -10271
+   },
+   {
+    "t": "Cuota a Servicios Corporativos BAL",
+    "v": -1.7,
+    "familia": true,
+    "mdp": -14694
+   },
+   {
+    "t": "Depreciación",
+    "v": -15.6,
+    "mdp": -136377
+   },
+   {
+    "t": "Excedente de operación",
+    "v": 24.9,
+    "total": true,
+    "mdp": 217287
+   },
+   {
+    "t": "Acreedores, neto",
+    "v": -3.5,
+    "estado": false,
+    "mdp": -30186
+   },
+   {
+    "t": "Asociadas y papeles",
+    "v": 0.4,
+    "estado": false,
+    "mdp": 3431
+   },
+   {
+    "t": "Estado: impuestos a la utilidad",
+    "v": -5.9,
+    "estado": true,
+    "mdp": -51507
+   },
+   {
+    "t": "Utilidad neta",
+    "v": 15.9,
+    "total": true,
+    "mdp": 139025
+   },
+   {
+    "t": "Dividendos a los accionistas de la controladora",
+    "v": -5.1,
+    "mdp": -44336
+   },
+   {
+    "t": "Dividendos a minoritarios",
+    "v": -1.9,
+    "mdp": -16163
+   },
+   {
+    "t": "Retención",
+    "v": 9.0,
+    "total": true,
+    "mdp": 78527
+   }
+  ],
+  "emisoras": [
+   "Penoles",
+   "GNP",
+   "Profuturo",
+   "Palacio"
+  ],
+  "notas": [
+   "Profuturo: sin dato de depreciación; va dentro de otros gastos"
+  ],
+  "archivo": "sistema/cascada.csv",
+  "resumen": {
+   "bruto": 871913,
+   "salarios_pct": 16.2,
+   "acreedores_pct": 3.5,
+   "estado_pct": 7.1,
+   "un_pct": 15.9
+  }
+ },
+ "eventos": [
+  {
+   "a": 1958,
+   "t": "Tienda Durango",
+   "d": "Apertura de la tienda Durango",
+   "lugar": "México",
+   "tipo": "otro",
+   "forma": "crea",
+   "monto": "",
+   "dato": "dato"
+  },
+  {
+   "a": 1961,
+   "t": "Compañía Minera de Peñoles",
+   "d": "Un grupo de empresarios mexicanos encabezado por Raúl Baillères adquiere la mayoría de Peñoles y la fusiona con Metalúrgica Mexicana Peñoles",
+   "lugar": "México",
+   "tipo": "compra",
+   "forma": "compra",
+   "monto": "",
+   "dato": "dato"
+  },
+  {
+   "a": 1963,
+   "t": "Química del Rey",
+   "d": "Entra en operación Química del Rey (sulfato de sodio, óxido de magnesio): Peñoles incursiona en químicos inorgánicos",
+   "lugar": "México",
+   "tipo": "otro",
+   "forma": "crea",
+   "monto": "",
+   "dato": "dato"
+  },
+  {
+   "a": 1964,
+   "t": "Compañía Fresnillo y Compañía Zimapán",
+   "d": "Compra el 51% de Compañía Fresnillo (minas Fresnillo y Naica) y el 51% de Compañía Zimapán",
+   "lugar": "México",
+   "tipo": "compra",
+   "forma": "compra",
+   "monto": "",
+   "dato": "dato"
+  },
+  {
+   "a": 1968,
+   "t": "Industrias Peñoles y Met-Mex Peñoles",
+   "d": "Se constituye Industrias Peñoles; la fundición y afinación pasan a la filial Met-Mex",
+   "lugar": "México",
+   "tipo": "otro",
+   "forma": "reorganiza",
+   "monto": "",
+   "dato": "dato"
+  },
+  {
+   "a": 1972,
+   "t": "La Nacional y La Provincial",
+   "d": "Los accionistas adquieren La Nacional (seguros de vida, 1901) y Seguros La Provincial (daños, 1936)",
+   "lugar": "México",
+   "tipo": "compra",
+   "forma": "compra",
+   "monto": "",
+   "dato": "dato"
+  },
+  {
+   "a": 1980,
+   "t": "Tienda Perisur",
+   "d": "Apertura de la tienda en el Centro Comercial Perisur",
+   "lugar": "México",
+   "tipo": "otro",
+   "forma": "crea",
+   "monto": "",
+   "dato": "dato"
+  },
+  {
+   "a": 1989,
+   "t": "Tienda y Centro Comercial Coyoacán",
+   "d": "Apertura de la tienda y del Centro Comercial Coyoacán: además de vender, renta locales a terceros",
+   "lugar": "México",
+   "tipo": "otro",
+   "forma": "crea",
+   "monto": "",
+   "dato": "dato"
+  },
+  {
+   "a": 1991,
+   "t": "Bal Holdings Inc",
+   "d": "Comercializadora de Peñoles en Estados Unidos",
+   "lugar": "Estados Unidos",
+   "tipo": "otro",
+   "forma": "crea",
+   "monto": "",
+   "dato": "dato"
+  },
+  {
+   "a": 1992,
+   "t": "Termimar",
+   "d": "Inicia operaciones Termimar, terminal marítima en Tamaulipas para exportar químicos a granel",
+   "lugar": "México",
+   "tipo": "otro",
+   "forma": "crea",
+   "monto": "",
+   "dato": "dato"
+  },
+  {
+   "a": 1992,
+   "t": "Grupo Nacional Provincial",
+   "d": "Se fusionan La Nacional y La Provincial en Grupo Nacional Provincial",
+   "lugar": "México",
+   "tipo": "otro",
+   "forma": "reorganiza",
+   "monto": "",
+   "dato": "dato"
+  },
+  {
+   "a": 1993,
+   "t": "Tienda y Centro Comercial Santa Fe",
+   "d": "Apertura de la tienda Santa Fe en un centro comercial del que el grupo es copropietario",
+   "lugar": "México",
+   "tipo": "otro",
+   "forma": "asociacion",
+   "monto": "",
+   "dato": "dato"
+  },
+  {
+   "a": 1996,
+   "t": "Compañía Fresnillo",
+   "d": "Compra la participación minoritaria de AMAX en Compañía Fresnillo y toma el control absoluto de Fresnillo, Sabinas, El Monte y proyectos",
+   "lugar": "México",
+   "tipo": "compra",
+   "forma": "compra_minoritarios",
+   "monto": "",
+   "dato": "dato"
+  },
+  {
+   "a": 1997,
+   "t": "Profuturo Afore y Profuturo Pensiones",
+   "d": "Con la reforma de pensiones nacen la afore y la aseguradora de pensiones; Estrategias Profuturo se constituye en 1997 para tenerlas",
+   "lugar": "México",
+   "tipo": "otro",
+   "forma": "asociacion",
+   "monto": "",
+   "dato": "dato"
+  },
+  {
+   "a": 1997,
+   "t": "Tienda y Centro Comercial Polanco",
+   "d": "Apertura de la tienda y del centro comercial Polanco (Plaza Moliere)",
+   "lugar": "México",
+   "tipo": "otro",
+   "forma": "crea",
+   "monto": "",
+   "dato": "dato"
+  },
+  {
+   "a": 1998,
+   "t": "Herradura (Minera Penmont)",
+   "d": "Inicia la mina Herradura, coinversión con Newmont (56% del grupo)",
+   "lugar": "México",
+   "tipo": "otro",
+   "forma": "asociacion",
+   "monto": "77 USD",
+   "dato": "dato"
+  },
+  {
+   "a": 1998,
+   "t": "Línea Coahuila-Durango",
+   "d": "Con GAN adquiere la Línea Coahuila-Durango en la privatización de Ferrocarriles Nacionales; transporta insumos y productos de Química del Rey",
+   "lugar": "México",
+   "tipo": "otro",
+   "forma": "asociacion",
+   "monto": "",
+   "dato": "dato"
+  },
+  {
+   "a": 1998,
+   "t": "Tienda Satélite",
+   "d": "Apertura de la tienda Satélite",
+   "lugar": "México",
+   "tipo": "otro",
+   "forma": "crea",
+   "monto": "",
+   "dato": "dato"
+  },
+  {
+   "a": 1999,
+   "t": "Tecnología y Servicios de Agua (TECSA)",
+   "d": "Compra el 51% de TECSA, gestión comercial del agua en el sureste de la Ciudad de México",
+   "lugar": "México",
+   "tipo": "compra",
+   "forma": "compra",
+   "monto": "",
+   "dato": "dato"
+  },
+  {
+   "a": 2000,
+   "t": "Rey de Plata (hoy Capela)",
+   "d": "Inicia la mina Rey de Plata en asociación con Dowa y Sumitomo (51% de Peñoles); se suspende a fines de 2001 por el precio del zinc",
+   "lugar": "México",
+   "tipo": "otro",
+   "forma": "asociacion",
+   "monto": "",
+   "dato": "dato"
+  },
+  {
+   "a": 2001,
+   "t": "Arrendadora Valmex (hoy Solvimás) y Crédito Afianzador",
+   "d": "Compra el 99.9% de Arrendadora Valmex y el 94.69% de Crédito Afianzador",
+   "lugar": "México",
+   "tipo": "compra",
+   "forma": "compra",
+   "monto": "",
+   "dato": "dato"
+  },
+  {
+   "a": 2001,
+   "t": "Profuturo Afore",
+   "d": "Estrategias Profuturo compra a BBVA su 44.6% de Profuturo Afore",
+   "lugar": "México",
+   "tipo": "compra",
+   "forma": "compra_minoritarios",
+   "monto": "2,263 MXN",
+   "dato": "dato"
+  },
+  {
+   "a": 2001,
+   "t": "Grupo Profuturo",
+   "d": "Grupo Profuturo nace por escisión de GNP",
+   "lugar": "México",
+   "tipo": "otro",
+   "forma": "reorganiza",
+   "monto": "",
+   "dato": "dato"
+  },
+  {
+   "a": 2002,
+   "t": "Activos de Azurix México City (vía ASIM)",
+   "d": "ASIM, sociedad de Peñoles con Suez Environnement, compra los activos de Azurix México City (servicio de agua en una zona de la Ciudad de México)",
+   "lugar": "México",
+   "tipo": "compra",
+   "forma": "compra",
+   "monto": "",
+   "dato": "dato"
+  },
+  {
+   "a": 2002,
+   "t": "Tienda Puebla",
+   "d": "Primera tienda fuera del área metropolitana de la Ciudad de México, en un centro comercial en copropiedad",
+   "lugar": "México",
+   "tipo": "otro",
+   "forma": "asociacion",
+   "monto": "",
+   "dato": "dato"
+  },
+  {
+   "a": 2002,
+   "t": "Viajes Palacio",
+   "d": "Inauguración de Viajes Palacio",
+   "lugar": "México",
+   "tipo": "otro",
+   "forma": "crea",
+   "monto": "",
+   "dato": "dato"
+  },
+  {
+   "a": 2003,
+   "t": "Estrategias Profuturo",
+   "d": "Estrategias Porvenir compra a AIG su 40% de Estrategias Profuturo",
+   "lugar": "México",
+   "tipo": "compra",
+   "forma": "compra_minoritarios",
+   "monto": "200 USD",
+   "dato": "dato"
+  },
+  {
+   "a": 2004,
+   "t": "Rey de Plata (hoy Capela)",
+   "d": "Compra la participación de sus socios minoritarios en Rey de Plata",
+   "lugar": "México",
+   "tipo": "compra",
+   "forma": "compra_minoritarios",
+   "monto": "",
+   "dato": "dato"
+  },
+  {
+   "a": 2005,
+   "t": "Tienda Monterrey",
+   "d": "Apertura de la tienda Monterrey en Paseo San Pedro, en copropiedad; primeros restaurantes fuera de las tiendas",
+   "lugar": "México",
+   "tipo": "otro",
+   "forma": "asociacion",
+   "monto": "",
+   "dato": "dato"
+  },
+  {
+   "a": 2006,
+   "t": "Milpillas",
+   "d": "Inicia la mina Milpillas, la única de cobre en cátodos de Peñoles",
+   "lugar": "México",
+   "tipo": "otro",
+   "forma": "crea",
+   "monto": "242 USD",
+   "dato": "dato"
+  },
+  {
+   "a": 2007,
+   "t": "Médica Integral GNP y Aerovics",
+   "d": "GNP compra Médica Integral GNP y su filial Médica Móvil compra Aerovics, ambas de Nalterfin",
+   "lugar": "México",
+   "tipo": "compra",
+   "forma": "compra",
+   "monto": "",
+   "dato": "dato"
+  },
+  {
+   "a": 2008,
+   "t": "Fresnillo plc",
+   "d": "Constituye Fresnillo plc con el negocio de metales preciosos y lo lista en Londres: colocación primaria (11.5%) y secundaria; Peñoles queda con 77.1%",
+   "lugar": "Reino Unido",
+   "tipo": "otro",
+   "forma": "coloca",
+   "monto": "",
+   "dato": "dato"
+  },
+  {
+   "a": 2008,
+   "t": "Tienda Guadalajara",
+   "d": "Apertura de la tienda Guadalajara",
+   "lugar": "México",
+   "tipo": "otro",
+   "forma": "crea",
+   "monto": "",
+   "dato": "dato"
+  },
+  {
+   "a": 2011,
+   "t": "Fuerza Eólica del Istmo",
+   "d": "Inicia el parque eólico de Peñoles en Oaxaca (50 MW; 80 MW con la fase II de 2012) para abastecer al grupo",
+   "lugar": "México",
+   "tipo": "otro",
+   "forma": "crea",
+   "monto": "175 USD",
+   "dato": "dato"
+  },
+  {
+   "a": 2011,
+   "t": "Saucito",
+   "d": "Arranca la mina Saucito (Fresnillo plc)",
+   "lugar": "México",
+   "tipo": "otro",
+   "forma": "crea",
+   "monto": "",
+   "dato": "dato"
+  },
+  {
+   "a": 2011,
+   "t": "Tienda Interlomas",
+   "d": "Inauguración de la tienda Interlomas",
+   "lugar": "México",
+   "tipo": "otro",
+   "forma": "crea",
+   "monto": "",
+   "dato": "dato"
+  },
+  {
+   "a": 2012,
+   "t": "Médica Integral GNP",
+   "d": "Vende Médica Integral GNP y su filial de agentes, y cierra las cinco clínicas que operaba",
+   "lugar": "México",
+   "tipo": "venta",
+   "forma": "vende",
+   "monto": "",
+   "dato": "dato"
+  },
+  {
+   "a": 2012,
+   "t": "Tienda Villahermosa",
+   "d": "Inauguración de la tienda Villahermosa",
+   "lugar": "México",
+   "tipo": "otro",
+   "forma": "crea",
+   "monto": "",
+   "dato": "dato"
+  },
+  {
+   "a": 2013,
+   "t": "Desarrollos Hidráulicos de Cancún",
+   "d": "Inicia la desinversión en agua con la venta de DHC",
+   "lugar": "México",
+   "tipo": "venta",
+   "forma": "vende",
+   "monto": "",
+   "dato": "dato"
+  },
+  {
+   "a": 2014,
+   "t": "Minera Penmont (Herradura, Soledad-Dipolos, Noche Buena)",
+   "d": "Fresnillo plc compra a Newmont su participación en Penmont y queda con el 100%",
+   "lugar": "México",
+   "tipo": "compra",
+   "forma": "compra_minoritarios",
+   "monto": "450 USD",
+   "dato": "dato"
+  },
+  {
+   "a": 2014,
+   "t": "Tienda Querétaro",
+   "d": "Décimo tercera tienda, en el Centro Comercial Antea de Querétaro",
+   "lugar": "México",
+   "tipo": "otro",
+   "forma": "crea",
+   "monto": "",
+   "dato": "dato"
+  },
+  {
+   "a": 2015,
+   "t": "Negocio de agua en la Ciudad de México",
+   "d": "Vende a GBM Hidráulica toda su participación en las empresas de agua de la Ciudad de México y concluye la salida del sector",
+   "lugar": "México",
+   "tipo": "venta",
+   "forma": "vende",
+   "monto": "",
+   "dato": "dato"
+  },
+  {
+   "a": 2015,
+   "t": "Sulquisa",
+   "d": "Vende su 49% de Sulquisa, productora de sulfato de sodio en España, «porque ya no tenía valor estratégico»",
+   "lugar": "España",
+   "tipo": "venta",
+   "forma": "vende",
+   "monto": "",
+   "dato": "dato"
+  },
+  {
+   "a": 2016,
+   "t": "San Julián",
+   "d": "Comienza la primera fase de San Julián (Fresnillo plc)",
+   "lugar": "México",
+   "tipo": "otro",
+   "forma": "crea",
+   "monto": "",
+   "dato": "dato"
+  },
+  {
+   "a": 2016,
+   "t": "Corporación GNP (GNP International, Lloyd's)",
+   "d": "Compra el 99% de Corporación GNP; GNP International es miembro corporativo de Lloyd's en Londres",
+   "lugar": "Reino Unido",
+   "tipo": "compra",
+   "forma": "compra",
+   "monto": "",
+   "dato": "dato"
+  },
+  {
+   "a": 2019,
+   "t": "Juanicipio",
+   "d": "Inicia el desarrollo de Juanicipio, 56% Fresnillo plc y 44% MAG Silver",
+   "lugar": "México",
+   "tipo": "otro",
+   "forma": "asociacion",
+   "monto": "440 USD",
+   "dato": "dato"
+  },
+  {
+   "a": 2019,
+   "t": "Tienda Veracruz",
+   "d": "Tienda número 14, en Veracruz",
+   "lugar": "México",
+   "tipo": "otro",
+   "forma": "crea",
+   "monto": "",
+   "dato": "dato"
+  },
+  {
+   "a": 2020,
+   "t": "GNP Arrendamiento y Administración de Flotillas",
+   "d": "GNP compra a Solvimás, filial del grupo, el 99.8% de la arrendadora de flotillas",
+   "lugar": "México",
+   "tipo": "otro",
+   "forma": "reorganiza",
+   "monto": "",
+   "dato": "dato"
+  },
+  {
+   "a": 2021,
+   "t": "Geres",
+   "d": "Fusiona Inmobiliaria Serdi, Clibe y Palacio Importaciones en Geres",
+   "lugar": "México",
+   "tipo": "otro",
+   "forma": "reorganiza",
+   "monto": "",
+   "dato": "dato"
+  },
+  {
+   "a": 2023,
+   "t": "Noche Buena",
+   "d": "Se suspende la explotación de Noche Buena por agotamiento de reservas",
+   "lugar": "México",
+   "tipo": "venta",
+   "forma": "cierra",
+   "monto": "",
+   "dato": "dato"
+  },
+  {
+   "a": 2024,
+   "t": "Minera Capricornio",
+   "d": "Fresnillo forma una empresa conjunta de exploración en Chile con SQM, a la que transfiere 25%",
+   "lugar": "Chile",
+   "tipo": "otro",
+   "forma": "asociacion",
+   "monto": "0 USD",
+   "dato": "dato"
+  },
+  {
+   "a": 2024,
+   "t": "Tienda León",
+   "d": "Apertura de la tienda León, dentro de una inversión de más de 3,903 millones en 2024",
+   "lugar": "México",
+   "tipo": "otro",
+   "forma": "crea",
+   "monto": "",
+   "dato": "dato"
+  },
+  {
+   "a": 2026,
+   "t": "Probe Gold Inc.",
+   "d": "Fresnillo plc compra el 100% de Probe Gold (proyectos de oro en Quebec); acuerdo el 31-oct-2025, cierre el 21-ene-2026",
+   "lugar": "Canadá",
+   "tipo": "compra",
+   "forma": "compra",
+   "monto": "555 USD",
+   "dato": "dato"
+  }
+ ],
+ "graficas": {
+  "auto_renta": {
+   "tipo": "lineas",
+   "titulo": "Excedente bruto y salarios, miles de millones de pesos",
+   "x": [
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "archivo": "sistema/resumen_anual.csv",
+   "y": {
+    "min": 0
+   },
+   "series": [
+    {
+     "nombre": "excedente bruto",
+     "valores": [
+      13.3,
+      77.5,
+      88.4,
+      88.1,
+      87.6,
+      97.9,
+      104.2,
+      100.8,
+      100.7,
+      129.0,
+      163.4
+     ],
+     "acento": true
+    },
+    {
+     "nombre": "salarios",
+     "valores": [
+      3.1,
+      11.4,
+      12.2,
+      12.1,
+      13.7,
+      15.1,
+      16.0,
+      19.1,
+      19.9,
+      22.1,
+      23.5
+     ]
+    }
+   ]
+  },
+  "auto_destinos": {
+   "tipo": "lineas",
+   "titulo": "Acreedores y Estado, % del excedente de operación",
+   "x": [
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "archivo": "sistema/resumen_anual.csv",
+   "y": {
+    "min": 0,
+    "sufijo": "%"
+   },
+   "series": [
+    {
+     "nombre": "Estado",
+     "valores": [
+      32.2,
+      42.3,
+      25.4,
+      29.8,
+      25.0,
+      36.7,
+      30.5,
+      7.8,
+      -9.4,
+      55.9,
+      25.0
+     ],
+     "acento": true
+    },
+    {
+     "nombre": "acreedores",
+     "valores": [
+      11.2,
+      10.7,
+      11.1,
+      6.0,
+      14.9,
+      33.5,
+      13.5,
+      23.9,
+      25.8,
+      10.7,
+      6.6
+     ]
+    }
+   ]
+  },
+  "auto_familia": {
+   "tipo": "barras",
+   "titulo": "Lo que llega a la familia, miles de millones de pesos",
+   "x": [
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "archivo": "sistema/resumen_anual.csv",
+   "decimales": 1,
+   "series": [
+    {
+     "nombre": "Lo que llega a la familia",
+     "valores": [
+      null,
+      null,
+      5.8,
+      6.5,
+      7.8,
+      4.1,
+      6.4,
+      4.8,
+      5.0,
+      5.4,
+      6.1
+     ]
+    }
+   ]
+  },
+  "auto_emisoras": {
+   "tipo": "lineas",
+   "titulo": "Excedente de operación por emisora, miles de millones de pesos",
+   "x": [
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "archivo": "sistema/resumen_anual.csv",
+   "series": [
+    {
+     "nombre": "Penoles",
+     "valores": [
+      null,
+      18.1,
+      22.3,
+      12.7,
+      3.6,
+      12.1,
+      19.9,
+      7.6,
+      1.7,
+      19.7,
+      48.3
+     ],
+     "acento": true
+    },
+    {
+     "nombre": "GNP",
+     "valores": [
+      null,
+      3.0,
+      3.7,
+      4.7,
+      6.5,
+      5.5,
+      2.2,
+      4.2,
+      5.9,
+      5.0,
+      2.5
+     ],
+     "acento": false
+    },
+    {
+     "nombre": "Profuturo",
+     "valores": [
+      2.0,
+      2.1,
+      2.2,
+      2.7,
+      2.7,
+      3.4,
+      4.0,
+      2.8,
+      3.3,
+      4.3,
+      5.0
+     ],
+     "acento": false
+    },
+    {
+     "nombre": "Palacio",
+     "valores": [
+      1.3,
+      1.5,
+      2.3,
+      4.5,
+      3.8,
+      -0.6,
+      1.9,
+      2.8,
+      4.0,
+      4.9,
+      5.5
+     ],
+     "acento": false
+    }
+   ]
+  }
+ }
+};

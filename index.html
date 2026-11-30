@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Excedente · Quién se queda con el excedente de los grandes grupos mexicanos</title>
+<meta name="description" content="Investigación sobre el poder económico en México: los grandes grupos empresariales, con el mismo método.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body class="inicio">
+
+<header class="cabecera">
+  <a class="marca" href="index.html">Excedente<span>Investigación sobre los grandes grupos empresariales de México</span></a>
+  <nav class="nav" aria-label="Principal" data-nav></nav>
+</header>
+
+<main>
+
+<!-- 1. Apertura -->
+<section class="apertura reticula">
+  <p class="volanta" id="volanta">Un método · 2015–2025</p>
+  <h1 class="titular">Cada gran grupo tiene su manera de quedarse con el&nbsp;excedente.</h1>
+  <div class="entrada">
+    <p id="entrada">Seguimos el dinero de los grandes grupos empresariales mexicanos con el mismo método y solo con documentos públicos: de qué circuito sale su excedente, cuánto se queda en salarios, cuánto se llevan los acreedores y el Estado, y por qué canales llega a la familia que los controla.</p>
+    <p class="nota-pie">Cifras en pesos nominales salvo donde se indica. Lo que dice un documento es dato; lo que deducimos se marca como <em>inferencia</em>.</p>
+  </div>
+</section>
+
+<!-- 2. La cifra que los separa: una por grupo, la retícula crece en renglones -->
+<section class="cifras reticula" aria-labelledby="t-cifras">
+  <h2 id="t-cifras" class="rotulo">El brazo financiero, como parte de los activos del grupo</h2>
+  <div class="cifras-lista" id="cifras"></div>
+  <p class="fuente">Último año disponible. Fuente: <code>sistema/medidas.csv</code> de cada grupo (pasos 3 y 7).</p>
+</section>
+
+<!-- 3. Tesis -->
+<section class="tesis reticula">
+  <p class="rotulo">La pregunta</p>
+  <div class="texto">
+    <p class="grande">¿Cómo se comporta el gran capital en una economía periférica, dentro de un régimen global financiarizado y desregulado?</p>
+    <p>De dónde saca su excedente, a quién se lo reparte, cómo acumula y qué lugar ocupa frente al capital extranjero y frente al Estado. La <a class="termino" data-t="financiarizacion">financiarización</a> es una respuesta posible, no un punto de partida. La literatura suele describirla como empresas que dejan de invertir para repartir sus ganancias entre los accionistas.</p>
+    <p>Si esa fuera la regla en México, veríamos grupos que dejan de invertir en sus minas, plantas o tiendas para mandarles casi todo el dinero a sus accionistas. No es lo que encontramos.</p>
+    <p>Grupo BAL guarda más de la mitad de lo que gana (56%) para seguir invirtiendo. Grupo México sí reparte mucho a sus dueños, pero no a costa de sus minas: cada año invierte más de lo que se desgasta su equipo, 1.37 pesos por cada peso de <a class="termino" data-t="depreciacion">depreciación</a>. Grupo Salinas compra sus propias acciones en la bolsa (<a class="termino" data-t="recompras">recompras</a>), una práctica típica de las empresas financiarizadas, pero no para premiar a miles de pequeños inversionistas: lo hizo para que la familia recuperara el control completo y sacara a la empresa de la bolsa.</p>
+    <p>Por eso la pregunta útil no es si un grupo «tiene finanzas», sino <strong>de dónde sale su dinero</strong> —de una mina, de un banco que presta a los hogares, del ahorro obligatorio de los trabajadores— <strong>y por qué camino llega a la familia que lo controla</strong>.</p>
+  </div>
+</section>
+
+<!-- 4. Circuitos: un carrusel lateral, un panel por grupo con circuito documentado -->
+<section class="formas" aria-labelledby="t-formas" aria-roledescription="carrusel">
+  <div class="reticula encabezado-seccion">
+    <p class="rotulo">Circuitos propios</p>
+    <h2 id="t-formas" class="titulo-seccion">Cada grupo tiene un circuito propio. Hay que buscarlo, no copiarlo.</h2>
+  </div>
+  <div class="reticula carrusel-mandos">
+    <ol class="carrusel-indice" id="carrusel-indice" aria-label="Ir al circuito de"></ol>
+    <div class="carrusel-flechas">
+      <span class="carrusel-cuenta" id="carrusel-cuenta" aria-live="polite">01 / 03</span>
+      <button type="button" class="flecha" id="anterior" aria-label="Circuito anterior">←</button>
+      <button type="button" class="flecha" id="siguiente" aria-label="Circuito siguiente">→</button>
+    </div>
+  </div>
+  <div class="carrusel" id="formas" tabindex="0" aria-label="Circuitos de los grupos; desliza de lado"></div>
+  <div class="reticula carrusel-progreso" aria-hidden="true"><span id="carrusel-barra"></span></div>
+</section>
+
+<!-- 5. Comparación -->
+<section class="comparar reticula" aria-labelledby="t-comparar">
+  <div class="c-lateral">
+    <p class="rotulo">Las mismas medidas</p>
+    <h2 id="t-comparar" class="titulo-seccion">A quién se le va el excedente</h2>
+    <p>Cada punto es un grupo. Las medidas son las mismas para todos y cubren 2018–2025.</p>
+    <ul class="leyenda" id="leyenda"></ul>
+    <p class="fuente" id="pendientes"></p>
+    <p class="fuente">Fuente: <code>sistema/medidas.csv</code> de cada grupo; la misma tabla que <code>_plantilla_grupo/comparacion/tabla_comparativa.csv</code>. s/d: sin dato.</p>
+  </div>
+  <div class="c-grafica" data-grafica="comparacion"></div>
+</section>
+
+<!-- 6. Hallazgos -->
+<section class="hallazgos reticula" aria-labelledby="t-hallazgos">
+  <p class="rotulo">Hallazgos comparativos</p>
+  <h2 id="t-hallazgos" class="titulo-seccion">Cinco cosas que se ven solo al comparar</h2>
+  <div class="h-intro">
+    <p><b>Cómo leer estas cifras.</b> Los grupos son de tamaños muy distintos, así que los comparamos con la misma vara: el <a class="termino" data-t="excedente-operacion">excedente de operación</a>, lo que deja el negocio después de pagar a los trabajadores, a los proveedores y la <a class="termino" data-t="depreciacion">depreciación</a> (el desgaste de máquinas, edificios y minas). De cada 100 pesos de excedente de operación medimos cuánto se va a los <a class="termino" data-t="acreedores">acreedores</a> en intereses, cuánto al <a class="termino" data-t="estado">Estado</a> en impuestos, cuánto a los dueños y cuánto se reinvierte.</p>
+    <p>Los términos subrayados son los de los informes financieros. Al pasar el cursor se ve qué significan; en la <a href="metodologia.html#glosario">metodología</a> está el glosario completo, con cómo aparece cada uno en los informes y cómo lo tratamos.</p>
+  </div>
+  <ol class="lista-hallazgos">
+    <li>
+      <span class="h-cifra">23<small>%</small> · 28<small>%</small></span>
+      <h3>A las familias el dinero les llega sobre todo como dividendos, tengan o no un banco.</h3>
+      <p>Los <a class="termino" data-t="dividendos">dividendos</a> son la parte de la ganancia que la empresa reparte en efectivo a sus dueños. De cada 100 pesos de <a class="termino" data-t="utilidad-neta">utilidad neta</a> (la ganancia final, después de intereses e impuestos), 23 llegaron a la familia Baillères en BAL y 28 a la familia Larrea en Grupo México, entre 2018 y 2025. Uno tiene aseguradoras y una afore; el otro, minas y trenes. Son negocios muy distintos, pero el dinero llega a la familia por el mismo camino.</p>
+      <p>Salinas es la excepción. Elektra usó su dinero para comprar sus propias acciones en la bolsa: 19,750 millones de pesos en <a class="termino" data-t="recompras">recompras</a>, contra 8,803 en dividendos (2016–2025). Con menos acciones en manos del público, la parte de la familia creció sin que pusiera un peso.</p>
+    </li>
+    <li>
+      <span class="h-cifra">0.08<small>%</small></span>
+      <h3>Lo que distingue a cada familia son los pagos a sus propias empresas.</h3>
+      <p>Hay otra forma de que el dinero llegue a la familia: que la empresa les pague a otras empresas que también son de la familia, por rentar oficinas, usar sus aviones o recibir asesoría. En los informes aparecen como operaciones con <a class="termino" data-t="partes-relacionadas">partes relacionadas</a>. Ese dinero sale como un gasto, antes de calcular la ganancia, así que también lo pagan los socios que no son de la familia.</p>
+      <p>En Grupo México estos pagos son casi nada: menos de un peso de cada mil de excedente de operación (0.08%), por aviación, cines y boliche. En BAL son 7 de cada 100: una cuota que todas sus empresas le pagan a Servicios Corporativos BAL, una sociedad privada que, deducimos, funciona como la oficina de la familia. En Salinas son 26 de cada 100: pagos de Elektra a TV Azteca, Totalplay y otras empresas de la familia.</p>
+    </li>
+    <li>
+      <span class="h-cifra">48<small>%</small></span>
+      <h3>Solo uno vive endeudado.</h3>
+      <p>Una empresa que pide prestado tiene que pagar intereses cada año, gane o pierda. En Salinas, de cada 100 pesos de excedente de operación, 48 se van a los <a class="termino" data-t="acreedores">acreedores</a>: los bancos y quienes compraron sus bonos. En BAL, 14. En Grupo México, 6: casi no debe y, además, tiene tanto dinero guardado que cobra intereses por él.</p>
+      <p>La deuda de Salinas pesa sobre todo en TV Azteca y Totalplay, que pierden dinero la mayoría de los años.</p>
+    </li>
+    <li>
+      <span class="h-cifra">35<small>%</small></span>
+      <h3>El Estado cobra lo normal, sobre minas que antes eran suyas.</h3>
+      <p>De cada 100 pesos de excedente de operación, el <a class="termino" data-t="estado">Estado</a> se lleva en impuestos, derechos y regalías 28 en BAL, 35 en Grupo México y 46 en Salinas. Para Grupo México, 35 es lo que pagaría cualquier empresa grande, pero es poco para una mina: en los países mineros que más cobran, el total ronda 40 a 50 (con cuentas no del todo comparables).</p>
+      <p>Hay algo más de fondo. Sus minas de La Caridad y Cananea y su ferrocarril eran del Estado hasta que se privatizaron, entre 1988 y 1997. <em>Inferencia:</em> lo que dejan esas minas es en buena parte <a class="termino" data-t="renta">renta</a>, porque viene de la riqueza del yacimiento y del precio del cobre, no de producir más. Lo que cambió no es cuánto cobra el Estado en impuestos, sino quién se queda con esa renta.</p>
+    </li>
+    <li>
+      <span class="h-cifra">149<small>%</small></span>
+      <h3>Invertir mucho no significa que la familia gane más.</h3>
+      <p>Invertir es gastar hoy en máquinas, redes, tiendas o empresas para ganar más mañana. Por cada 100 pesos de excedente de operación, Salinas invirtió 149: más de lo que ganó, con deuda, sobre todo para tender la red de fibra óptica de Totalplay. BAL invirtió 70; Grupo México, 27.</p>
+      <p>Que Grupo México invierta poco no quiere decir que deje que sus minas se deterioren: cada año invierte más que su <a class="termino" data-t="depreciacion">depreciación</a>, 1.37 pesos por cada peso de desgaste. Lo que no reparte lo guarda (la <a class="termino" data-t="retencion">retención</a>). <em>Inferencia:</em> el cobre le deja tanto dinero que, aun invirtiendo lo necesario, le sobra mucho para repartir.</p>
+    </li>
+  </ol>
+</section>
+
+<!-- 7. Evidencia -->
+<section class="evidencia reticula" aria-label="Evidencia documental">
+  <figure class="foto foto-1">
+    <div class="marcador con-imagen"><span>Fotografía documental</span><img src="imagenes/gmexico_cananea_sentinel2.png" alt="Mina de Cananea vista desde el satélite Sentinel-2, índice de estrés hídrico" loading="lazy" onerror="this.remove()"></div>
+    <figcaption>Mina de Cananea, Sonora, vista desde el satélite Sentinel-2 el 26 de noviembre de 2026 (índice de estrés hídrico). Grupo México compró sus activos al gobierno federal en 1990. <span>Contiene datos modificados de Copernicus Sentinel (2026), procesados con Copernicus Browser</span></figcaption>
+  </figure>
+  <figure class="foto foto-2">
+    <div class="marcador con-imagen"><span>Fotografía documental</span><img src="imagenes/salinas_elektra_banamex.jpg" alt="Antiguo edificio del Banco Nacional de México en Aguascalientes, con una tienda Elektra y una sucursal de Banco Azteca en la planta baja" loading="lazy" onerror="this.remove()"></div>
+    <figcaption>El antiguo edificio del Banco Nacional de México en el centro de Aguascalientes (fachada fechada en 1906), hoy ocupado por una tienda Elektra y una sucursal de Banco Azteca. Julio de 2019. <span>Foto: Luis Alvaz, <a href="https://commons.wikimedia.org/wiki/File:Antiguo_Banco_Nacional_de_M%C3%A9xico,_Aguascalientes_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es">CC BY-SA 4.0</a></span></figcaption>
+  </figure>
+  <figure class="foto foto-3">
+    <div class="marcador doc con-imagen"><span>Facsímil</span><img src="imagenes/gmexico_lista_asistencia_2025.png" alt="Facsímil de la lista de asistencia a la asamblea de Grupo México del 30 de abril de 2025" loading="lazy" onerror="this.remove()"></div>
+    <figcaption>Lista de asistencia a la asamblea anual de accionistas de Grupo México, 30 de abril de 2025. A nombre propio, Germán Larrea tiene 1,200 millones de acciones y Empresarios Industriales de México, 3,000 millones: suman 4,200 millones, 53.95%. <span>Documento público de la emisora (gmexico.com, «Información CNBV», copia del Wayback Machine). Firmas y RFC de la persona física difuminados</span></figcaption>
+  </figure>
+</section>
+
+<!-- 8. Índice de investigaciones: un renglón por grupo -->
+<section class="indice" id="indice" aria-labelledby="t-indice">
+  <div class="reticula encabezado-seccion">
+    <p class="rotulo">Investigaciones</p>
+    <h2 id="t-indice" class="titulo-seccion">Entrar a cada grupo</h2>
+  </div>
+  <div id="lista-grupos"></div>
+</section>
+
+<!-- 9. Método -->
+<section class="metodo reticula" id="metodo" aria-labelledby="t-metodo">
+  <div class="m-lateral">
+    <p class="rotulo">Metodología y fuentes</p>
+    <h2 id="t-metodo" class="titulo-seccion">Ocho pasos, iguales para cada grupo</h2>
+    <p>Solo entran documentos públicos con fuente citable: reportes a la bolsa, estados auditados, registros mercantiles y estadísticas oficiales. Una pista sin documento no entra. Cada cuenta se arma para que sus partes sumen el total que publica la empresa.</p>
+    <a class="f-ir" href="metodologia.html" style="color:var(--acento)">Leer la metodología completa →</a>
+  </div>
+  <ol class="pasos">
+    <li><span>1</span>Quién controla qué</li>
+    <li><span>2</span>Subsidiarias por circuito</li>
+    <li><span>3</span>Peso del brazo financiero</li>
+    <li><span>4</span>Cuenta del excedente</li>
+    <li><span>5</span>El circuito propio</li>
+    <li><span>6</span>Flujos hacia la familia</li>
+    <li><span>7</span>El grupo como sistema</li>
+    <li><span>8</span>Estrategia de acumulación</li>
+  </ol>
+</section>
+
+</main>
+
+<footer class="pie reticula">
+  <p class="marca-pie">Excedente</p>
+  <p>Investigación independiente sobre el poder económico en México. Primera exploración de diseño, noviembre de 2026.</p>
+</footer>
+
+<script src="datos/indice.js"></script>
+<script src="comun/plataforma.js"></script>
+<script src="comun/glosario.js"></script>
+<script src="comun/graficas.js"></script>
+<script src="comun/circuitos.js"></script>
+<script>
+(function () {
+  const P = Plataforma, esc = P.esc, todos = P.grupos();
+  const reales = todos.filter(g => !g.muestra), pub = reales.filter(P.esPublicado), prep = reales.filter(g => !P.esPublicado(g));
+  const n2 = i => String(i + 1).padStart(2, "0"), lista = a => a.length < 2 ? a.join("") : a.slice(0, -1).join(", ") + " y " + a[a.length - 1];
+  P.navegacion(document.querySelector("[data-nav]"), { enInicio: true });
+  document.body.classList.toggle("muchos", todos.length > 6);
+
+  document.getElementById("volanta").textContent = `${pub.length} grupos estudiados${prep.length ? ` · ${prep.length} en preparación` : ""} · un método · 2015–2025`;
+  document.getElementById("entrada").innerHTML = `Seguimos el dinero de ${lista(pub.map(g => esc(g.nombre)))}${prep.length ? ` —y, en preparación, ${lista(prep.map(g => esc(g.nombre)))}—` : ""} con el mismo método y solo con documentos públicos: de qué circuito sale su excedente, cuánto se queda en salarios, cuánto se llevan los acreedores y el Estado, y por qué canales llega a la familia que los controla.`;
+
+  // cifras: una por grupo; los que no tienen dato muestran una raya
+  document.getElementById("cifras").innerHTML = todos.map(g => {
+    const v = g.medidas?.brazo_pct_activos_ultimo;
+    return `<a class="cifra" href="${P.enlaceGrupo(g)}" style="--cg:var(--c-${g.id})"><span class="numero">${v == null ? "—" : Math.round(v) + "<small>%</small>"}</span>` +
+      `<span class="quien">${esc(g.nombre)}</span><span class="que">${v == null ? esc(P.estadoTexto(g) || "sin dato") : esc(g.forma || "")}</span></a>`;
+  }).join("");
+
+  // circuitos: un panel por grupo con circuito documentado, en un carrusel lateral.
+  // Los grupos sin circuito (en preparación) entran al final como un panel corto.
+  const conCirc = todos.filter(g => g.circuito), sinCirc = reales.filter(g => !g.circuito);
+  const paneles = conCirc.map((g, i) => `
+    <article class="forma" id="${g.id}" style="--cg:var(--c-${g.id})" aria-roledescription="panel" aria-label="${i + 1} de ${conCirc.length + (sinCirc.length ? 1 : 0)}: ${esc(g.nombre)}">
+      <div class="f-texto">
+        <p class="f-indice">${n2(todos.indexOf(g))}</p>
+        <p class="f-nombre">${esc(g.nombre)}${g.familia ? " · familia " + esc(g.familia) : ""}</p>
+        <h3>${esc(g.forma)}: ${esc((g.forma_larga || "").charAt(0).toLowerCase() + (g.forma_larga || "").slice(1))}.</h3>
+        ${(g.explicacion || [g.tesis]).map(t => `<p>${Glosario.marcar(t)}</p>`).join("")}
+        <a class="f-ir" href="${P.enlaceGrupo(g)}">Leer la investigación →</a>
+      </div>
+      <div class="f-figura" data-circuito="${g.id}" data-animar></div>
+    </article>`);
+  if (sinCirc.length) paneles.push(`
+    <article class="forma forma-pendiente" aria-roledescription="panel">
+      <div class="f-texto"><p class="f-indice">…</p><p class="f-nombre">En preparación</p>
+        <h3>${sinCirc.map(g => esc(g.nombre)).join(", ")}: el circuito propio se busca primero en los documentos.</h3>
+        <p>Aparecerá aquí cuando el grupo pase por el paso 5 del método.</p></div>
+      <div class="f-figura f-vacia" aria-hidden="true"><svg viewBox="0 0 600 470" class="circ"><circle cx="300" cy="222" r="96" class="circ-pendiente"/></svg></div>
+    </article>`);
+  const pista = document.getElementById("formas");
+  pista.innerHTML = paneles.join("");
+
+  // mandos del carrusel: índice por nombre, flechas, cuenta y barra de avance
+  const arts = [...pista.querySelectorAll(".forma")];
+  const indice = document.getElementById("carrusel-indice");
+  indice.innerHTML = arts.map((a, i) => { const g = conCirc[i];
+    return `<li><button type="button" data-i="${i}" style="--cg:${g ? `var(--c-${g.id})` : "var(--tenue)"}">${g ? esc(g.sigla || g.nombre) : "…"}</button></li>`; }).join("");
+  const ir = i => { i = Math.max(0, Math.min(arts.length - 1, i)); actual = i; bloqueo = Date.now() + 700; marcar(); pista.scrollTo({ left: arts[i].offsetLeft - pista.offsetLeft, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" }); };
+  let actual = 0, bloqueo = 0;
+  const marcar = () => {
+    const x = pista.scrollLeft + pista.clientWidth * 0.35;
+    if (Date.now() > bloqueo) actual = Math.max(0, arts.findLastIndex(a => a.offsetLeft - pista.offsetLeft <= x));
+    document.getElementById("carrusel-cuenta").textContent = `${n2(actual)} / ${String(arts.length).padStart(2, "0")}`;
+    indice.querySelectorAll("button").forEach((b, i) => b.setAttribute("aria-current", i === actual));
+    const max = pista.scrollWidth - pista.clientWidth;
+    document.getElementById("carrusel-barra").style.width = (max > 0 ? 100 * (pista.scrollLeft + pista.clientWidth) / pista.scrollWidth : 100) + "%";
+    document.getElementById("anterior").disabled = pista.scrollLeft < 4;
+    document.getElementById("siguiente").disabled = pista.scrollLeft > max - 4;
+  };
+  pista.addEventListener("scroll", () => requestAnimationFrame(marcar), { passive: true });
+  window.addEventListener("resize", marcar);
+  indice.addEventListener("click", e => { const b = e.target.closest("button"); if (b) ir(+b.dataset.i); });
+  document.getElementById("anterior").onclick = () => ir(actual - 1);
+  document.getElementById("siguiente").onclick = () => ir(actual + 1);
+  pista.addEventListener("keydown", e => { if (e.key === "ArrowRight") { e.preventDefault(); ir(actual + 1); } if (e.key === "ArrowLeft") { e.preventDefault(); ir(actual - 1); } });
+  if (location.hash && arts.some(a => "#" + a.id === location.hash)) setTimeout(() => ir(arts.findIndex(a => "#" + a.id === location.hash)), 50);
+  marcar();
+
+  // leyenda solo con pocos grupos; con muchos, la gráfica usa siglas
+  const conDatos = todos.filter(g => g.tiene_datos);
+  document.getElementById("leyenda").innerHTML = conDatos.length <= 5
+    ? conDatos.map(g => `<li style="color:var(--c-${g.id})">${esc(g.nombre)} <small>${esc(g.sigla || "")}</small></li>`).join("")
+    : `<li class="sin-color">${conDatos.length} grupos. Con siglas: el menor, el mayor y el que se señale.</li>`;
+  const sinDatos = todos.filter(g => !g.tiene_datos);
+  document.getElementById("pendientes").textContent = sinDatos.length ? "Sin cifras todavía: " + sinDatos.map(g => g.nombre).join(", ") + " (en preparación)." : "";
+
+  // índice: un renglón por grupo
+  document.getElementById("lista-grupos").innerHTML = todos.map((g, i) => {
+    const pendiente = !P.esPublicado(g);
+    return `<a class="entrada-grupo reticula${pendiente ? " e-pendiente" : ""}" href="${P.enlaceGrupo(g)}" style="--cg:var(--c-${g.id})">
+      <span class="e-num">${n2(i)}</span><span class="e-nombre">${esc(g.nombre)}</span>
+      <span class="e-forma">${esc(g.forma || "")}</span><span class="e-estado">${pendiente ? esc(P.estadoTexto(g)) : "Leer →"}</span></a>`;
+  }).join("");
+})();
+</script>
+</body>
+</html>

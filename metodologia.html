@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Metodología y fuentes · Excedente</title>
+<meta name="description" content="Cómo estudiamos los grandes grupos empresariales de México: ocho pasos, las mismas medidas y solo documentos públicos.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+<link rel="stylesheet" href="grupo.css">
+<style>
+/* Propias de esta página; el resto viene de estilo.css y grupo.css */
+.metodologia { --acento-g: var(--acento); }
+.paso { display: grid; grid-template-columns: 90px 1fr; column-gap: var(--gutter); border-top: 1px solid var(--linea); padding: 22px 0 30px; }
+.paso-n { font-size: clamp(54px, 5vw, 84px); font-weight: 300; letter-spacing: -0.05em; line-height: 0.85; color: var(--acento); }
+.paso h3 { font-size: clamp(24px, 2.2vw, 34px); letter-spacing: -0.025em; line-height: 1.05; margin-bottom: 10px; }
+.paso .pregunta { font-size: 19px; font-weight: 500; margin-bottom: 14px; max-width: 60ch; }
+.paso dl { display: grid; grid-template-columns: 140px 1fr; column-gap: 18px; row-gap: 8px; margin: 0; font-size: 16px; max-width: 760px; }
+.paso dt { font-size: 12px; text-transform: uppercase; letter-spacing: 0.08em; font-weight: 600; padding-top: 3px; color: var(--tenue); }
+.paso dd { margin: 0; }
+.reglas { list-style: none; margin: 0 0 0 calc(90px + var(--gutter)); padding: 0; display: grid; grid-template-columns: 1fr 1fr; column-gap: calc(var(--gutter) * 2); counter-reset: r; }
+.reglas li { counter-increment: r; border-top: 1px solid var(--reja); padding: 12px 0 18px; font-size: 16px; }
+.reglas li::before { content: counter(r); display: block; font-size: 28px; font-weight: 300; color: var(--acento); line-height: 1; margin-bottom: 6px; }
+.reglas b { display: block; font-size: 18px; margin-bottom: 4px; }
+.glosario-lista { margin-left: calc(90px + var(--gutter)); }
+.g-cat { font-size: 13px; text-transform: uppercase; letter-spacing: 0.08em; font-weight: 600; color: var(--acento); margin: 34px 0 6px; }
+.glosario { margin: 0; display: grid; grid-template-columns: 1fr 1fr; column-gap: calc(var(--gutter) * 2); }
+.glosario div { scroll-margin-top: 80px; }
+.glosario div:target { background: #fff6e8; box-shadow: -10px 0 0 #fff6e8, 10px 0 0 #fff6e8; }
+.glosario .g-que { font-size: 16px; color: var(--tinta); margin-bottom: 8px; }
+.glosario dd span { display: block; font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; font-weight: 600; color: var(--tenue); margin-top: 6px; }
+.glosario div { border-top: 1px solid var(--reja); padding: 10px 0 14px; break-inside: avoid; }
+.glosario dt { font-weight: 700; font-size: 17px; }
+.glosario dd { margin: 4px 0 0; font-size: 15px; color: #333; }
+.formula { font-variant-numeric: tabular-nums; font-size: 15px; background: none; border-left: 3px solid var(--acento); padding: 6px 0 6px 14px; margin: 18px 0; max-width: 760px; }
+.tabla-medidas td { text-align: left; font-weight: 400; white-space: normal; }
+.tabla-medidas th { font-weight: 600; }
+.grupos-fuentes a { color: var(--cg); font-weight: 700; text-decoration: none; }
+@media (max-width: 760px) {
+  .paso { grid-template-columns: 1fr; } .paso dl { grid-template-columns: 1fr; }
+  .reglas, .glosario { grid-template-columns: 1fr; margin-left: 0; }
+  .glosario-lista { margin-left: 0; }
+}
+</style>
+</head>
+<body class="pagina-grupo metodologia">
+
+<header class="cabecera">
+  <a class="marca" href="index.html">Excedente<span>Investigación sobre los grandes grupos empresariales de México</span></a>
+  <nav class="nav" aria-label="Principal" data-nav></nav>
+</header>
+
+<main>
+<section class="portada reticula">
+  <p class="volanta">Metodología y fuentes</p>
+  <h1 class="titular-grupo" style="color:var(--tinta)">Cómo lo estudiamos</h1>
+  <p class="bajada">Cada grupo se estudia con los mismos ocho pasos y se mide con las mismas cuentas. Solo entran documentos públicos con fuente citable, y cada cifra distingue lo que dice un documento de lo que deducimos.</p>
+</section>
+
+<div class="cuerpo reticula">
+<nav class="indice-interno" aria-label="Secciones de esta página">
+  <p class="rotulo">En esta página</p>
+  <ol>
+    <li><a href="#enfoque"><span>01</span>El enfoque</a></li>
+    <li><a href="#reglas"><span>02</span>Ocho reglas</a></li>
+    <li><a href="#pasos"><span>03</span>Ocho pasos</a></li>
+    <li><a href="#cuenta"><span>04</span>La cuenta del excedente</a></li>
+    <li><a href="#medidas"><span>05</span>Las medidas comunes</a></li>
+    <li><a href="#glosario"><span>06</span>Glosario</a></li>
+    <li><a href="#fuentes"><span>07</span>Fuentes por grupo</a></li>
+    <li><a href="#limites"><span>08</span>Límites</a></li>
+  </ol>
+</nav>
+
+<article class="contenido">
+
+<section class="seccion" id="enfoque">
+  <header class="s-cabeza"><span class="s-num">01</span><h2>El enfoque</h2></header>
+  <div class="s-texto">
+    <p class="destacado">El grupo es un sistema que produce o se apropia de un excedente. Preguntamos de qué circuitos sale, cuánto se queda en salarios, a quién se le va y por qué canales llega a la familia propietaria.</p>
+    <p>Partimos de la economía política clásica: excedente, circuitos del capital y reparto entre salarios, acreedores, Estado y propietarios. La pregunta de fondo es cómo se comporta el gran capital en una economía periférica, inserta en un régimen global financiarizado y desregulado: de dónde saca su excedente, a quién se lo reparte, cómo acumula y qué lugar ocupa frente al capital extranjero y frente al Estado.</p>
+    <p>La financiarización es una de las respuestas posibles, no un punto de partida. No la damos por supuesta: la buscamos en los documentos, grupo por grupo, con el mismo método, y comparamos.</p>
+    <p>No es una investigación periodística. No hay fuentes anónimas ni filtraciones: una pista sin documento no entra.</p>
+  </div>
+</section>
+
+<section class="seccion" id="reglas">
+  <header class="s-cabeza"><span class="s-num">02</span><h2>Ocho reglas</h2><p class="s-paso">Valen en todos los pasos y en todos los grupos</p></header>
+  <ol class="reglas">
+    <li><b>Cada cifra con su fuente y su página.</b>En los datos va una columna de fuente; en los cálculos, un comentario.</li>
+    <li><b>Dato contra inferencia.</b>Lo que dice un documento es dato. Lo que deducimos se escribe como inferencia. Un escenario se rotula como escenario.</li>
+    <li><b>Verificar contra los totales publicados.</b>Cada cuenta se arma para que sus partes sumen el total de la empresa; si no cuadra, el cálculo se detiene.</li>
+    <li><b>Auditar las transcripciones.</b>Cada cifra transcrita se busca en el texto del informe de donde salió.</li>
+    <li><b>Año repetido, el reporte más reciente y auditado.</b>Si una cifra cambia de un reporte a otro, se usa la más reciente y se registra la diferencia.</li>
+    <li><b>Netear lo que entra y sale.</b>Aportaciones menos devoluciones; recompras menos ventas de acciones propias.</li>
+    <li><b>Cada empresa en todos sus años.</b>Las comparaciones entre empresas usan los años que comparten.</li>
+    <li><b>Bitácora.</b>Cada decisión y cada corrección se anota con fecha.</li>
+  </ol>
+</section>
+
+<section class="seccion" id="pasos">
+  <header class="s-cabeza"><span class="s-num">03</span><h2>Ocho pasos</h2><p class="s-paso">El mismo recorrido para cada grupo; cada uno es una sección de su página</p></header>
+  <div class="pasos-lista">
+    <div class="paso"><span class="paso-n">1</span><div><h3>Quién controla qué</h3><p class="pregunta">¿Qué empresas forman el grupo y por qué camino las controla la familia?</p><dl>
+      <dt>Fuentes</dt><dd>Estructura corporativa y accionistas de los reportes anuales de cada emisora; listas de asistencia a las asambleas, cuando se publican; registros mercantiles para los vehículos privados y extranjeros.</dd>
+      <dt>Cuidado</dt><dd>No usar el árbol de bases comerciales (Refinitiv) como si fuera el de control: en Grupo Salinas ponía como holding a una empresa que no lo es.</dd>
+      <dt>Resultado</dt><dd>Un diagrama de control con porcentaje y fuente en cada línea.</dd></dl></div></div>
+    <div class="paso"><span class="paso-n">2</span><div><h3>Subsidiarias por circuito</h3><p class="pregunta">¿De qué vive cada sociedad del grupo?</p><dl>
+      <dt>Cómo</dt><dd>A cada sociedad se le asigna un circuito según la mercancía con la que obtiene su ingreso: productivo, mercantil, dinerario o cultural. Fuera de los circuitos quedan los servicios internos y las sociedades de tenencia.</dd>
+      <dt>Cuidado</dt><dd>Contar sociedades no mide peso; el peso sale de los pasos 3 y 4.</dd></dl></div></div>
+    <div class="paso"><span class="paso-n">3</span><div><h3>Peso del brazo financiero</h3><p class="pregunta">¿Cuánto pesan el crédito, los seguros y las pensiones dentro del grupo, y cómo cambia en el tiempo?</p><dl>
+      <dt>Fuentes</dt><dd>Información por segmentos de cada informe: ingresos, utilidad y activos, en la serie más larga posible.</dd>
+      <dt>Cuidado</dt><dd>Marcar los cambios de definición de los segmentos y la adopción de normas contables nuevas.</dd></dl></div></div>
+    <div class="paso"><span class="paso-n">4</span><div><h3>La cuenta del excedente</h3><p class="pregunta">De cada peso de excedente bruto, ¿cuánto se va a salarios, a reponer el capital, a los acreedores, al Estado y a los dueños?</p><dl>
+      <dt>Fuentes</dt><dd>Reportes XBRL a la bolsa (BMV o BIVA), estados dictaminados y, cuando la emisora cotiza fuera, sus 20-F o 10-K.</dd>
+      <dt>Resultado</dt><dd>La cascada que aparece en cada página de grupo (ver la sección 04 de esta página).</dd></dl></div></div>
+    <div class="paso"><span class="paso-n">5</span><div><h3>El circuito propio</h3><p class="pregunta">¿Cuál es el flujo que distingue a este grupo de los demás?</p><dl>
+      <dt>Cómo</dt><dd>Se sigue de punta a punta con documentos públicos. En Grupo Salinas fue remesa → depósito → crédito → interés; en BAL, ahorro obligatorio → reservas → deuda pública; en Grupo México, la renta del cobre.</dd>
+      <dt>Cuidado</dt><dd>El circuito de un grupo no sirve de plantilla para otro: primero se busca en los documentos.</dd></dl></div></div>
+    <div class="paso"><span class="paso-n">6</span><div><h3>Flujos hacia la familia</h3><p class="pregunta">¿Por qué canales llega el excedente a la familia propietaria?</p><dl>
+      <dt>Fuentes</dt><dd>Notas de partes relacionadas, dividendos, recompras, remuneración a consejeros y directivos, pagos a empresas privadas de la familia y, cuando la hay, la salida de bolsa.</dd>
+      <dt>Cuidado</dt><dd>Separar lo que la familia tiene a nombre propio de lo que se le atribuye en cuentas de custodia.</dd></dl></div></div>
+    <div class="paso"><span class="paso-n">7</span><div><h3>El grupo como sistema</h3><p class="pregunta">¿Dónde se genera el excedente del grupo y a dónde va, empresa por empresa?</p><dl>
+      <dt>Cómo</dt><dd>Las cuentas de todas las empresas lado a lado, traducidas a los mismos conceptos. No es un consolidado contable: no elimina las operaciones entre empresas del grupo.</dd>
+      <dt>Resultado</dt><dd>Las medidas comunes que permiten comparar grupos (sección 05).</dd></dl></div></div>
+    <div class="paso"><span class="paso-n">8</span><div><h3>Estrategia de acumulación</h3><p class="pregunta">¿Cómo crece el grupo: con inversión propia o comprando capitales que ya existen? ¿Cuándo se diversifica, cuándo vende, cuándo sale del país?</p><dl>
+      <dt>Fuentes</dt><dd>La historia de la emisora en cada reporte anual, los eventos relevantes y el estado de flujos.</dd>
+      <dt>Resultado</dt><dd>La línea de tiempo de compras, ventas y asociaciones de cada página de grupo.</dd></dl></div></div>
+  </div>
+</section>
+
+<section class="seccion" id="cuenta">
+  <header class="s-cabeza"><span class="s-num">04</span><h2>La cuenta del excedente</h2><p class="s-paso">Los mismos conceptos para todas las empresas</p></header>
+  <div class="s-texto">
+    <p class="destacado">Reordenamos el estado de resultados de cada empresa por destinatario: quién se lleva qué parte del excedente.</p>
+    <p class="formula">excedente bruto = ingresos − insumos materiales<br>
+      − salarios − trabajo comprado − gastos de circulación − Estado en la operación − depreciación<br>
+      = <b>excedente de operación</b><br>
+      − acreedores ± asociadas y papeles − Estado (impuestos a la utilidad)<br>
+      = <b>utilidad neta</b><br>
+      − dividendos − recompras = <b>retención</b></p>
+    <p>La medida común entre empresas es el excedente de operación, después de depreciación, porque no todas separan la depreciación. Los canales hacia la familia que no son dividendos (cuotas corporativas, pagos a empresas de la familia) se registran aparte.</p>
+    <p>La razón entre excedente antes de depreciación y salarios se lee como <b>tasa de apropiación</b>, no como tasa de plusvalía: en empresas cuyo ingreso es interés cobrado a hogares, el excedente no sale del trabajo de sus empleados, sino de los ingresos de sus clientes.</p>
+  </div>
+</section>
+
+<section class="seccion" id="medidas">
+  <header class="s-cabeza"><span class="s-num">05</span><h2>Las medidas comunes</h2><p class="s-paso">Periodo común 2018–2025; cada cifra dice qué empresas cubre</p></header>
+  <div class="s-texto">
+    <p>Son las que aparecen en la portada y en el paso 7 de cada grupo. Las calcula la plantilla común a partir de la cuenta del excedente; se marca «sin dato» cuando la base no lo permite, por ejemplo si la utilidad acumulada es menor al 10% del excedente de operación.</p>
+  </div>
+  <table class="tabla tabla-medidas fuentes-tabla" id="tabla-medidas"></table>
+</section>
+
+<section class="seccion" id="glosario">
+  <header class="s-cabeza"><span class="s-num">06</span><h2>Glosario</h2></header>
+  <div class="s-texto"><p>Los términos son los de los informes financieros, con una explicación en palabras de todos los días. Cada uno dice además cómo aparece en los informes y qué decisión de método tomamos con él. En el resto del sitio, los términos subrayados llevan aquí.</p></div>
+  <div class="glosario-lista" id="glosario-lista"></div>
+</section>
+
+<section class="seccion" id="fuentes">
+  <header class="s-cabeza"><span class="s-num">07</span><h2>Fuentes por grupo</h2></header>
+  <div class="s-texto">
+    <p>Reportes anuales y trimestrales a la Bolsa Mexicana de Valores y a BIVA; estados financieros dictaminados; reportes 20-F y 10-K ante la SEC de Estados Unidos y reportes anuales en Londres, cuando una empresa del grupo cotiza fuera; listas de asistencia y actas de asamblea; registros mercantiles; estadísticas de Banxico, CONSAR, y CNSF.</p>
+    <p>La lista de documentos de cada grupo está al final de su página:</p>
+  </div>
+  <table class="tabla fuentes-tabla grupos-fuentes" id="tabla-grupos"></table>
+</section>
+
+<section class="seccion" id="limites">
+  <header class="s-cabeza"><span class="s-num">08</span><h2>Límites</h2></header>
+  <ol class="huecos">
+    <li>Las cifras están en pesos nominales; las series largas exageran el crecimiento. Cuando el texto compara niveles, conviene deflactar.</li>
+    <li>La cuenta del grupo no es un consolidado contable: no elimina las operaciones entre empresas del mismo grupo.</li>
+    <li>Solo vemos lo que las empresas publican. Las sociedades privadas de la familia casi nunca publican estados; lo que no está en un documento queda como pregunta en «Lo que no sabemos».</li>
+    <li>Las clasificaciones (circuito de cada sociedad, forma y dirección de cada movimiento) son nuestras; las reglas para hacerlas están en el método y se pueden revisar.</li>
+  </ol>
+</section>
+
+</article>
+</div>
+</main>
+
+<footer class="pie reticula">
+  <p class="marca-pie">Excedente</p>
+  <p>Investigación independiente sobre el poder económico en México. Primera exploración de diseño, noviembre de 2026.</p>
+</footer>
+
+<script src="datos/indice.js"></script>
+<script src="comun/plataforma.js"></script>
+<script src="comun/glosario.js"></script>
+<script>
+(function () {
+  const P = Plataforma, esc = P.esc;
+  P.navegacion(document.querySelector("[data-nav]"), { enMetodo: true });
+  Glosario.lista(document.getElementById("glosario-lista"));
+  const bases = {
+    brazo_pct_activos_ultimo: "activos del último año", salarios_pct_bruto: "excedente bruto", acreedores_pct_exc_oper: "excedente de operación",
+    estado_pct_exc_oper: "excedente de operación", pagos_familia_pct_exc_oper: "excedente de operación (ingreso bruto de las empresas de la familia)",
+    inversion_pct_exc_oper: "excedente de operación", reparto_pct_un: "utilidad neta"
+  };
+  document.getElementById("tabla-medidas").innerHTML = "<tr><th>Medida</th><td><b>Qué mide</b></td><td><b>Base</b></td></tr>" +
+    P.E.medidas.map(m => `<tr><th>${esc(m.medida)}</th><td>${esc(m.detalle)}</td><td>${esc(bases[m.id] || "")}</td></tr>`).join("");
+  document.getElementById("tabla-grupos").innerHTML = P.grupos().filter(g => !g.muestra).map(g =>
+    `<tr style="--cg:var(--c-${g.id})"><th><a href="${P.enlaceGrupo(g)}#fuentes">${esc(g.nombre)}</a></th><td>${esc(g.forma || "")}</td><td>${P.esPublicado(g) ? "Documentos y fuentes →" : esc(g.estado)}</td></tr>`).join("");
+  const enlaces = [...document.querySelectorAll(".indice-interno a")];
+  const obs = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) enlaces.forEach(a => a.classList.toggle("activo", a.getAttribute("href") === "#" + e.target.id));
+  }), { rootMargin: "-30% 0px -60% 0px" });
+  document.querySelectorAll(".seccion").forEach(s => obs.observe(s));
+})();
+</script>
+</body>
+</html>
