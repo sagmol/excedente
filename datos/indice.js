@@ -1,6 +1,6 @@
 /* Generado por herramientas/construir_datos.py. No editar a mano. */
 window.EXCEDENTE = {
- "actualizado": "2026-11-30",
+ "actualizado": "2026-12-01",
  "medidas": [
   {
    "id": "brazo_pct_activos_ultimo",
@@ -24,7 +24,7 @@ window.EXCEDENTE = {
   },
   {
    "id": "pagos_familia_pct_exc_oper",
-   "medida": "Pagos a empresas de la familia",
+   "medida": "Pagos a empresas privadas de la familia",
    "detalle": "÷ excedente de operación"
   },
   {
@@ -244,7 +244,7 @@ window.EXCEDENTE = {
     "salarios_pct_bruto": 34.3,
     "acreedores_pct_exc_oper": 48.0,
     "estado_pct_exc_oper": 45.6,
-    "pagos_familia_pct_exc_oper": 25.9,
+    "pagos_familia_pct_exc_oper": 11.3,
     "inversion_pct_exc_oper": 148.7,
     "reparto_pct_un": null
    },

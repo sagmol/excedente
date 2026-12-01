@@ -65,7 +65,7 @@
   <p class="rotulo">En esta página</p>
   <ol>
     <li><a href="#enfoque"><span>01</span>El enfoque</a></li>
-    <li><a href="#reglas"><span>02</span>Ocho reglas</a></li>
+    <li><a href="#reglas"><span>02</span>Diez reglas</a></li>
     <li><a href="#pasos"><span>03</span>Ocho pasos</a></li>
     <li><a href="#cuenta"><span>04</span>La cuenta del excedente</a></li>
     <li><a href="#medidas"><span>05</span>Las medidas comunes</a></li>
@@ -88,7 +88,7 @@
 </section>
 
 <section class="seccion" id="reglas">
-  <header class="s-cabeza"><span class="s-num">02</span><h2>Ocho reglas</h2><p class="s-paso">Valen en todos los pasos y en todos los grupos</p></header>
+  <header class="s-cabeza"><span class="s-num">02</span><h2>Diez reglas</h2><p class="s-paso">Valen en todos los pasos y en todos los grupos</p></header>
   <ol class="reglas">
     <li><b>Cada cifra con su fuente y su página.</b>En los datos va una columna de fuente; en los cálculos, un comentario.</li>
     <li><b>Dato contra inferencia.</b>Lo que dice un documento es dato. Lo que deducimos se escribe como inferencia. Un escenario se rotula como escenario.</li>
@@ -98,6 +98,8 @@
     <li><b>Netear lo que entra y sale.</b>Aportaciones menos devoluciones; recompras menos ventas de acciones propias.</li>
     <li><b>Cada empresa en todos sus años.</b>Las comparaciones entre empresas usan los años que comparten.</li>
     <li><b>Bitácora.</b>Cada decisión y cada corrección se anota con fecha.</li>
+    <li><b>Tres perímetros, sin mezclarlos.</b>El de <b>control</b> (qué capital decide la familia), el de <b>acumulación</b> (las cuentas de las empresas al 100%) y el <b>patrimonial</b> (lo que es de la familia). Los porcentajes de propiedad solo se aplican a lo que ya es de los accionistas: utilidad, dividendos, recompras y capital. Nunca se aplican al excedente, a los salarios ni a la inversión. Los socios minoritarios aparecen en el reparto, no en la producción.</li>
+    <li><b>Lo que no está en las notas no vale cero.</b>Si sabemos que una operación existe pero no su monto, se registra como «no conciliada», con su cota cuando la hay. No se estima sin documento.</li>
   </ol>
 </section>
 
@@ -107,9 +109,11 @@
     <div class="paso"><span class="paso-n">1</span><div><h3>Quién controla qué</h3><p class="pregunta">¿Qué empresas forman el grupo y por qué camino las controla la familia?</p><dl>
       <dt>Fuentes</dt><dd>Estructura corporativa y accionistas de los reportes anuales de cada emisora; listas de asistencia a las asambleas, cuando se publican; registros mercantiles para los vehículos privados y extranjeros.</dd>
       <dt>Cuidado</dt><dd>No usar el árbol de bases comerciales (Refinitiv) como si fuera el de control: en Grupo Salinas ponía como holding a una empresa que no lo es.</dd>
-      <dt>Resultado</dt><dd>Un diagrama de control con porcentaje y fuente en cada línea.</dd></dl></div></div>
+      <dt>Régimen de control</dt><dd>Cada empresa es de control <b>exclusivo</b> (la familia decide sola), <b>compartido</b> (un socio que no es de la familia tiene una participación comparable, consejeros propios y, según la propia emisora, poder de mando) o de <b>influencia</b> (participación minoritaria). La participación por sí sola no basta: se revisan el consejo, los convenios de voto y lo que declara la emisora. Las de control compartido se presentan aparte y no entran en las cifras principales del grupo.</dd>
+      <dt>Resultado</dt><dd>Un diagrama de control con porcentaje y fuente en cada línea, el régimen de cada empresa con sus fechas y la lista de subsidiarias que cotizan pero ya están dentro de otra empresa del grupo, para no contarlas dos veces.</dd></dl></div></div>
     <div class="paso"><span class="paso-n">2</span><div><h3>Subsidiarias por circuito</h3><p class="pregunta">¿De qué vive cada sociedad del grupo?</p><dl>
       <dt>Cómo</dt><dd>A cada sociedad se le asigna un circuito según la mercancía con la que obtiene su ingreso: productivo, mercantil, dinerario o cultural. Fuera de los circuitos quedan los servicios internos y las sociedades de tenencia.</dd>
+      <dt>Confianza</dt><dd>Se califica por separado si la sociedad existe y es del grupo (confianza societaria) y qué hace (confianza funcional). La confianza en las cifras se da por rama o segmento, porque casi nunca hay estados por subsidiaria. Una sociedad sin evidencia propia no hereda el circuito de su rama como si fuera dato: queda marcada «por verificar», y una muestra de ellas se audita.</dd>
       <dt>Cuidado</dt><dd>Contar sociedades no mide peso; el peso sale de los pasos 3 y 4.</dd></dl></div></div>
     <div class="paso"><span class="paso-n">3</span><div><h3>Peso del brazo financiero</h3><p class="pregunta">¿Cuánto pesan el crédito, los seguros y las pensiones dentro del grupo, y cómo cambia en el tiempo?</p><dl>
       <dt>Fuentes</dt><dd>Información por segmentos de cada informe: ingresos, utilidad y activos, en la serie más larga posible.</dd>
@@ -122,9 +126,10 @@
       <dt>Cuidado</dt><dd>El circuito de un grupo no sirve de plantilla para otro: primero se busca en los documentos.</dd></dl></div></div>
     <div class="paso"><span class="paso-n">6</span><div><h3>Flujos hacia la familia</h3><p class="pregunta">¿Por qué canales llega el excedente a la familia propietaria?</p><dl>
       <dt>Fuentes</dt><dd>Notas de partes relacionadas, dividendos, recompras, remuneración a consejeros y directivos, pagos a empresas privadas de la familia y, cuando la hay, la salida de bolsa.</dd>
-      <dt>Cuidado</dt><dd>Separar lo que la familia tiene a nombre propio de lo que se le atribuye en cuentas de custodia.</dd></dl></div></div>
+      <dt>Relaciones internas</dt><dd>Una matriz de lo que las empresas del grupo se venden, se prestan y se traspasan entre sí, con al menos tres años. El monto se toma de la empresa que nombra a la otra parte; si los dos lados no coinciden, se dejan los dos y se marca. También se registra lo que la familia le presta o aporta a sus empresas, y las relaciones con otros grupos van a una base común.</dd>
+      <dt>Cuidado</dt><dd>Separar lo que la familia tiene a nombre propio de lo que se le atribuye en cuentas de custodia. Un pago a otra empresa del mismo grupo no es un canal hacia la familia: es una operación interna.</dd></dl></div></div>
     <div class="paso"><span class="paso-n">7</span><div><h3>El grupo como sistema</h3><p class="pregunta">¿Dónde se genera el excedente del grupo y a dónde va, empresa por empresa?</p><dl>
-      <dt>Cómo</dt><dd>Las cuentas de todas las empresas lado a lado, traducidas a los mismos conceptos. No es un consolidado contable: no elimina las operaciones entre empresas del grupo.</dd>
+      <dt>Cómo</dt><dd>Las cuentas de todas las empresas lado a lado, traducidas a los mismos conceptos. No rehacemos un consolidado contable. Hacemos una <b>consolidación analítica</b>: la suma de las empresas de control exclusivo; un <b>puente</b> que dice cuánto de los ingresos son ventas entre empresas del grupo; y ajustes solo donde cambian el sentido de una medida. Esos ajustes son: separar los intereses que se le pagan al banco del propio grupo, eliminar los dividendos entre empresas del grupo, tratar los traspasos de activos como internos y no sumar nunca los activos de un banco con los de una empresa no financiera.</dd>
       <dt>Resultado</dt><dd>Las medidas comunes que permiten comparar grupos (sección 05).</dd></dl></div></div>
     <div class="paso"><span class="paso-n">8</span><div><h3>Estrategia de acumulación</h3><p class="pregunta">¿Cómo crece el grupo: con inversión propia o comprando capitales que ya existen? ¿Cuándo se diversifica, cuándo vende, cuándo sale del país?</p><dl>
       <dt>Fuentes</dt><dd>La historia de la emisora en cada reporte anual, los eventos relevantes y el estado de flujos.</dd>
@@ -142,7 +147,7 @@
       − acreedores ± asociadas y papeles − Estado (impuestos a la utilidad)<br>
       = <b>utilidad neta</b><br>
       − dividendos − recompras = <b>retención</b></p>
-    <p>La medida común entre empresas es el excedente de operación, después de depreciación, porque no todas separan la depreciación. Los canales hacia la familia que no son dividendos (cuotas corporativas, pagos a empresas de la familia) se registran aparte.</p>
+    <p>La medida común entre empresas es el excedente de operación, después de depreciación, porque no todas separan la depreciación. Los canales hacia la familia que no son dividendos (cuotas corporativas, pagos a empresas privadas de la familia) se registran aparte. Los pagos a otras empresas del mismo grupo no son canal hacia la familia.</p>
     <p>La razón entre excedente antes de depreciación y salarios se lee como <b>tasa de apropiación</b>, no como tasa de plusvalía: en empresas cuyo ingreso es interés cobrado a hogares, el excedente no sale del trabajo de sus empleados, sino de los ingresos de sus clientes.</p>
   </div>
 </section>
@@ -174,10 +179,14 @@
   <header class="s-cabeza"><span class="s-num">08</span><h2>Límites</h2></header>
   <ol class="huecos">
     <li>Las cifras están en pesos nominales; las series largas exageran el crecimiento. Cuando el texto compara niveles, conviene deflactar.</li>
-    <li>La cuenta del grupo no es un consolidado contable: no elimina las operaciones entre empresas del mismo grupo.</li>
+    <li>La cuenta del grupo no es un consolidado contable. Las operaciones entre empresas del mismo grupo se miden aparte y solo se ajustan donde cambian el sentido de una medida. En el conglomerado Slim, las ventas documentadas entre sus empresas son cerca de 1% de sus ingresos, pero la construcción que Carso le hace a América Móvil es entre 6% y 10% de la inversión de esta. Las notas de las empresas casi nunca coinciden en las dos direcciones; lo que no concilia se muestra como tal.</li>
     <li>Solo vemos lo que las empresas publican. Las sociedades privadas de la familia casi nunca publican estados; lo que no está en un documento queda como pregunta en «Lo que no sabemos».</li>
     <li>Las clasificaciones (circuito de cada sociedad, forma y dirección de cada movimiento) son nuestras; las reglas para hacerlas están en el método y se pueden revisar.</li>
   </ol>
+  <h3>Correcciones</h3>
+  <ul class="huecos">
+    <li><b>1 de diciembre de 2026 (versión 2 del método).</b> En Grupo Salinas contábamos como canal hacia la familia los pagos de Elektra a TV Azteca y Totalplay. Esas son empresas del mismo grupo, así que ese dinero no sale de él. Sin ellos, los pagos a empresas de la familia pasan de 26% a 11% del excedente de operación (2018–2025). Las cifras de Grupo México, BAL y FEMSA no cambian.</li>
+  </ul>
 </section>
 
 </article>
@@ -199,7 +208,7 @@
   Glosario.lista(document.getElementById("glosario-lista"));
   const bases = {
     brazo_pct_activos_ultimo: "activos del último año", salarios_pct_bruto: "excedente bruto", acreedores_pct_exc_oper: "excedente de operación",
-    estado_pct_exc_oper: "excedente de operación", pagos_familia_pct_exc_oper: "excedente de operación (ingreso bruto de las empresas de la familia)",
+    estado_pct_exc_oper: "excedente de operación", pagos_familia_pct_exc_oper: "excedente de operación (ingreso bruto de las empresas privadas de la familia)",
     inversion_pct_exc_oper: "excedente de operación", reparto_pct_un: "utilidad neta"
   };
   document.getElementById("tabla-medidas").innerHTML = "<tr><th>Medida</th><td><b>Qué mide</b></td><td><b>Base</b></td></tr>" +

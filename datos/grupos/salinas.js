@@ -9,7 +9,7 @@
  "color": "#c0143c",
  "orden": 3,
  "estado": "publicado",
- "actualizado": "2026-11-23",
+ "actualizado": "2026-12-01",
  "fuente_sintesis": "08_grupo_salinas/SINTESIS.md",
  "forma": "Financiarización «hacia abajo»",
  "forma_larga": "Crédito caro a los hogares que depositan en el mismo banco",
@@ -220,8 +220,12 @@
       "19,750"
      ],
      [
-      "Pagos de Elektra a otras empresas de la familia (piso)",
-      "33,311"
+      "Pagos de Elektra a empresas privadas de la familia (piso, 2017–2025)",
+      "14,491"
+     ],
+     [
+      "Aparte, no es canal hacia la familia: pagos de Elektra a TV Azteca y Totalplay (operación dentro del grupo)",
+      "18,820"
      ]
     ]
    },
@@ -298,7 +302,7 @@
   "salarios_pct_bruto": 34.3,
   "acreedores_pct_exc_oper": 48.0,
   "estado_pct_exc_oper": 45.6,
-  "pagos_familia_pct_exc_oper": 25.9,
+  "pagos_familia_pct_exc_oper": 11.3,
   "inversion_pct_exc_oper": 148.7,
   "reparto_pct_un": null
  },
@@ -384,7 +388,7 @@
    "Elektra"
   ],
   "notas": [
-   "Pagos a empresas de la familia: 28,856 millones, ya incluidos en los gastos de operación.",
+   "Pagos a empresas privadas de la familia: 12,564 millones, ya incluidos en los gastos de operación.",
    "TVAzteca no entra: su cuenta no separa el excedente bruto",
    "Totalplay no entra: su cuenta no separa el excedente bruto"
   ],
@@ -2031,7 +2035,7 @@
   },
   "auto_familia": {
    "tipo": "barras",
-   "titulo": "Pagos a empresas de la familia, miles de millones de pesos",
+   "titulo": "Pagos a empresas privadas de la familia, miles de millones de pesos",
    "x": [
     2016,
     2017,
@@ -2048,18 +2052,18 @@
    "decimales": 1,
    "series": [
     {
-     "nombre": "Pagos a empresas de la familia",
+     "nombre": "Pagos a empresas privadas de la familia",
      "valores": [
-      0.6,
-      3.8,
-      4.6,
-      5.6,
-      5.0,
-      3.9,
-      2.0,
+      null,
+      1.9,
+      2.2,
+      3.1,
       2.6,
-      2.9,
-      2.3
+      1.7,
+      0.3,
+      0.6,
+      0.8,
+      1.2
      ]
     }
    ]

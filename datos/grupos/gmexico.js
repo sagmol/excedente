@@ -812,7 +812,7 @@
     "mdp": -27416
    },
    {
-    "t": "Pagos a empresas de la familia",
+    "t": "Pagos a empresas privadas de la familia",
     "v": -0.0,
     "familia": true,
     "mdp": -700

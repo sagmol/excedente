@@ -78,7 +78,7 @@
       llano: "Empresas o personas ligadas a los dueños o directivos con las que la empresa hace negocios.",
       que: "Empresas o personas ligadas a los dueños o directivos con las que la empresa compra, vende o contrata.",
       informes: "Nota de «operaciones con partes relacionadas» de los estados financieros y sección 4.b de los reportes a la bolsa.",
-      tratamiento: "De ahí salen los pagos a empresas de la familia. Medimos lo que esas empresas cobran, no lo que ganan, porque su ganancia no es pública." },
+      tratamiento: "De ahí salen los pagos a empresas privadas de la familia. Medimos lo que esas empresas cobran, no lo que ganan, porque su ganancia no es pública. Los pagos a otras empresas del mismo grupo no cuentan: son operaciones internas." },
     { id: "perimetro-familiar", termino: "Perímetro familiar", cat: "A dónde va",
       llano: "Las personas, holdings y fideicomisos por los que la familia controla el grupo.",
       que: "Las personas y vehículos (holdings, fideicomisos) por los que la familia controla el grupo.",
