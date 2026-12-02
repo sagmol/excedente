@@ -1,6 +1,6 @@
 /* Generado por herramientas/construir_datos.py. No editar a mano. */
 window.EXCEDENTE = {
- "actualizado": "2026-12-01",
+ "actualizado": "2026-12-02",
  "medidas": [
   {
    "id": "brazo_pct_exc_oper",
@@ -317,6 +317,76 @@ window.EXCEDENTE = {
     "pagos_familia_pct_exc_oper": null,
     "inversion_pct_exc_oper": 78.3,
     "reparto_pct_un": 69.6
+   },
+   "tiene_datos": true
+  },
+  {
+   "id": "slim",
+   "nombre": "Conglomerado Slim",
+   "sigla": "Slim",
+   "familia": "Slim",
+   "color": "#5b4b8a",
+   "orden": 5,
+   "estado": "publicado",
+   "forma": "Un banco como tesorería",
+   "forma_larga": "Telefónica endeudada en divisas que concentra su propiedad con recompras, con un banco como tesorería del conglomerado",
+   "tesis": "Con América Móvil es una telefónica endeudada en divisas. Sin ella, un banco con una industria al lado. El banco no es el motor: es la tesorería.",
+   "cifra": {
+    "valor": "78.1",
+    "unidad": "% del excedente de operación",
+    "texto": "lo genera América Móvil, 2018–2025. Sin AMX, el banco genera 60.9% del resto.",
+    "tipo": "dato"
+   },
+   "circuito": {
+    "centro": [
+     "banco como",
+     "tesorería"
+    ],
+    "nodos": [
+     [
+      "Red de",
+      "América Móvil"
+     ],
+     [
+      "Obra y materiales",
+      "de Carso"
+     ],
+     [
+      "Crédito de",
+      "Banco Inbursa"
+     ],
+     [
+      "Seguros",
+      "de Inbursa"
+     ]
+    ],
+    "notas": [
+     "78.1% del excedente de operación",
+     "67,153 millones de AMX (2018–2025)",
+     "a Carso: 21,941 millones (2024)",
+     "26,929 millones en primas de AMX"
+    ],
+    "salida": "dividendos: 84.3% de AMX",
+    "palabra": "autoabastecimiento"
+   },
+   "nota": "Primera versión. La forma es provisional, y faltan dos canales hacia la familia: la remuneración a consejeros y los pagos a empresas privadas de la familia.",
+   "canal": {
+    "titulo": "Dividendos de AMX y recompras",
+    "texto": "154,774 millones de pesos a la familia en 2018–2025: 16.7% de la utilidad neta del grupo, 84.3% de AMX. Las recompras de AMX (111,911 millones en 2021–2025) le subieron su parte de 60.4% a 70.5% sin pasarle efectivo."
+   },
+   "explicacion": [
+    "La familia Slim no tiene una sola empresa sino varias que cotizan por separado. La más grande es América Móvil, que vende telefonía e internet en 23 países. Las otras son un banco y aseguradora (Inbursa), un conglomerado de tiendas, fábricas y construcción (Carso) y una minera (Frisco).",
+    "De cada 100 pesos que sobran después de pagar los costos de operación, 78 los genera la telefónica. Para construir su red se endeuda en dólares, y por eso una cuarta parte de ese sobrante se va a los [[acreedores|acreedores]], más en los años en que el peso se cae.",
+    "Las empresas se compran y se prestan entre ellas: la telefónica le encarga su obra a Carso y asegura con Inbursa, y el banco le presta a Carso. La familia cobra sobre todo [[dividendos|dividendos]] de la telefónica, y con las [[recompras|recompras]] de acciones su parte de América Móvil sube de 60% a 70%."
+   ],
+   "medidas": {
+    "brazo_pct_exc_oper": 13.4,
+    "salarios_pct_bruto": 37.0,
+    "acreedores_pct_exc_oper": 25.0,
+    "estado_pct_exc_oper": 23.5,
+    "pagos_familia_pct_exc_oper": null,
+    "inversion_pct_exc_oper": 87.4,
+    "reparto_pct_un": 41.7
    },
    "tiene_datos": true
   }
