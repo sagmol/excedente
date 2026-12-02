@@ -244,7 +244,7 @@
    }
   },
   "sistema": {
-   "destacado": "El brazo financiero pasa de 51% a 60% de los activos y le da al grupo un flujo estable, pero no desplaza a la producción: Peñoles sigue invirtiendo y dando la mayor parte del excedente."
+   "destacado": "El brazo financiero genera 30% del excedente de operación y 34% de la utilidad, pero de él sale 69% de los dividendos que llegan a la familia (2018–2025). No desplaza a la producción: Peñoles sigue invirtiendo y dando la mayor parte del excedente."
   },
   "acumulacion": {
    "destacado": "BAL les compra a sus socios extranjeros dentro de México: es lo contrario de Grupo México, que compra afuera."
@@ -310,10 +310,10 @@
   "Así, una parte de la ganancia del grupo sale del ahorro obligatorio de los trabajadores y del presupuesto público. La mayor parte la producen las minas de Peñoles, pero esa sube y baja con el precio de los metales; el ahorro y los seguros dan una parte más estable."
  ],
  "medidas": {
-  "brazo_pct_activos_ultimo": 59.7,
+  "brazo_pct_exc_oper": 29.8,
   "salarios_pct_bruto": 16.2,
   "acreedores_pct_exc_oper": 13.9,
-  "estado_pct_exc_oper": 28.4,
+  "estado_pct_exc_oper": 23.7,
   "pagos_familia_pct_exc_oper": 6.8,
   "inversion_pct_exc_oper": 69.6,
   "reparto_pct_un": 43.5
@@ -2252,17 +2252,17 @@
     {
      "nombre": "Estado",
      "valores": [
-      32.2,
-      42.3,
-      25.4,
-      29.8,
-      25.0,
-      36.7,
-      30.5,
-      7.8,
-      -9.4,
-      55.9,
-      25.0
+      28.3,
+      39.5,
+      22.9,
+      26.2,
+      19.3,
+      31.4,
+      26.3,
+      0.9,
+      -18.4,
+      51.2,
+      21.6
      ],
      "acento": true
     },

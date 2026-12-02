@@ -3,9 +3,9 @@ window.EXCEDENTE = {
  "actualizado": "2026-12-01",
  "medidas": [
   {
-   "id": "brazo_pct_activos_ultimo",
+   "id": "brazo_pct_exc_oper",
    "medida": "Brazo financiero",
-   "detalle": "% de los activos, último año"
+   "detalle": "÷ excedente de operación"
   },
   {
    "id": "salarios_pct_bruto",
@@ -100,10 +100,10 @@ window.EXCEDENTE = {
     "No tiene banco ni lo necesita. Guarda parte de lo que gana en efectivo, 9,260 millones de dólares en 2025, y ese dinero guardado le paga a su vez 440 millones de dólares al año en intereses. Otra parte se reparte entre los dueños como [[dividendos|dividendos]]: 60% de las acciones son de la familia Larrea."
    ],
    "medidas": {
-    "brazo_pct_activos_ultimo": 0.0,
+    "brazo_pct_exc_oper": 0.0,
     "salarios_pct_bruto": 14.6,
     "acreedores_pct_exc_oper": 6.4,
-    "estado_pct_exc_oper": 34.7,
+    "estado_pct_exc_oper": 31.7,
     "pagos_familia_pct_exc_oper": 0.1,
     "inversion_pct_exc_oper": 26.6,
     "reparto_pct_un": 57.8
@@ -170,10 +170,10 @@ window.EXCEDENTE = {
     "Así, una parte de la ganancia del grupo sale del ahorro obligatorio de los trabajadores y del presupuesto público. La mayor parte la producen las minas de Peñoles, pero esa sube y baja con el precio de los metales; el ahorro y los seguros dan una parte más estable."
    ],
    "medidas": {
-    "brazo_pct_activos_ultimo": 59.7,
+    "brazo_pct_exc_oper": 29.8,
     "salarios_pct_bruto": 16.2,
     "acreedores_pct_exc_oper": 13.9,
-    "estado_pct_exc_oper": 28.4,
+    "estado_pct_exc_oper": 23.7,
     "pagos_familia_pct_exc_oper": 6.8,
     "inversion_pct_exc_oper": 69.6,
     "reparto_pct_un": 43.5
@@ -240,11 +240,11 @@ window.EXCEDENTE = {
     "Por eso, de cada 100 pesos de [[excedente-bruto|excedente bruto]] de Elektra (lo que le queda después de pagar la mercancía y los demás insumos), entre 55 y 64 vienen de los intereses que cobra a esos hogares. Vender refrigeradores, motos y celulares aporta solo 13 a 15."
    ],
    "medidas": {
-    "brazo_pct_activos_ultimo": 80.2,
+    "brazo_pct_exc_oper": 41.0,
     "salarios_pct_bruto": 34.3,
     "acreedores_pct_exc_oper": 48.0,
-    "estado_pct_exc_oper": 45.6,
-    "pagos_familia_pct_exc_oper": 11.3,
+    "estado_pct_exc_oper": 41.2,
+    "pagos_familia_pct_exc_oper": 13.2,
     "inversion_pct_exc_oper": 148.7,
     "reparto_pct_un": null
    },
@@ -310,7 +310,7 @@ window.EXCEDENTE = {
     "Además compra y vende negocios. Entre 2023 y 2025 vendió su parte de Heineken por 140,820 millones de pesos, y en 2024–2025 repartió 92,779 millones entre sus accionistas en [[dividendos|dividendos]] y [[recompras|recompras]]. Cerca de 35 de cada 100 pesos de dividendos llegan al fideicomiso que controla la empresa."
    ],
    "medidas": {
-    "brazo_pct_activos_ultimo": 0.0,
+    "brazo_pct_exc_oper": null,
     "salarios_pct_bruto": 53.6,
     "acreedores_pct_exc_oper": 19.2,
     "estado_pct_exc_oper": 26.4,

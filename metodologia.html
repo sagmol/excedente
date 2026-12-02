@@ -116,7 +116,8 @@
       <dt>Confianza</dt><dd>Se califica por separado si la sociedad existe y es del grupo (confianza societaria) y qué hace (confianza funcional). La confianza en las cifras se da por rama o segmento, porque casi nunca hay estados por subsidiaria. Una sociedad sin evidencia propia no hereda el circuito de su rama como si fuera dato: queda marcada «por verificar», y una muestra de ellas se audita.</dd>
       <dt>Cuidado</dt><dd>Contar sociedades no mide peso; el peso sale de los pasos 3 y 4.</dd></dl></div></div>
     <div class="paso"><span class="paso-n">3</span><div><h3>Peso del brazo financiero</h3><p class="pregunta">¿Cuánto pesan el crédito, los seguros y las pensiones dentro del grupo, y cómo cambia en el tiempo?</p><dl>
-      <dt>Fuentes</dt><dd>Información por segmentos de cada informe: ingresos, utilidad y activos, en la serie más larga posible.</dd>
+      <dt>Fuentes</dt><dd>Las cuentas de cada empresa y, cuando el brazo está dentro de otra empresa, su información por segmentos.</dd>
+      <dt>Cómo se mide</dt><dd>Por su parte en el excedente de operación y en la utilidad, por su patrimonio, por los dividendos que llegan a la familia desde él y por el crédito que le da al resto del grupo. <b>No por sus activos:</b> los de un banco son, sobre todo, crédito fondeado con dinero de sus depositantes, y sumarlos con los de una empresa no financiera da un total que la contabilidad permite, pero que no significa nada económicamente. Los activos se dan por separado, y aparte, los recursos de terceros que administra (custodia, fideicomisos, ahorro para el retiro).</dd>
       <dt>Cuidado</dt><dd>Marcar los cambios de definición de los segmentos y la adopción de normas contables nuevas.</dd></dl></div></div>
     <div class="paso"><span class="paso-n">4</span><div><h3>La cuenta del excedente</h3><p class="pregunta">De cada peso de excedente bruto, ¿cuánto se va a salarios, a reponer el capital, a los acreedores, al Estado y a los dueños?</p><dl>
       <dt>Fuentes</dt><dd>Reportes XBRL a la bolsa (BMV o BIVA), estados dictaminados y, cuando la emisora cotiza fuera, sus 20-F o 10-K.</dd>
@@ -185,7 +186,9 @@
   </ol>
   <h3>Correcciones</h3>
   <ul class="huecos">
-    <li><b>1 de diciembre de 2026 (versión 2 del método).</b> En Grupo Salinas contábamos como canal hacia la familia los pagos de Elektra a TV Azteca y Totalplay. Esas son empresas del mismo grupo, así que ese dinero no sale de él. Sin ellos, los pagos a empresas de la familia pasan de 26% a 11% del excedente de operación (2018–2025). Las cifras de Grupo México, BAL y FEMSA no cambian.</li>
+    <li><b>1 de diciembre de 2026 (versión 2 del método).</b> En Grupo Salinas contábamos como canal hacia la familia los pagos de Elektra a TV Azteca y Totalplay. Esas son empresas del mismo grupo, así que ese dinero no sale de él. Sin ellos, los pagos a empresas de la familia pasan de 26% a 11% del excedente de operación (2018–2025).</li>
+    <li><b>1 de diciembre de 2026 (simetría de perímetros).</b> El numerador y el denominador de cada indicador cubren ahora las mismas empresas. Un concepto que una empresa no publica ya no cuenta como cero: la empresa sale del indicador, y cada cifra dice cuáles quedaron fuera. Cambios: el Estado es ahora el impuesto a la utilidad sobre el excedente de operación (BAL 28→24%, Grupo México 35→32%, Salinas 46→41%), y los derechos y regalías se dan aparte, solo donde se separan. Los pagos a empresas de la familia en Salinas se miden sobre el excedente de Elektra, que es quien los hace (11→13%). La depreciación y el trabajo comprado de BAL ya no cuentan a las empresas que no los separan.</li>
+    <li><b>2 de diciembre de 2026 (brazo financiero).</b> Dejamos de medir el brazo financiero por su parte de los activos y de los ingresos del grupo: suman crédito bancario y primas con activos y ventas de empresas no financieras. Ahora lo medimos por su parte en el excedente de operación (BAL 30%, Salinas 41% de la utilidad de operación de Elektra), en la utilidad y en el patrimonio, y por la parte de los dividendos a la familia que sale de él (BAL: 69%). Esto cambia una lectura de BAL: su brazo financiero no pesa cada vez más; su parte del excedente sube y baja según el año.</li>
     <li><b>1 de diciembre de 2026 (auditoría).</b> El cálculo preliminar del conglomerado Slim decía que la construcción de Carso «es» entre 6% y 10% de la inversión de América Móvil. Esas compras incluyen materiales e inventarios, así que solo <i>equivalen</i> a ese porcentaje. También se precisó que el porcentaje de Salinas se calcula sobre el excedente de Elektra y Totalplay: a TV Azteca le faltan cifras de 2023–2025.</li>
   </ul>
 </section>
@@ -208,7 +211,7 @@
   P.navegacion(document.querySelector("[data-nav]"), { enMetodo: true });
   Glosario.lista(document.getElementById("glosario-lista"));
   const bases = {
-    brazo_pct_activos_ultimo: "activos del último año", salarios_pct_bruto: "excedente bruto", acreedores_pct_exc_oper: "excedente de operación",
+    brazo_pct_exc_oper: "excedente de operación", salarios_pct_bruto: "excedente bruto", acreedores_pct_exc_oper: "excedente de operación",
     estado_pct_exc_oper: "excedente de operación", pagos_familia_pct_exc_oper: "excedente de operación (ingreso bruto de las empresas privadas de la familia)",
     inversion_pct_exc_oper: "excedente de operación", reparto_pct_un: "utilidad neta"
   };

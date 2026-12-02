@@ -32,9 +32,9 @@
 
 <!-- 2. La cifra que los separa: una por grupo, la retícula crece en renglones -->
 <section class="cifras reticula" aria-labelledby="t-cifras">
-  <h2 id="t-cifras" class="rotulo">El brazo financiero, como parte de los activos del grupo</h2>
+  <h2 id="t-cifras" class="rotulo">El brazo financiero, como parte del excedente de operación del grupo</h2>
   <div class="cifras-lista" id="cifras"></div>
-  <p class="fuente">Último año disponible. Fuente: <code>sistema/medidas.csv</code> de cada grupo (pasos 3 y 7).</p>
+  <p class="fuente">2018–2025. Fuente: <code>sistema/medidas.csv</code> de cada grupo (pasos 3 y 7). Ya no medimos el brazo financiero por sus activos: los de un banco y los de una empresa no se pueden sumar (ver la metodología).</p>
 </section>
 
 <!-- 3. Tesis -->
@@ -99,7 +99,7 @@
       <span class="h-cifra">0.08<small>%</small></span>
       <h3>Lo que distingue a cada familia son los pagos a sus propias empresas.</h3>
       <p>Hay otra forma de que el dinero llegue a la familia: que la empresa les pague a otras empresas que también son de la familia, por rentar oficinas, usar sus aviones o recibir asesoría. En los informes aparecen como operaciones con <a class="termino" data-t="partes-relacionadas">partes relacionadas</a>. Ese dinero sale como un gasto, antes de calcular la ganancia, así que también lo pagan los socios que no son de la familia.</p>
-      <p>En Grupo México estos pagos son casi nada: menos de un peso de cada mil de excedente de operación (0.08%), por aviación, cines y boliche. En BAL son 7 de cada 100: una cuota que todas sus empresas le pagan a Servicios Corporativos BAL, una sociedad privada que, deducimos, funciona como la oficina de la familia. En Salinas son 11 de cada 100: pagos de Elektra a empresas privadas de la familia (promotoría, publicidad, arrendamiento). Lo que Elektra le paga a TV Azteca y Totalplay no cuenta aquí: son empresas del mismo grupo y ese dinero no sale de él. <em>Corregido el 1 de diciembre de 2026: antes decíamos 26 de cada 100 porque los sumábamos.</em></p>
+      <p>En Grupo México estos pagos son casi nada: menos de un peso de cada mil de excedente de operación (0.08%), por aviación, cines y boliche. En BAL son 7 de cada 100: una cuota que todas sus empresas le pagan a Servicios Corporativos BAL, una sociedad privada que, deducimos, funciona como la oficina de la familia. En Salinas son 13 de cada 100 pesos del excedente de Elektra: pagos a empresas privadas de la familia (promotoría, publicidad, arrendamiento). Lo que Elektra le paga a TV Azteca y Totalplay no cuenta aquí: son empresas del mismo grupo y ese dinero no sale de él. <em>Corregido: antes decíamos 26 de cada 100 porque los sumábamos, y medíamos sobre el excedente de Elektra y Totalplay aunque solo medimos los pagos de Elektra.</em></p>
     </li>
     <li>
       <span class="h-cifra">48<small>%</small></span>
@@ -108,9 +108,9 @@
       <p>La deuda de Salinas pesa sobre todo en TV Azteca y Totalplay, que pierden dinero la mayoría de los años.</p>
     </li>
     <li>
-      <span class="h-cifra">35<small>%</small></span>
+      <span class="h-cifra">34<small>%</small></span>
       <h3>El Estado cobra lo normal, sobre minas que antes eran suyas.</h3>
-      <p>De cada 100 pesos de excedente de operación, el <a class="termino" data-t="estado">Estado</a> se lleva en impuestos, derechos y regalías 28 en BAL, 35 en Grupo México y 46 en Salinas. Para Grupo México, 35 es lo que pagaría cualquier empresa grande, pero es poco para una mina: en los países mineros que más cobran, el total ronda 40 a 50 (con cuentas no del todo comparables).</p>
+      <p>De cada 100 pesos de excedente de operación, el <a class="termino" data-t="estado">Estado</a> se lleva en impuesto a la utilidad 24 en BAL, 26 en FEMSA, 32 en Grupo México y 41 en Salinas. Si se suman los derechos y regalías de las empresas que los separan, Grupo México llega a 34. Para Grupo México, 34 es lo que pagaría cualquier empresa grande, pero es poco para una mina: en los países mineros que más cobran, el total ronda 40 a 50 (con cuentas no del todo comparables).</p>
       <p>Hay algo más de fondo. Sus minas de La Caridad y Cananea y su ferrocarril eran del Estado hasta que se privatizaron, entre 1988 y 1997. <em>Inferencia:</em> lo que dejan esas minas es en buena parte <a class="termino" data-t="renta">renta</a>, porque viene de la riqueza del yacimiento y del precio del cobre, no de producir más. Lo que cambió no es cuánto cobra el Estado en impuestos, sino quién se queda con esa renta.</p>
     </li>
     <li>
@@ -192,7 +192,7 @@
 
   // cifras: una por grupo; los que no tienen dato muestran una raya
   document.getElementById("cifras").innerHTML = todos.map(g => {
-    const v = g.medidas?.brazo_pct_activos_ultimo;
+    const v = g.medidas?.brazo_pct_exc_oper;
     return `<a class="cifra" href="${P.enlaceGrupo(g)}" style="--cg:var(--c-${g.id})"><span class="numero">${v == null ? "—" : Math.round(v) + "<small>%</small>"}</span>` +
       `<span class="quien">${esc(g.nombre)}</span><span class="que">${v == null ? esc(P.estadoTexto(g) || "sin dato") : esc(g.forma || "")}</span></a>`;
   }).join("");

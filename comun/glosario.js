@@ -94,7 +94,7 @@
       llano: "Las empresas del grupo que viven de prestar o administrar dinero: bancos, aseguradoras, afores.",
       que: "Las empresas del grupo cuyo negocio es el dinero: bancos, aseguradoras, administradoras de pensiones, financieras.",
       informes: "Información por segmentos de los reportes anuales.",
-      tratamiento: "Medimos su peso en activos, ingresos y excedente, en la serie más larga posible." },
+      tratamiento: "Medimos su peso por su parte en el excedente de operación y en la utilidad, su patrimonio, los dividendos que le pasa a la familia y el crédito que le da al resto del grupo. No por sus activos: los de un banco y los de una empresa no se suman (los activos van por separado)." },
     { id: "reservas", termino: "Reservas", cat: "Circuitos y formas",
       llano: "Dinero que una aseguradora o una administradora de pensiones debe apartar por ley para pagar lo que promete.",
       que: "Dinero que una aseguradora o una administradora de pensiones aparta para pagar los seguros y pensiones que promete. Mientras tanto, lo invierte.",

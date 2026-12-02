@@ -493,17 +493,17 @@
     {
      "nombre": "Estado",
      "valores": [
-      50.9,
+      45.3,
+      43.7,
       47.9,
-      49.8,
-      29.1,
-      33.1,
-      39.7,
-      35.3,
+      26.2,
+      29.6,
+      34.9,
+      32.3,
+      30.6,
+      28.7,
       35.2,
-      31.2,
-      37.1,
-      34.4
+      32.5
      ],
      "acento": true
     },
@@ -771,10 +771,10 @@
   "No tiene banco ni lo necesita. Guarda parte de lo que gana en efectivo, 9,260 millones de dólares en 2025, y ese dinero guardado le paga a su vez 440 millones de dólares al año en intereses. Otra parte se reparte entre los dueños como [[dividendos|dividendos]]: 60% de las acciones son de la familia Larrea."
  ],
  "medidas": {
-  "brazo_pct_activos_ultimo": 0.0,
+  "brazo_pct_exc_oper": 0.0,
   "salarios_pct_bruto": 14.6,
   "acreedores_pct_exc_oper": 6.4,
-  "estado_pct_exc_oper": 34.7,
+  "estado_pct_exc_oper": 31.7,
   "pagos_familia_pct_exc_oper": 0.1,
   "inversion_pct_exc_oper": 26.6,
   "reparto_pct_un": 57.8

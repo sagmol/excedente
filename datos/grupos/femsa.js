@@ -675,7 +675,7 @@
   "Además compra y vende negocios. Entre 2023 y 2025 vendió su parte de Heineken por 140,820 millones de pesos, y en 2024–2025 repartió 92,779 millones entre sus accionistas en [[dividendos|dividendos]] y [[recompras|recompras]]. Cerca de 35 de cada 100 pesos de dividendos llegan al fideicomiso que controla la empresa."
  ],
  "medidas": {
-  "brazo_pct_activos_ultimo": 0.0,
+  "brazo_pct_exc_oper": null,
   "salarios_pct_bruto": 53.6,
   "acreedores_pct_exc_oper": 19.2,
   "estado_pct_exc_oper": 26.4,

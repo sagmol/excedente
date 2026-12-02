@@ -66,9 +66,9 @@
   },
   {
    "dt": "Negocio financiero",
-   "dd": "80",
+   "dd": "41",
    "sufijo": "%",
-   "p": "de los activos de Elektra (2025)"
+   "p": "de la utilidad de operación de Elektra (2018–2025)"
   },
   {
    "dt": "Créditos personales",
@@ -153,7 +153,7 @@
    "titulo": "La tienda se volvió un canal de crédito",
    "destacado": "En 2002 el 69% de las ventas de mercancía de Elektra eran a crédito en abonos semanales. Banco Azteca, abierto ese año, formalizó ese circuito.",
    "texto": [
-    "El negocio financiero pasó de 20% de los ingresos de Elektra en 2002 a 64% en 2025, y es 80% de sus activos. Las comisiones y servicios, donde entran las remesas, ya superan al comercio."
+    "El negocio financiero genera 41% de la utilidad de operación de Elektra en 2018–2025 (53% en 2025). Las comisiones y servicios, donde entran las remesas, ya superan al comercio."
    ],
    "grafica": "auto_destinos"
   },
@@ -298,11 +298,11 @@
   "Por eso, de cada 100 pesos de [[excedente-bruto|excedente bruto]] de Elektra (lo que le queda después de pagar la mercancía y los demás insumos), entre 55 y 64 vienen de los intereses que cobra a esos hogares. Vender refrigeradores, motos y celulares aporta solo 13 a 15."
  ],
  "medidas": {
-  "brazo_pct_activos_ultimo": 80.2,
+  "brazo_pct_exc_oper": 41.0,
   "salarios_pct_bruto": 34.3,
   "acreedores_pct_exc_oper": 48.0,
-  "estado_pct_exc_oper": 45.6,
-  "pagos_familia_pct_exc_oper": 11.3,
+  "estado_pct_exc_oper": 41.2,
+  "pagos_familia_pct_exc_oper": 13.2,
   "inversion_pct_exc_oper": 148.7,
   "reparto_pct_un": null
  },
@@ -2003,16 +2003,16 @@
     {
      "nombre": "Estado",
      "valores": [
-      25.0,
-      45.1,
-      46.1,
-      42.8,
-      5.9,
-      40.4,
-      5.1,
-      52.0,
-      -15.7,
-      144.0
+      22.1,
+      42.2,
+      42.7,
+      38.6,
+      -10.5,
+      37.8,
+      0.3,
+      46.2,
+      -18.9,
+      140.5
      ],
      "acento": true
     },
