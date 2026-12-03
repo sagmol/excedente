@@ -389,7 +389,7 @@ window.EXCEDENTE = {
     "acreedores_pct_exc_oper": 23.8,
     "estado_pct_exc_oper": 23.4,
     "pagos_familia_pct_exc_oper": null,
-    "inversion_pct_exc_oper": 87.4,
+    "inversion_pct_exc_oper": 84.8,
     "reparto_pct_un": 43.5
    },
    "periodos": {

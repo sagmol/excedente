@@ -108,7 +108,7 @@
    },
    {
     "t": "Acumula invirtiendo, y crece como familia de emisoras.",
-    "d": "AMX, Carso y Frisco reinvierten 87.4% de su excedente de operación, y solo 3.2% de la inversión es compra de empresas. Cuando un negocio pesa lo suficiente, se escinde y cotiza aparte con la misma familia en el control: Telmex (1996), IDEAL (2005), Frisco (2010) y las torres (2015, 2022). Los inmuebles de Carso siguieron otro camino: escindidos en 2010, en 2015 CEC compró a los minoritarios y los sacó de bolsa."
+    "d": "AMX, Carso, Frisco e IDEAL reinvierten 84.8% de su excedente de operación, y solo 3.1% de la inversión es compra de empresas. Cuando un negocio pesa lo suficiente, se escinde y cotiza aparte con la misma familia en el control: Telmex (1996), IDEAL (2005), Frisco (2010) y las torres (2015, 2022). Los inmuebles de Carso siguieron otro camino: escindidos en 2010, en 2015 CEC compró a los minoritarios y los sacó de bolsa."
    }
   ],
   "control": {
@@ -267,7 +267,7 @@
    }
   },
   "sistema": {
-   "destacado": "Con AMX, Slim es el segundo grupo que más le paga a los acreedores (24% del excedente de operación; Salinas, 48%) y uno de los que más reinvierte (87%). Su brazo financiero pesa poco en el agregado (13%), y 49% sin AMX.",
+   "destacado": "Con AMX, Slim es el segundo grupo que más le paga a los acreedores (24% del excedente de operación; Salinas, 48%) y uno de los que más reinvierte (85%). Su brazo financiero pesa poco en el agregado (13%), y 49% sin AMX.",
    "aparte": {
     "titulo": "Los intereses que se quedan en casa",
     "texto": [
@@ -277,10 +277,11 @@
    }
   },
   "acumulacion": {
-   "destacado": "108 movimientos de 1965 a 2025: 47 compras, 13 de ellas fuera de México, y 21 ventas. AMX, Carso y Frisco reinvierten 87.4% de su excedente de operación, y solo 3.2% de la inversión es compra de empresas.",
+   "destacado": "108 movimientos de 1965 a 2025: 47 compras, 13 de ellas fuera de México, y 21 ventas. AMX, Carso, Frisco e IDEAL reinvierten 84.8% de su excedente de operación, y solo 3.1% de la inversión es compra de empresas.",
    "texto": [
-    "Concentración, no centralización. AMX hace 93.7% de la inversión, casi toda en red y espectro: invirtió más que su excedente de operación en 2018 y 2019 (108.8% y 105.6%) y desde 2024 baja a 72.6% y 68.3%. <em>Inferencia:</em> el excedente que antes iba a la red empieza a ir a recompras y dividendos.",
+    "Concentración, no centralización. AMX hace 90.9% de la inversión, casi toda en red y espectro: invirtió más que su excedente de operación en 2018 y 2019 (108.8% y 105.6%) y desde 2024 baja a 72.6% y 68.3%. <em>Inferencia:</em> el excedente que antes iba a la red empieza a ir a recompras y dividendos.",
     "AMX compra afuera y en su negocio: Telekom Austria, Guatemala, Nextel Brasil, el negocio móvil de Oi y Claro Chile, y luego la parte de sus socios. Carso compra en México a otros grupos (Elementia y Fortaleza a Kaluz en 2022, PetroBal a Grupo BAL en 2024) y se diversifica hacia materiales de construcción y petróleo.",
+    "IDEAL invierte en sus concesiones: 42.9% de su excedente de operación, con un máximo en 2024 (70.7%). Su venta de subsidiarias de 2020 (6,040.9 millones) no cuenta como venta: son traspasos a Inbursa (readaptación social) y a Carso (IDEAL Panamá).",
     "Carso cerró ocho líneas de negocio, pero tres de esas salidas fueron escisiones que se quedaron en la familia: Telmex, CompUSA y la minería. <em>Inferencia:</em> el conglomerado crece como familia de emisoras. Cuando un negocio pesa lo suficiente, se escinde y cotiza aparte con la misma familia en el control. Los inmuebles se escindieron en 2010 y en 2015 pasaron casi enteros a la familia (Inmuebles Carso). Por eso hay 18 movimientos «reorganiza», que no se cuentan como compras ni como ventas."
    ]
   },
@@ -288,7 +289,7 @@
    "destacado": "Una telefónica endeudada en divisas que concentra su propiedad con recompras, con un banco como tesorería del conglomerado (forma provisional).",
    "texto": [
     "<b>¿Desplazamiento hacia la ganancia financiera?</b> Depende de qué se mire. Con AMX, no: el banco produce 12.7% del excedente y 18.7% de la utilidad, y da 6.9% de los dividendos que llegan a la familia. Sin AMX, en buena parte: Inbursa produce 48.9% del excedente de las otras cuatro emisoras y 54.3% de su utilidad, y da 34.0% de sus dividendos a la familia.",
-    "<b>¿Reparto al accionista y deuda creciente (Powell, Zeolla-Santarcangelo)?</b> En parte. La deuda pesa: los acreedores se llevan casi una cuarta parte del excedente, casi todo por AMX. Hay recompras: 0.5 veces los dividendos. Pero el grupo retiene 56.5% de su utilidad, y AMX, Carso y Frisco reinvierten 87.4% de su excedente de operación. No deja de invertir para repartir.",
+    "<b>¿Reparto al accionista y deuda creciente (Powell, Zeolla-Santarcangelo)?</b> En parte. La deuda pesa: los acreedores se llevan casi una cuarta parte del excedente, casi todo por AMX. Hay recompras: 0.5 veces los dividendos. Pero el grupo retiene 56.5% de su utilidad, y AMX, Carso, Frisco e IDEAL reinvierten 84.8% de su excedente de operación. No deja de invertir para repartir.",
     "<em>Inferencia:</em> la recompra tiene otro sentido que en la literatura. No reparte efectivo a la familia, sino que le concentra la propiedad, y se parece más a la salida de bolsa gradual de Salinas que al reparto al accionista disperso. El banco cierra el círculo: el dinero que una rama paga como seguro o como interés lo cobra otra rama del mismo dueño."
    ]
   },
@@ -301,7 +302,7 @@
    "La participación de la familia en AMX antes de 2022, que se reconstruye con fechas distintas (reportes 13D/13G ante la SEC).",
    "Los salarios de AMX e Inbursa: sin ellos, salarios ÷ excedente bruto solo describe a Carso, Frisco e IDEAL.",
    "El sobreprecio en las ventas de Carso a AMX, que diría si el autoabastecimiento transfiere excedente. No se publica.",
-   "Las compras de AMX antes de 2014 (20-F de 2005–2013) y los flujos de inversión de Inbursa 2018–2021 e IDEAL 2017–2020 (IDEAL ya está en el agregado, pero no en la inversión).",
+   "Las compras de AMX antes de 2014 (20-F de 2005–2013) y los flujos de inversión de Inbursa 2018–2021 (escaneados).",
    "Cuántas acciones de IDEAL tiene la Fundación Carlos Slim: por eso los dividendos de IDEAL a la familia son una cota superior.",
    "Las series están en pesos nominales; falta deflactarlas."
   ],
@@ -740,7 +741,7 @@
   "acreedores_pct_exc_oper": 23.8,
   "estado_pct_exc_oper": 23.4,
   "pagos_familia_pct_exc_oper": null,
-  "inversion_pct_exc_oper": 87.4,
+  "inversion_pct_exc_oper": 84.8,
   "reparto_pct_un": 43.5
  },
  "cascada": {
