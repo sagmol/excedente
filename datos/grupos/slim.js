@@ -277,7 +277,7 @@
    }
   },
   "acumulacion": {
-   "destacado": "108 movimientos de 1965 a 2025: 47 compras, 13 de ellas fuera de México, y 21 ventas. AMX, Carso, Frisco e IDEAL reinvierten 84.8% de su excedente de operación, y solo 3.1% de la inversión es compra de empresas.",
+   "destacado": "110 movimientos de 1965 a 2025: 47 compras, 13 de ellas fuera de México, y 21 ventas. AMX, Carso, Frisco e IDEAL reinvierten 84.8% de su excedente de operación, y solo 3.1% de la inversión es compra de empresas.",
    "texto": [
     "Concentración, no centralización. AMX hace 90.9% de la inversión, casi toda en red y espectro: invirtió más que su excedente de operación en 2018 y 2019 (108.8% y 105.6%) y desde 2024 baja a 72.6% y 68.3%. <em>Inferencia:</em> el excedente que antes iba a la red empieza a ir a recompras y dividendos.",
     "AMX compra afuera y en su negocio: Telekom Austria, Guatemala, Nextel Brasil, el negocio móvil de Oi y Claro Chile, y luego la parte de sus socios. Carso compra en México a otros grupos (Elementia y Fortaleza a Kaluz en 2022, PetroBal a Grupo BAL en 2024) y se diversifica hacia materiales de construcción y petróleo.",
@@ -1678,6 +1678,16 @@
   },
   {
    "a": 2020,
+   "t": "PIRS (centros de readaptación social)",
+   "d": "Capital Inbursa (consolidada por Sinca Inbursa) adquiere 99.908% de Promotora de Infraestructura de Readaptación Social y subsidiarias; la mantiene como activo disponible para la venta, para separarla por escisión de Sinca Inbursa (ver IDEAL 2020)",
+   "lugar": "México",
+   "tipo": "otro",
+   "forma": "reorganiza",
+   "monto": "",
+   "dato": "dato"
+  },
+  {
+   "a": 2020,
    "t": "IDEAL",
    "d": "Oferta pública de los fondos para adquirir el 40% del capital (acuerdo del 27-nov-2019); desde el 16-abr-2020 el control es compartido",
    "lugar": "México",
@@ -1694,6 +1704,16 @@
    "tipo": "otro",
    "forma": "reorganiza",
    "monto": "151 USD",
+   "dato": "dato"
+  },
+  {
+   "a": 2020,
+   "t": "PIRS (centros de readaptación social)",
+   "d": "Vende a Capital Inbursa, parte relacionada, el sector de readaptación social (PIRS), en febrero de 2020, por $5,785 millones (ver Inbursa 2020)",
+   "lugar": "México",
+   "tipo": "otro",
+   "forma": "reorganiza",
+   "monto": "5,785 MXN millones",
    "dato": "dato"
   },
   {
