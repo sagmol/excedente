@@ -736,7 +736,7 @@
  ],
  "medidas": {
   "brazo_pct_exc_oper": 12.7,
-  "salarios_pct_bruto": null,
+  "salarios_pct_bruto": 31.1,
   "acreedores_pct_exc_oper": 23.8,
   "estado_pct_exc_oper": 23.4,
   "pagos_familia_pct_exc_oper": null,

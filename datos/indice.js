@@ -108,6 +108,7 @@ window.EXCEDENTE = {
     "inversion_pct_exc_oper": 26.6,
     "reparto_pct_un": 57.8
    },
+   "periodos": {},
    "tiene_datos": true
   },
   {
@@ -178,6 +179,7 @@ window.EXCEDENTE = {
     "inversion_pct_exc_oper": 69.6,
     "reparto_pct_un": 43.5
    },
+   "periodos": {},
    "tiene_datos": true
   },
   {
@@ -248,6 +250,7 @@ window.EXCEDENTE = {
     "inversion_pct_exc_oper": 148.7,
     "reparto_pct_un": null
    },
+   "periodos": {},
    "tiene_datos": true
   },
   {
@@ -318,6 +321,7 @@ window.EXCEDENTE = {
     "inversion_pct_exc_oper": 78.3,
     "reparto_pct_un": 69.6
    },
+   "periodos": {},
    "tiene_datos": true
   },
   {
@@ -381,12 +385,15 @@ window.EXCEDENTE = {
    ],
    "medidas": {
     "brazo_pct_exc_oper": 12.7,
-    "salarios_pct_bruto": null,
+    "salarios_pct_bruto": 31.1,
     "acreedores_pct_exc_oper": 23.8,
     "estado_pct_exc_oper": 23.4,
     "pagos_familia_pct_exc_oper": null,
     "inversion_pct_exc_oper": 87.4,
     "reparto_pct_un": 43.5
+   },
+   "periodos": {
+    "salarios_pct_bruto": "2019–2025"
    },
    "tiene_datos": true
   }
