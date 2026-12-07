@@ -13,10 +13,10 @@
  "fuente_sintesis": "12_grupo_carso/SINTESIS.md",
  "periodo_cascada": "2019–2025",
  "nota": "Actualizada el 2026-12-03: IDEAL entra al perímetro principal (control familiar acotado). La forma es provisional.",
- "forma": "Un banco como tesorería",
- "forma_larga": "Telefónica endeudada en divisas que concentra su propiedad con recompras, con un banco como tesorería del conglomerado",
+ "forma": "Tarifas de América Móvil",
+ "forma_larga": "Tarifas de telecomunicaciones de América Móvil → acreedores, Estado y, por dividendos, la familia; Carso, Inbursa, Frisco e IDEAL son piezas del conglomerado",
  "titulo": "La telefónica y su banco",
- "tesis": "Con América Móvil es una telefónica endeudada en divisas. Sin ella, un banco con una industria al lado. El banco no es el motor: es la tesorería.",
+ "tesis": "Con América Móvil es una telefónica endeudada en divisas. Sin ella, un banco con una industria al lado. Que el banco sea la tesorería del conglomerado es hipótesis.",
  "cifra": {
   "valor": "74.1",
   "unidad": "% del excedente de operación",
@@ -24,13 +24,13 @@
   "tipo": "dato"
  },
  "portada": {
-  "resumen": "Son dos conglomerados encimados. América Móvil genera 74.1% del excedente de operación de las cinco emisoras, y su deuda en divisas hace que los acreedores se lleven casi una cuarta parte. Sin AMX, Inbursa genera 48.9% del excedente de Carso, Inbursa, Frisco e IDEAL. A la familia le llegaron 163,924 millones de pesos en dividendos, 79.6% de AMX, y las recompras de AMX le subieron su parte de 60.4% a 70.5% sin pasarle efectivo.",
-  "inferencia": "el banco no es el motor del conglomerado, sino su tesorería."
+  "resumen": "Son dos conglomerados encimados. América Móvil genera 74.1% del excedente de operación de las cinco emisoras, y su deuda en divisas hace que los acreedores se lleven casi una cuarta parte. Sin AMX, Inbursa genera 48.9% del excedente de Carso, Inbursa, Frisco e IDEAL. A la familia le llegaron 163,924 millones de pesos en dividendos, 79.6% de AMX, y su parte de AMX subió de 60.4% a 70.5% mientras AMX recompraba.",
+  "inferencia": "hipótesis: el banco no es el motor del conglomerado, sino su tesorería; y las recompras le concentran la propiedad a la familia."
  },
  "circuito": {
   "centro": [
-   "banco como",
-   "tesorería"
+   "tarifas de",
+   "América Móvil"
   ],
   "nodos": [
    [
@@ -99,12 +99,12 @@
     "d": "Recibió 163,924 millones en dividendos, 16.5% de la utilidad neta del grupo: 79.6% de AMX, 7.9% de Carso, 6.9% de Inbursa y 5.6% de IDEAL. El brazo financiero da apenas 6.9% de lo que llega a la familia; en BAL, 69%."
    },
    {
-    "t": "Las recompras concentran la propiedad sin pasar efectivo.",
+    "t": "Las recompras pesan: la mitad de los dividendos.",
     "d": "El grupo recompró 137,945 millones, la mitad de lo que pagó en dividendos. Casi todo es de AMX (111,911 millones en 2021–2025), y en esos años la participación de la familia en AMX sube de 60.4% a 70.5%."
    },
    {
     "t": "El dinero circula dentro de casa.",
-    "d": "AMX le compra a Carso la obra y los materiales de su red (67,153 millones), le paga sus seguros a Inbursa (26,929) y el banco le presta a Carso. Para AMX es poco: equivale a 6.5% de su inversión. Para la industria de Carso es mucho: 11.7% de sus ventas de industria y construcción."
+    "d": "AMX le compra a Carso la obra y los materiales de su red (67,153 millones), le paga sus seguros a Inbursa (26,929) y el banco le presta a Carso. Para AMX es poco: equivale a 6.5% de su inversión en activo fijo. Para la industria de Carso es mucho: 11.7% de sus ventas de industria y construcción."
    },
    {
     "t": "Acumula invirtiendo, y crece como familia de emisoras.",
@@ -193,7 +193,7 @@
    ],
    "texto": [
     "Con más de 300 sociedades en unos 40 países, se tomó el único circuito que las cuentas públicas permiten seguir de punta a punta con cifras de las dos partes. La telefónica le compra a Carso la obra y los materiales de su red (67,153 millones en 2018–2025) y le paga sus seguros y fianzas a Inbursa (26,929). El banco le presta a Carso.",
-    "Es asimétrico. Para AMX, comprarle a Carso equivale a 6.5% de su inversión: podría comprarle a cualquiera. Para Carso, la inversión de la telefónica es una demanda asegurada: 11.7% de sus ventas de industria y construcción."
+    "Es asimétrico. Para AMX, comprarle a Carso equivale a 6.5% de su inversión en activo fijo: podría comprarle a cualquiera. Para Carso, la inversión de la telefónica es una demanda asegurada: 11.7% de sus ventas de industria y construcción."
    ],
    "inferencia": "es un mercado cautivo, no una transferencia de excedente medible. El sobreprecio no se publica, y la diferencia de participación de la familia entre Carso (76%) y AMX (70.5%) es de unos 5 puntos.",
    "donde": {
@@ -261,7 +261,7 @@
     "titulo": "¿Las recompras reparten efectivo o concentran la propiedad?",
     "texto": [
      "AMX recompró 111,911 millones en 2021–2025, y la parte de la familia subió de 60.4% a 70.5%. Inbursa, sin dividendos en 2021–2022, recompró 5,706 y 4,539 millones, y la familia pasó de 58.7% a 61.6%.",
-     "<em>Inferencia:</em> la familia no vendió; los demás accionistas sí. Las recompras le suben su parte sin pasarle efectivo, y por eso no se suman a los dividendos.",
+     "No se suman a los dividendos porque no le pasan efectivo a la familia. <em>Hipótesis:</em> la familia no vendió y los demás accionistas sí, así que las recompras le suben su parte; falta la serie de su tenencia.",
      "Hay además un canal que va al revés: la familia sostiene a Frisco. En 2020, Control Empresarial de Capitales (CEC), su vehículo privado, tomó el crédito subordinado que Banco Inbursa le había dado a la minera; al cierre de 2021 eran 10,500 millones al 1.0% en dólares. En 2025 Frisco le pagó 5,717. Los accionistas también pusieron 6,000 millones de capital en 2019 y 8,000 en 2020, cuando el excedente de operación de Frisco era negativo. No se encontró una empresa privada de la familia que cobre a todas las emisoras, como Servicios Corporativos BAL."
     ]
    }
@@ -286,11 +286,11 @@
    ]
   },
   "financiarizacion": {
-   "destacado": "Una telefónica endeudada en divisas que concentra su propiedad con recompras, con un banco como tesorería del conglomerado (forma provisional).",
+   "destacado": "Tarifas de telecomunicaciones de América Móvil → acreedores, Estado y, por dividendos, la familia; Carso, Inbursa, Frisco e IDEAL son piezas del conglomerado. La lectura anterior, «telefónica endeudada en divisas que concentra su propiedad con recompras, con un banco como tesorería», queda como hipótesis.",
    "texto": [
     "<b>¿Desplazamiento hacia la ganancia financiera?</b> Depende de qué se mire. Con AMX, no: el banco produce 12.7% del excedente y 18.7% de la utilidad, y da 6.9% de los dividendos que llegan a la familia. Sin AMX, en buena parte: Inbursa produce 48.9% del excedente de las otras cuatro emisoras y 54.3% de su utilidad, y da 34.0% de sus dividendos a la familia.",
     "<b>¿Reparto al accionista y deuda creciente (Powell, Zeolla-Santarcangelo)?</b> En parte. La deuda pesa: los acreedores se llevan casi una cuarta parte del excedente, casi todo por AMX. Hay recompras: 0.5 veces los dividendos. Pero el grupo retiene 56.5% de su utilidad, y AMX, Carso, Frisco e IDEAL reinvierten 84.8% de su excedente de operación. No deja de invertir para repartir.",
-    "<em>Inferencia:</em> la recompra tiene otro sentido que en la literatura. No reparte efectivo a la familia, sino que le concentra la propiedad, y se parece más a la salida de bolsa gradual de Salinas que al reparto al accionista disperso. El banco cierra el círculo: el dinero que una rama paga como seguro o como interés lo cobra otra rama del mismo dueño."
+    "<em>Hipótesis:</em> la recompra tiene otro sentido que en la literatura. No le reparte efectivo a la familia; si le concentra la propiedad, se parece más a la salida de bolsa gradual de Salinas que al reparto al accionista disperso. El banco cierra el círculo: el dinero que una rama paga como seguro o como interés lo cobra otra rama del mismo dueño."
    ]
   },
   "huecos": [
@@ -628,7 +628,7 @@
      "acento": true
     },
     {
-     "nombre": "de la inversión de AMX",
+     "nombre": "de la inversión en activo fijo de AMX",
      "valores": [
       4.5,
       6.9,
@@ -728,7 +728,7 @@
  },
  "canal": {
   "titulo": "Dividendos de AMX y recompras",
-  "texto": "163,924 millones de pesos a la familia en 2018–2025: 16.5% de la utilidad neta del grupo, 79.6% de AMX. Las recompras de AMX (111,911 millones en 2021–2025) le subieron su parte de 60.4% a 70.5% sin pasarle efectivo."
+  "texto": "163,924 millones de pesos a la familia en 2018–2025: 16.5% de la utilidad neta del grupo, 79.6% de AMX. En 2021–2025 AMX recompró 111,911 millones y la parte de la familia subió de 60.4% a 70.5%; que lo uno explique lo otro es hipótesis."
  },
  "explicacion": [
   "La familia Slim no tiene una sola empresa sino varias que cotizan por separado. La más grande es América Móvil, que vende telefonía e internet en 23 países. Las otras son un banco y aseguradora (Inbursa), un conglomerado de tiendas, fábricas y construcción (Carso), una minera (Frisco) y una concesionaria de autopistas (IDEAL).",
@@ -737,7 +737,7 @@
  ],
  "medidas": {
   "brazo_pct_exc_oper": 12.7,
-  "salarios_pct_bruto": 31.1,
+  "salarios_pct_bruto": null,
   "acreedores_pct_exc_oper": 23.8,
   "estado_pct_exc_oper": 23.4,
   "pagos_familia_pct_exc_oper": null,
@@ -750,108 +750,104 @@
     "t": "Excedente bruto",
     "v": 100.0,
     "total": true,
-    "mdp": 5973958
+    "mdp": 532856
    },
    {
     "t": "Salarios",
-    "v": -2.8,
+    "v": -31.1,
     "estado": false,
     "mdp": -165791
    },
    {
     "t": "Trabajo comprado (contratistas, agentes)",
-    "v": -0.1,
+    "v": -0.7,
     "estado": false,
     "mdp": -3923
    },
    {
     "t": "Gastos de circulación y otros",
-    "v": -50.6,
+    "v": -14.4,
     "estado": false,
-    "mdp": -3021441
+    "mdp": -76730
    },
    {
     "t": "Estado: derechos y contribuciones",
-    "v": -0.0,
+    "v": -0.5,
     "estado": true,
     "mdp": -2408
    },
    {
     "t": "Depreciación",
-    "v": -19.9,
-    "mdp": -1191364
+    "v": -12.8,
+    "mdp": -67974
    },
    {
     "t": "Excedente de operación",
-    "v": 26.6,
+    "v": 40.5,
     "total": true,
-    "mdp": 1589032
+    "mdp": 216030
    },
    {
     "t": "Acreedores, neto",
-    "v": -6.6,
+    "v": -6.4,
     "estado": false,
-    "mdp": -391348
+    "mdp": -33951
    },
    {
     "t": "Asociadas y papeles",
-    "v": 1.1,
+    "v": 0.9,
     "estado": false,
-    "mdp": 65467
+    "mdp": 4638
    },
    {
     "t": "Estado: impuestos a la utilidad",
-    "v": -6.0,
+    "v": -8.5,
     "estado": true,
-    "mdp": -358375
+    "mdp": -45394
    },
    {
     "t": "Utilidad neta",
-    "v": 15.1,
+    "v": 26.5,
     "total": true,
-    "mdp": 904775
+    "mdp": 141324
    },
    {
     "t": "Dividendos a los accionistas de la controladora",
-    "v": -4.1,
-    "mdp": -242134
+    "v": -7.6,
+    "mdp": -40276
    },
    {
     "t": "Dividendos a minoritarios",
-    "v": -0.3,
+    "v": -3.9,
     "mdp": -20791
    },
    {
     "t": "Recompras",
-    "v": -2.3,
-    "mdp": -135898
+    "v": -0.6,
+    "mdp": -3155
    },
    {
     "t": "Retención",
-    "v": 8.5,
+    "v": 14.5,
     "total": true,
-    "mdp": 505951
+    "mdp": 77101
    }
   ],
   "emisoras": [
    "Carso",
-   "Inbursa",
    "Frisco",
-   "AMX",
    "IDEAL"
   ],
   "notas": [
-   "Inbursa: sin dato de salarios; va dentro de otros gastos",
-   "Inbursa: sin dato de depreciación; va dentro de otros gastos",
-   "AMX: sin dato de salarios; va dentro de otros gastos"
+   "El total de la cascada suma Carso, Frisco y IDEAL. Quedan fuera del total, aunque cada una conserva su propia cuenta: Inbursa (brazo financiero: su excedente bruto es margen financiero, otra magnitud); AMX (excedente bruto no comparable)."
   ],
-  "archivo": "sistema/cascada.csv",
+  "archivo": "sistema/cascada_homogenea.csv",
   "resumen": {
-   "bruto": 5973958,
-   "salarios_pct": null,
-   "acreedores_pct": 6.6,
-   "estado_pct": 6.0,
-   "un_pct": 15.1
+   "bruto": 532856,
+   "salarios_pct": 31.1,
+   "acreedores_pct": 6.4,
+   "estado_pct": 9.0,
+   "un_pct": 26.5
   },
   "periodo": "2019–2025"
  },

@@ -116,7 +116,8 @@
         el("line", { x1: x0, x2: x1, y1: yy, y2: yy, class: "g-carril" }, s);
         el("text", { x: lab ? 0 : x0, y: lab ? yy - 3 : top + 14, class: "g-medida" }, s, f.medida);
         el("text", { x: lab ? 0 : x0, y: lab ? yy + 13 : top + 29, class: "g-detalle" }, s, f.detalle);
-        const vals = lista.map(g => ({ g, v: g.medidas[f.id], p: (g.periodos || {})[f.id] })).filter(d => d.v != null).sort((a, b) => a.v - b.v);
+        const ac = g => (g.aclaraciones || {})[f.id];   // fase B: D2 (solo una emisora o sin medida del conglomerado), cotas, D7
+        const vals = lista.map(g => ({ g, v: g.medidas[f.id], p: (g.periodos || {})[f.id], a: ac(g) })).filter(d => d.v != null).sort((a, b) => a.v - b.v);
         const sinDato = lista.filter(g => g.medidas[f.id] == null);
         const extremos = new Set([vals[0]?.g.id, vals[vals.length - 1]?.g.id]);
         let ultimo = -1e9, nivel = 0;
@@ -124,16 +125,17 @@
           const px = x(Math.min(d.v, max)), es = d.g.id === resaltar;
           const clase = es ? "g-dot g-resaltado" : pocos ? "g-dot" : "g-dot g-gris";
           const c = el("circle", { cx: px, cy: yy, r: es ? 7 : pocos ? 6 : 4.5, class: clase, style: pocos || es ? `fill:var(--c-${d.g.id})` : "" }, s);
-          el("title", {}, c, `${d.g.nombre}: ${P.fmtPct(d.v)}` + (d.p ? ` (${d.p})` : ""));
+          el("title", {}, c, `${d.g.nombre}: ${P.fmtPct(d.v)}` + (d.p ? ` (${d.p})` : "") + (d.a ? `. ${d.a.largo}` : ""));
           if (pocos || es || extremos.has(d.g.id)) {
             nivel = px - ultimo < 46 ? nivel + 1 : 0; ultimo = px;
             el("text", { x: px, y: yy - 11 - nivel * 13, "text-anchor": "middle", class: "g-dot-valor" + (es ? " g-fuerte" : ""), style: pocos || es ? `fill:var(--c-${d.g.id})` : "" }, s,
-              `${d.g.sigla || d.g.nombre} ${P.fmtPct(d.v)}` + (d.p ? "*" : ""));
+              `${d.g.sigla || d.g.nombre} ${P.fmtPct(d.v)}` + (d.p ? "*" : "") + (d.a ? "†" : ""));
           }
         });
         // fase B (2026-12-03): las cifras con periodo propio llevan «*» y aquí su periodo
         const propios = vals.filter(d => d.p).map(d => `*${d.g.sigla || d.g.nombre}: ${d.p}`);
-        const pie = (sinDato.length ? ["s/d: " + sinDato.map(g => g.sigla || g.nombre).join(", ")] : []).concat(propios);
+        const acl = lista.filter(ac).map(g => `†${g.sigla || g.nombre}: ${ac(g).corto}`);
+        const pie = (sinDato.length ? ["s/d: " + sinDato.map(g => g.sigla || g.nombre).join(", ")] : []).concat(propios, acl);
         if (pie.length) el("text", { x: x1, y: yy + 17, "text-anchor": "end", class: "g-detalle" }, s, pie.join(" · "));
       });
       cont.replaceChildren(s);

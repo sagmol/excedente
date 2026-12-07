@@ -108,6 +108,7 @@ window.EXCEDENTE = {
     "inversion_pct_exc_oper": 26.6,
     "reparto_pct_un": 57.8
    },
+   "aclaraciones": {},
    "periodos": {},
    "tiene_datos": true
   },
@@ -155,7 +156,7 @@ window.EXCEDENTE = {
      "afore: 1.6 billones administrados",
      "358,014 mdp en 2025",
      "78–97% de las reservas",
-     "~20 mil mdp en 2025, inferencia"
+     "~20 mil mdp en 2025, estimación"
     ],
     "salida": "dividendos + cuota a SCB",
     "palabra": "ahorro forzoso"
@@ -178,6 +179,12 @@ window.EXCEDENTE = {
     "pagos_familia_pct_exc_oper": 6.8,
     "inversion_pct_exc_oper": 69.6,
     "reparto_pct_un": 43.5
+   },
+   "aclaraciones": {
+    "salarios_pct_bruto": {
+     "corto": "cota inferior",
+     "largo": "cota inferior: los salarios de Profuturo son parciales"
+    }
    },
    "periodos": {},
    "tiene_datos": true
@@ -234,7 +241,7 @@ window.EXCEDENTE = {
    "nota": null,
    "canal": {
     "titulo": "Recompras → salida de bolsa",
-    "texto": "Elektra recompró 19,750 millones y pagó 8,803 de dividendos en 2016–2025. Las recompras subieron la parte de la familia sin que pusiera dinero."
+    "texto": "Elektra recompró 19,750 millones y pagó 8,803 de dividendos en 2016–2025. Que las recompras subieran la parte de la familia sin que pusiera dinero es hipótesis."
    },
    "explicacion": [
     "Muchas familias de ingresos bajos cobran en una tienda Elektra las remesas que les mandan sus parientes desde Estados Unidos. Una parte de ese dinero se queda depositada en Banco Azteca, que está dentro de la misma tienda.",
@@ -245,10 +252,28 @@ window.EXCEDENTE = {
     "brazo_pct_exc_oper": 41.0,
     "salarios_pct_bruto": 34.3,
     "acreedores_pct_exc_oper": 48.0,
-    "estado_pct_exc_oper": 41.2,
+    "estado_pct_exc_oper": 20.3,
     "pagos_familia_pct_exc_oper": 13.2,
     "inversion_pct_exc_oper": 148.7,
     "reparto_pct_un": null
+   },
+   "aclaraciones": {
+    "brazo_pct_exc_oper": {
+     "corto": "solo Elektra",
+     "largo": "no se tiene para el conglomerado (Totalplay: la base son los segmentos de Elektra; esta emisora no entra en ella); por emisora: Elektra 41%"
+    },
+    "salarios_pct_bruto": {
+     "corto": "solo Elektra",
+     "largo": "no se tiene para el conglomerado (Totalplay: no separa el excedente bruto (no entra a la cascada)); por emisora: Elektra 34%"
+    },
+    "estado_pct_exc_oper": {
+     "corto": "sin el impuesto extraordinario de Elektra 2025; con él, 41%",
+     "largo": "sin 23,260.7 millones de Elektra 2025 (impuesto del 4T-2025 que Elektra atribuye a la provisión por créditos fiscales de ISR de 2008 y 2010–2013, pago extraordinario). Con ellos, 41%."
+    },
+    "pagos_familia_pct_exc_oper": {
+     "corto": "solo Elektra",
+     "largo": "no se tiene para el conglomerado (Totalplay: sus pagos a empresas privadas de la familia no se miden); por emisora: Elektra 13%"
+    }
    },
    "periodos": {},
    "tiene_datos": true
@@ -321,6 +346,7 @@ window.EXCEDENTE = {
     "inversion_pct_exc_oper": 78.3,
     "reparto_pct_un": 69.6
    },
+   "aclaraciones": {},
    "periodos": {},
    "tiene_datos": true
   },
@@ -332,9 +358,9 @@ window.EXCEDENTE = {
    "color": "#5b4b8a",
    "orden": 5,
    "estado": "publicado",
-   "forma": "Un banco como tesorería",
-   "forma_larga": "Telefónica endeudada en divisas que concentra su propiedad con recompras, con un banco como tesorería del conglomerado",
-   "tesis": "Con América Móvil es una telefónica endeudada en divisas. Sin ella, un banco con una industria al lado. El banco no es el motor: es la tesorería.",
+   "forma": "Tarifas de América Móvil",
+   "forma_larga": "Tarifas de telecomunicaciones de América Móvil → acreedores, Estado y, por dividendos, la familia; Carso, Inbursa, Frisco e IDEAL son piezas del conglomerado",
+   "tesis": "Con América Móvil es una telefónica endeudada en divisas. Sin ella, un banco con una industria al lado. Que el banco sea la tesorería del conglomerado es hipótesis.",
    "cifra": {
     "valor": "74.1",
     "unidad": "% del excedente de operación",
@@ -343,8 +369,8 @@ window.EXCEDENTE = {
    },
    "circuito": {
     "centro": [
-     "banco como",
-     "tesorería"
+     "tarifas de",
+     "América Móvil"
     ],
     "nodos": [
      [
@@ -376,7 +402,7 @@ window.EXCEDENTE = {
    "nota": "Actualizada el 2026-12-03: IDEAL entra al perímetro principal (control familiar acotado). La forma es provisional.",
    "canal": {
     "titulo": "Dividendos de AMX y recompras",
-    "texto": "163,924 millones de pesos a la familia en 2018–2025: 16.5% de la utilidad neta del grupo, 79.6% de AMX. Las recompras de AMX (111,911 millones en 2021–2025) le subieron su parte de 60.4% a 70.5% sin pasarle efectivo."
+    "texto": "163,924 millones de pesos a la familia en 2018–2025: 16.5% de la utilidad neta del grupo, 79.6% de AMX. En 2021–2025 AMX recompró 111,911 millones y la parte de la familia subió de 60.4% a 70.5%; que lo uno explique lo otro es hipótesis."
    },
    "explicacion": [
     "La familia Slim no tiene una sola empresa sino varias que cotizan por separado. La más grande es América Móvil, que vende telefonía e internet en 23 países. Las otras son un banco y aseguradora (Inbursa), un conglomerado de tiendas, fábricas y construcción (Carso), una minera (Frisco) y una concesionaria de autopistas (IDEAL).",
@@ -385,16 +411,20 @@ window.EXCEDENTE = {
    ],
    "medidas": {
     "brazo_pct_exc_oper": 12.7,
-    "salarios_pct_bruto": 31.1,
+    "salarios_pct_bruto": null,
     "acreedores_pct_exc_oper": 23.8,
     "estado_pct_exc_oper": 23.4,
     "pagos_familia_pct_exc_oper": null,
     "inversion_pct_exc_oper": 84.8,
     "reparto_pct_un": 43.5
    },
-   "periodos": {
-    "salarios_pct_bruto": "2019–2025"
+   "aclaraciones": {
+    "salarios_pct_bruto": {
+     "corto": "sin medida del conglomerado",
+     "largo": "no se tiene para el conglomerado (AMX: excedente bruto no comparable; Inbursa: no separa los salarios); por emisora: Carso 39%; Frisco 24%; IDEAL 6%"
+    }
    },
+   "periodos": {},
    "tiene_datos": true
   }
  ]

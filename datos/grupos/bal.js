@@ -23,7 +23,7 @@
  },
  "portada": {
   "resumen": "Las reservas de GNP y Profuturo Pensiones pasaron de 124 a 358 mil millones de pesos entre 2015 y 2025; entre 78% y 97% está en deuda del gobierno. Peñoles produce el excedente y se mueve con los metales; el brazo financiero lo estabiliza.",
-  "inferencia": "unos 20 mil millones de su excedente de 2025 son intereses que paga el presupuesto público."
+  "inferencia": "estimación: unos 20 mil millones de su excedente de 2025 son intereses que paga el presupuesto público (la fórmula no separa intereses de valuación)."
  },
  "circuito": {
   "centro": [
@@ -52,7 +52,7 @@
    "afore: 1.6 billones administrados",
    "358,014 mdp en 2025",
    "78–97% de las reservas",
-   "~20 mil mdp en 2025, inferencia"
+   "~20 mil mdp en 2025, estimación"
   ],
   "salida": "dividendos + cuota a SCB",
   "palabra": "ahorro forzoso"
@@ -92,7 +92,7 @@
    },
    {
     "t": "Es una financiarización «como acreedor».",
-    "d": "El grupo casi no debe: los acreedores se llevan 13% de su excedente de operación. <em>Inferencia:</em> una parte creciente de su excedente son intereses que paga el presupuesto público (unos 20 mil millones en 2025) y comisiones sobre el ahorro obligatorio."
+    "d": "El grupo casi no debe: los acreedores se llevan 14% de su excedente de operación (2018–2025). <em>Estimación:</em> una parte de su excedente son intereses que paga el presupuesto público (unos 20 mil millones en 2025, con una fórmula que no separa intereses de valuación) y comisiones sobre el ahorro obligatorio."
    },
    {
     "t": "La familia cobra por dos canales de tamaño parecido.",
@@ -324,105 +324,103 @@
     "t": "Excedente bruto",
     "v": 100.0,
     "total": true,
-    "mdp": 871913
+    "mdp": 579887
    },
    {
     "t": "Salarios",
-    "v": -16.2,
+    "v": -18.1,
     "estado": false,
-    "mdp": -141552
+    "mdp": -104681
    },
    {
     "t": "Trabajo comprado (contratistas, agentes)",
-    "v": -25.6,
+    "v": -15.5,
     "estado": false,
-    "mdp": -223173
+    "mdp": -89777
    },
    {
     "t": "Gastos de circulación y otros",
-    "v": -14.7,
+    "v": -14.6,
     "estado": false,
-    "mdp": -128560
+    "mdp": -84675
    },
    {
     "t": "Estado: derechos y contribuciones",
-    "v": -1.2,
+    "v": -1.3,
     "estado": true,
-    "mdp": -10271
+    "mdp": -7593
    },
    {
     "t": "Cuota a Servicios Corporativos BAL",
-    "v": -1.7,
+    "v": -1.6,
     "familia": true,
-    "mdp": -14694
+    "mdp": -9319
    },
    {
     "t": "Depreciación",
-    "v": -15.6,
-    "mdp": -136377
+    "v": -22.7,
+    "mdp": -131386
    },
    {
     "t": "Excedente de operación",
-    "v": 24.9,
+    "v": 26.3,
     "total": true,
-    "mdp": 217287
+    "mdp": 152456
    },
    {
     "t": "Acreedores, neto",
-    "v": -3.5,
+    "v": -4.8,
     "estado": false,
-    "mdp": -30186
+    "mdp": -27691
    },
    {
     "t": "Asociadas y papeles",
-    "v": 0.4,
+    "v": 0.1,
     "estado": false,
-    "mdp": 3431
+    "mdp": 411
    },
    {
     "t": "Estado: impuestos a la utilidad",
-    "v": -5.9,
+    "v": -5.7,
     "estado": true,
-    "mdp": -51507
+    "mdp": -33171
    },
    {
     "t": "Utilidad neta",
     "v": 15.9,
     "total": true,
-    "mdp": 139025
+    "mdp": 92004
    },
    {
     "t": "Dividendos a los accionistas de la controladora",
-    "v": -5.1,
-    "mdp": -44336
+    "v": -2.6,
+    "mdp": -15278
    },
    {
     "t": "Dividendos a minoritarios",
-    "v": -1.9,
+    "v": -2.8,
     "mdp": -16163
    },
    {
     "t": "Retención",
-    "v": 9.0,
+    "v": 10.4,
     "total": true,
-    "mdp": 78527
+    "mdp": 60564
    }
   ],
   "emisoras": [
    "Penoles",
-   "GNP",
-   "Profuturo",
    "Palacio"
   ],
   "notas": [
-   "Profuturo: sin dato de depreciación; va dentro de otros gastos"
+   "El total de la cascada suma Penoles y Palacio. Quedan fuera del total, aunque cada una conserva su propia cuenta: GNP y Profuturo (brazo financiero: su excedente bruto es margen financiero, otra magnitud)."
   ],
-  "archivo": "sistema/cascada.csv",
+  "archivo": "sistema/cascada_homogenea.csv",
   "resumen": {
-   "bruto": 871913,
-   "salarios_pct": 16.2,
-   "acreedores_pct": 3.5,
-   "estado_pct": 7.1,
+   "bruto": 579887,
+   "salarios_pct": 18.1,
+   "acreedores_pct": 4.8,
+   "estado_pct": 7.0,
    "un_pct": 15.9
   }
  },

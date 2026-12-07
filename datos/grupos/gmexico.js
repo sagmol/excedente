@@ -94,7 +94,7 @@
    },
    {
     "t": "Casi no debe, y el Estado se lleva cerca de un tercio, en línea con las tasas legales.",
-    "d": "Acreedores: 4.4% del excedente bruto. Estado: 19.8% del excedente bruto, 34% del excedente de operación (2015–2025). Tasa efectiva: 35.4%, pagada en efectivo."
+    "d": "Acreedores: 4.4% del excedente bruto. Estado: 19.8% del excedente bruto (2015–2025); en la medida común, 32% del excedente de operación (2018–2025), la más alta de los cinco grupos. Tasa efectiva: 35.4%, pagada en efectivo."
    },
    {
     "t": "A la familia le llega por dividendos, no por pagos laterales.",
@@ -102,7 +102,7 @@
    },
    {
     "t": "Reinvierte poco.",
-    "d": "Invierte 35% de su excedente de operación y reparte en dividendos casi lo mismo (33%). <em>Inferencia:</em> el excedente del cobre se convierte en dividendos y en caja más que en capital productivo nuevo."
+    "d": "Invierte 27% de su excedente de operación (2018–2025), el que menos de los cinco grupos, y reparte en dividendos más que eso (36%, con los de los minoritarios). <em>Inferencia:</em> el excedente del cobre se convierte en dividendos y en caja más que en capital productivo nuevo."
    }
   ],
   "control": {
@@ -878,7 +878,7 @@
    "GMexico"
   ],
   "notas": [],
-  "archivo": "sistema/cascada.csv",
+  "archivo": "sistema/cascada_homogenea.csv",
   "resumen": {
    "bruto": 1488170,
    "salarios_pct": 14.6,

@@ -99,7 +99,7 @@
    },
    {
     "t": "El trabajo pesa mucho, y una parte no está en la nómina.",
-    "d": "Los salarios son 54% del excedente bruto (no del todo comparable: FEMSA presenta los costos por función). Cerca de 15% de las tiendas OXXO en México las operan comisionistas que contratan a su personal."
+    "d": "Los salarios son 54% del excedente bruto (no del todo comparable: FEMSA presenta los costos por función). En México, las tiendas OXXO que operan comisionistas, que contratan a su personal, bajaron de 46% en 2018–2021 a 15% en 2025."
    },
    {
     "t": "Acreedores y Estado se llevan una parte media.",
@@ -250,7 +250,7 @@
      ],
      [
       "OXXO y Proximidad Américas",
-      "Las tiendas de cercanía: 13,721 millones en 2025 (30%). En México pasaron de 17,839 tiendas en 2018 a 24,297 en 2025. Cerca de 15% las operan comisionistas, que son los patrones de su personal."
+      "Las tiendas de cercanía: 13,721 millones en 2025 (30%). En México pasaron de 17,839 tiendas en 2018 a 24,297 en 2025. Las operadas por comisionistas, que son los patrones de su personal, bajaron de 46% a 15% en ese periodo."
      ],
      [
       "Valora (Proximidad Europa)",
@@ -357,7 +357,7 @@
     },
     {
      "tipo": "foto",
-     "pie": "Una tienda OXXO. Cerca de 15% las operan comisionistas que contratan a su personal.",
+     "pie": "Una tienda OXXO. En 2025, cerca de 15% de las de México las operan comisionistas que contratan a su personal.",
      "nota": "Pie sugerido · foto por conseguir con licencia"
     }
    ],
@@ -758,7 +758,7 @@
    "FEMSA"
   ],
   "notas": [],
-  "archivo": "sistema/cascada.csv",
+  "archivo": "sistema/cascada_homogenea.csv",
   "resumen": {
    "bruto": 1503273,
    "salarios_pct": 53.6,

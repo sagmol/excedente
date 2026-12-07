@@ -207,7 +207,7 @@
     "valor": "19,750",
     "unidad": "millones de pesos en recompras netas, 2016–2025"
    },
-   "destacado": "contra 8,803 de dividendos. Las recompras subieron la parte de la familia sin que pusiera dinero y prepararon la salida de bolsa.",
+   "destacado": "contra 8,803 de dividendos. Las recompras prepararon la salida de bolsa. Que además subieran la parte de la familia sin que pusiera dinero es hipótesis: falta la serie de su tenencia.",
    "tabla": {
     "caption": "Canales, 2016–2025, millones de pesos",
     "filas": [
@@ -290,7 +290,7 @@
  },
  "canal": {
   "titulo": "Recompras → salida de bolsa",
-  "texto": "Elektra recompró 19,750 millones y pagó 8,803 de dividendos en 2016–2025. Las recompras subieron la parte de la familia sin que pusiera dinero."
+  "texto": "Elektra recompró 19,750 millones y pagó 8,803 de dividendos en 2016–2025. Que las recompras subieran la parte de la familia sin que pusiera dinero es hipótesis."
  },
  "explicacion": [
   "Muchas familias de ingresos bajos cobran en una tienda Elektra las remesas que les mandan sus parientes desde Estados Unidos. Una parte de ese dinero se queda depositada en Banco Azteca, que está dentro de la misma tienda.",
@@ -301,7 +301,7 @@
   "brazo_pct_exc_oper": 41.0,
   "salarios_pct_bruto": 34.3,
   "acreedores_pct_exc_oper": 48.0,
-  "estado_pct_exc_oper": 41.2,
+  "estado_pct_exc_oper": 20.3,
   "pagos_familia_pct_exc_oper": 13.2,
   "inversion_pct_exc_oper": 148.7,
   "reparto_pct_un": null
@@ -390,9 +390,10 @@
   "notas": [
    "Pagos a empresas privadas de la familia: 12,564 millones, ya incluidos en los gastos de operación.",
    "TVAzteca no entra: su cuenta no separa el excedente bruto",
-   "Totalplay no entra: su cuenta no separa el excedente bruto"
+   "Totalplay no entra: su cuenta no separa el excedente bruto",
+   "El excedente bruto de Elektra incluye su negocio financiero; la cascada no lo separa."
   ],
-  "archivo": "sistema/cascada.csv",
+  "archivo": "sistema/cascada_homogenea.csv",
   "resumen": {
    "bruto": 664180,
    "salarios_pct": 34.3,
