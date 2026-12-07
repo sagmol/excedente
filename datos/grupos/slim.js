@@ -860,7 +860,15 @@
    "tipo": "otro",
    "forma": "crea",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Inbursa",
+   "linea": "casa de bolsa",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "",
+   "cpais": "",
+   "fuente": "GFInbursa RA 2025, historia de la emisora"
   },
   {
    "a": 1984,
@@ -870,7 +878,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Inbursa",
+   "linea": "seguros",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "no se dice",
+   "cpais": "",
+   "fuente": "GFInbursa RA 2025, historia de la emisora"
   },
   {
    "a": 1990,
@@ -880,7 +896,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Carso",
+   "linea": "tabaco",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "no se dice",
+   "cpais": "",
+   "fuente": "Grupo Carso RA 2025, historia de la emisora"
   },
   {
    "a": 1990,
@@ -890,7 +914,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Carso",
+   "linea": "papel y artes gráficas",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "no se dice",
+   "cpais": "",
+   "fuente": "Grupo Carso RA 2025, historia de la emisora"
   },
   {
    "a": 1990,
@@ -900,7 +932,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Carso",
+   "linea": "comercial",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "no se dice",
+   "cpais": "",
+   "fuente": "Grupo Carso RA 2025, historia de la emisora"
   },
   {
    "a": 1990,
@@ -910,7 +950,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Carso",
+   "linea": "minería",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "no se dice",
+   "cpais": "",
+   "fuente": "Grupo Carso RA 2025, historia de la emisora"
   },
   {
    "a": 1990,
@@ -920,7 +968,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Carso",
+   "linea": "industrial",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "no se dice",
+   "cpais": "",
+   "fuente": "Grupo Carso RA 2025, historia de la emisora"
   },
   {
    "a": 1990,
@@ -930,7 +986,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Carso",
+   "linea": "cerámica",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "no se dice",
+   "cpais": "",
+   "fuente": "Grupo Carso RA 2025, historia de la emisora"
   },
   {
    "a": 1990,
@@ -940,7 +1004,15 @@
    "tipo": "otro",
    "forma": "coloca",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Carso",
+   "linea": "comercial",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "inversionistas de la Bolsa Mexicana de Valores",
+   "cpais": "México",
+   "fuente": "Grupo Carso RA 2025, historia de la emisora"
   },
   {
    "a": 1990,
@@ -950,7 +1022,15 @@
    "tipo": "estado",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Carso",
+   "linea": "telecomunicaciones",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "Gobierno federal (licitación pública)",
+   "cpais": "México",
+   "fuente": "Grupo Carso RA 2025, historia de la emisora"
   },
   {
    "a": 1991,
@@ -960,7 +1040,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Carso",
+   "linea": "llantas",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "no se dice",
+   "cpais": "",
+   "fuente": "Grupo Carso RA 2025, historia de la emisora"
   },
   {
    "a": 1992,
@@ -970,7 +1058,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Carso",
+   "linea": "industrial",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "no se dice",
+   "cpais": "",
+   "fuente": "Grupo Carso RA 2025, historia de la emisora"
   },
   {
    "a": 1992,
@@ -980,7 +1076,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Carso",
+   "linea": "industrial",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "no se dice",
+   "cpais": "",
+   "fuente": "Grupo Carso RA 2025, historia de la emisora"
   },
   {
    "a": 1992,
@@ -990,7 +1094,15 @@
    "tipo": "otro",
    "forma": "reorganiza",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Inbursa",
+   "linea": "banca",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "",
+   "cpais": "",
+   "fuente": "GFInbursa RA 2025, historia de la emisora"
   },
   {
    "a": 1993,
@@ -1000,7 +1112,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Carso",
+   "linea": "llantas",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "no se dice",
+   "cpais": "",
+   "fuente": "Grupo Carso RA 2025, historia de la emisora"
   },
   {
    "a": 1993,
@@ -1010,7 +1130,15 @@
    "tipo": "otro",
    "forma": "crea",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Inbursa",
+   "linea": "banca",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "",
+   "cpais": "",
+   "fuente": "GFInbursa RA 2025, historia de la emisora"
   },
   {
    "a": 1996,
@@ -1020,7 +1148,15 @@
    "tipo": "otro",
    "forma": "reorganiza",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Carso",
+   "linea": "telecomunicaciones",
+   "termina": "sí",
+   "fuera": false,
+   "ext": false,
+   "cp": "",
+   "cpais": "",
+   "fuente": "Grupo Carso RA 2025, historia de la emisora"
   },
   {
    "a": 1996,
@@ -1030,7 +1166,15 @@
    "tipo": "otro",
    "forma": "crea",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Inbursa",
+   "linea": "afore",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "",
+   "cpais": "",
+   "fuente": "GFInbursa RA 2025, historia de la emisora"
   },
   {
    "a": 1997,
@@ -1040,7 +1184,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Carso",
+   "linea": "comercial",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "Sears Roebuck",
+   "cpais": "no se dice",
+   "fuente": "Grupo Carso RA 2025, historia de la emisora"
   },
   {
    "a": 1997,
@@ -1050,7 +1202,15 @@
    "tipo": "venta",
    "forma": "vende",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Carso",
+   "linea": "papel y artes gráficas",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "no se dice",
+   "cpais": "",
+   "fuente": "Grupo Carso RA 2025, historia de la emisora"
   },
   {
    "a": 1997,
@@ -1060,7 +1220,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Carso",
+   "linea": "industrial",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "no se dice",
+   "cpais": "",
+   "fuente": "Grupo Carso RA 2025, historia de la emisora"
   },
   {
    "a": 1997,
@@ -1070,7 +1238,15 @@
    "tipo": "otro",
    "forma": "asociacion",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Carso",
+   "linea": "tabaco",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "Philip Morris International",
+   "cpais": "no se dice",
+   "fuente": "Grupo Carso RA 2025, historia de la emisora"
   },
   {
    "a": 1998,
@@ -1080,7 +1256,15 @@
    "tipo": "venta",
    "forma": "vende",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Carso",
+   "linea": "llantas",
+   "termina": "sí",
+   "fuera": false,
+   "ext": false,
+   "cp": "no se dice",
+   "cpais": "",
+   "fuente": "Grupo Carso RA 2025, historia de la emisora"
   },
   {
    "a": 1999,
@@ -1090,7 +1274,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Carso",
+   "linea": "comercial",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "no se dice",
+   "cpais": "",
+   "fuente": "Grupo Carso RA 2025, historia de la emisora"
   },
   {
    "a": 1999,
@@ -1100,7 +1292,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Carso",
+   "linea": "ferrocarril",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "no se dice",
+   "cpais": "",
+   "fuente": "Grupo Carso RA 2025, historia de la emisora"
   },
   {
    "a": 1999,
@@ -1110,7 +1310,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Carso",
+   "linea": "cómputo (CompUSA)",
+   "termina": "",
+   "fuera": true,
+   "ext": false,
+   "cp": "no se dice",
+   "cpais": "",
+   "fuente": "Grupo Carso RA 2025, historia de la emisora"
   },
   {
    "a": 2000,
@@ -1120,7 +1328,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Carso",
+   "linea": "cómputo (CompUSA)",
+   "termina": "",
+   "fuera": true,
+   "ext": false,
+   "cp": "no se dice",
+   "cpais": "",
+   "fuente": "Grupo Carso RA 2025, historia de la emisora"
   },
   {
    "a": 2000,
@@ -1130,7 +1346,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Inbursa",
+   "linea": "seguros",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "Liberty",
+   "cpais": "no se dice",
+   "fuente": "GFInbursa RA 2025, historia de la emisora"
   },
   {
    "a": 2000,
@@ -1140,7 +1364,15 @@
    "tipo": "otro",
    "forma": "reorganiza",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "AMX",
+   "linea": "telecomunicaciones",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "",
+   "cpais": "",
+   "fuente": "América Móvil 20-F 2019"
   },
   {
    "a": 2001,
@@ -1150,7 +1382,15 @@
    "tipo": "otro",
    "forma": "reorganiza",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Carso",
+   "linea": "cómputo (CompUSA)",
+   "termina": "sí",
+   "fuera": true,
+   "ext": false,
+   "cp": "",
+   "cpais": "",
+   "fuente": "Grupo Carso RA 2025, historia de la emisora"
   },
   {
    "a": 2003,
@@ -1160,7 +1400,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Carso",
+   "linea": "comercial",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "JC Penney",
+   "cpais": "no se dice",
+   "fuente": "Grupo Carso RA 2025, historia de la emisora"
   },
   {
    "a": 2003,
@@ -1170,7 +1418,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Carso",
+   "linea": "comercial",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "no se dice",
+   "cpais": "",
+   "fuente": "Grupo Carso RA 2025, historia de la emisora"
   },
   {
    "a": 2003,
@@ -1180,7 +1436,15 @@
    "tipo": "otro",
    "forma": "crea",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Carso",
+   "linea": "infraestructura y construcción",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "",
+   "cpais": "",
+   "fuente": "Grupo Carso RA 2025, historia de la emisora"
   },
   {
    "a": 2003,
@@ -1190,7 +1454,15 @@
    "tipo": "venta",
    "forma": "vende",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Carso",
+   "linea": "hoteles",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "no se dice",
+   "cpais": "",
+   "fuente": "Grupo Carso RA 2025, historia de la emisora"
   },
   {
    "a": 2004,
@@ -1200,7 +1472,15 @@
    "tipo": "venta",
    "forma": "vende",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Carso",
+   "linea": "química",
+   "termina": "sí",
+   "fuera": false,
+   "ext": false,
+   "cp": "no se dice",
+   "cpais": "",
+   "fuente": "Grupo Carso RA 2025, historia de la emisora"
   },
   {
    "a": 2004,
@@ -1210,7 +1490,15 @@
    "tipo": "otro",
    "forma": "reorganiza",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Carso",
+   "linea": "infraestructura y construcción",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "",
+   "cpais": "",
+   "fuente": "Grupo Carso RA 2025, historia de la emisora"
   },
   {
    "a": 2004,
@@ -1220,7 +1508,15 @@
    "tipo": "compra",
    "forma": "compra_minoritarios",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Carso",
+   "linea": "industrial",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "no se dice",
+   "cpais": "",
+   "fuente": "Grupo Carso RA 2025, historia de la emisora"
   },
   {
    "a": 2004,
@@ -1230,7 +1526,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Carso",
+   "linea": "comercial",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "no se dice",
+   "cpais": "",
+   "fuente": "Grupo Carso RA 2025, historia de la emisora"
   },
   {
    "a": 2005,
@@ -1240,7 +1544,15 @@
    "tipo": "otro",
    "forma": "crea",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Carso",
+   "linea": "comercial",
+   "termina": "",
+   "fuera": true,
+   "ext": false,
+   "cp": "",
+   "cpais": "",
+   "fuente": "Grupo Carso RA 2025, historia de la emisora"
   },
   {
    "a": 2005,
@@ -1250,7 +1562,15 @@
    "tipo": "venta",
    "forma": "vende",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Carso",
+   "linea": "comercial",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "no se dice",
+   "cpais": "",
+   "fuente": "Grupo Carso RA 2025, historia de la emisora"
   },
   {
    "a": 2005,
@@ -1260,7 +1580,15 @@
    "tipo": "otro",
    "forma": "coloca",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Carso",
+   "linea": "infraestructura y construcción",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "inversionistas de la Bolsa Mexicana de Valores",
+   "cpais": "México",
+   "fuente": "Grupo Carso RA 2025, historia de la emisora"
   },
   {
    "a": 2005,
@@ -1270,7 +1598,15 @@
    "tipo": "venta",
    "forma": "vende",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Carso",
+   "linea": "ferrocarril",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "no se dice",
+   "cpais": "",
+   "fuente": "Grupo Carso RA 2025, historia de la emisora"
   },
   {
    "a": 2005,
@@ -1280,7 +1616,15 @@
    "tipo": "otro",
    "forma": "asociacion",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Carso",
+   "linea": "ferrocarril",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "no se dice",
+   "cpais": "",
+   "fuente": "Grupo Carso RA 2025, historia de la emisora"
   },
   {
    "a": 2005,
@@ -1290,7 +1634,15 @@
    "tipo": "otro",
    "forma": "reorganiza",
    "monto": "8,740 MXN millones",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Inbursa",
+   "linea": "infraestructura",
+   "termina": "sí",
+   "fuera": false,
+   "ext": false,
+   "cp": "",
+   "cpais": "",
+   "fuente": "GFInbursa RA 2025, historia de la emisora"
   },
   {
    "a": 2005,
@@ -1300,7 +1652,15 @@
    "tipo": "otro",
    "forma": "reorganiza",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "IDEAL",
+   "linea": "infraestructura",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "",
+   "cpais": "",
+   "fuente": "IDEAL RA 2025, historia de la emisora"
   },
   {
    "a": 2006,
@@ -1310,7 +1670,15 @@
    "tipo": "venta",
    "forma": "vende",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Carso",
+   "linea": "papel y artes gráficas",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "no se dice",
+   "cpais": "",
+   "fuente": "Grupo Carso RA 2025, historia de la emisora"
   },
   {
    "a": 2006,
@@ -1320,7 +1688,15 @@
    "tipo": "compra",
    "forma": "compra_minoritarios",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Carso",
+   "linea": "comercial",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "accionistas de Grupo Sanborns (oferta pública)",
+   "cpais": "",
+   "fuente": "Grupo Carso RA 2025, historia de la emisora"
   },
   {
    "a": 2007,
@@ -1330,7 +1706,15 @@
    "tipo": "venta",
    "forma": "vende",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Carso",
+   "linea": "industrial",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "no se dice",
+   "cpais": "",
+   "fuente": "Grupo Carso RA 2025, historia de la emisora"
   },
   {
    "a": 2007,
@@ -1340,7 +1724,15 @@
    "tipo": "venta",
    "forma": "vende",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Carso",
+   "linea": "tabaco",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "no se dice",
+   "cpais": "",
+   "fuente": "Grupo Carso RA 2025, historia de la emisora"
   },
   {
    "a": 2007,
@@ -1350,7 +1742,15 @@
    "tipo": "venta",
    "forma": "vende",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Carso",
+   "linea": "cerámica",
+   "termina": "sí",
+   "fuera": false,
+   "ext": false,
+   "cp": "no se dice",
+   "cpais": "",
+   "fuente": "Grupo Carso RA 2025, historia de la emisora"
   },
   {
    "a": 2007,
@@ -1360,7 +1760,15 @@
    "tipo": "otro",
    "forma": "crea",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Carso",
+   "linea": "comercial",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "",
+   "cpais": "",
+   "fuente": "Grupo Carso RA 2025, historia de la emisora"
   },
   {
    "a": 2008,
@@ -1370,7 +1778,15 @@
    "tipo": "venta",
    "forma": "vende",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Carso",
+   "linea": "papel y artes gráficas",
+   "termina": "sí",
+   "fuera": false,
+   "ext": false,
+   "cp": "no se dice",
+   "cpais": "",
+   "fuente": "Grupo Carso RA 2025, historia de la emisora"
   },
   {
    "a": 2008,
@@ -1380,7 +1796,15 @@
    "tipo": "otro",
    "forma": "coloca",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Inbursa",
+   "linea": "banca",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "CaixaBank",
+   "cpais": "no se dice",
+   "fuente": "GFInbursa RA 2025, historia de la emisora"
   },
   {
    "a": 2009,
@@ -1390,7 +1814,15 @@
    "tipo": "venta",
    "forma": "vende",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Carso",
+   "linea": "industrial",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "no se dice",
+   "cpais": "",
+   "fuente": "Grupo Carso RA 2025, historia de la emisora"
   },
   {
    "a": 2009,
@@ -1400,7 +1832,15 @@
    "tipo": "venta",
    "forma": "vende",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Carso",
+   "linea": "comercial",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "no se dice",
+   "cpais": "",
+   "fuente": "Grupo Carso RA 2025, historia de la emisora"
   },
   {
    "a": 2010,
@@ -1410,7 +1850,15 @@
    "tipo": "otro",
    "forma": "reorganiza",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Carso",
+   "linea": "minería",
+   "termina": "sí",
+   "fuera": false,
+   "ext": false,
+   "cp": "",
+   "cpais": "",
+   "fuente": "Grupo Carso RA 2025, historia de la emisora"
   },
   {
    "a": 2010,
@@ -1420,7 +1868,15 @@
    "tipo": "otro",
    "forma": "reorganiza",
    "monto": "16,310 MXN millones",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Carso",
+   "linea": "inmuebles",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "",
+   "cpais": "",
+   "fuente": "Inmuebles Carso RA 2025 (BMV), historia y accionistas"
   },
   {
    "a": 2010,
@@ -1430,7 +1886,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Inbursa",
+   "linea": "crédito al consumo",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "no se dice",
+   "cpais": "",
+   "fuente": "GFInbursa RA 2025, historia de la emisora"
   },
   {
    "a": 2010,
@@ -1440,7 +1904,15 @@
    "tipo": "otro",
    "forma": "reorganiza",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Frisco",
+   "linea": "minería",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "",
+   "cpais": "",
+   "fuente": "Minera Frisco RA 2025, historia de la emisora"
   },
   {
    "a": 2010,
@@ -1450,7 +1922,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "AMX",
+   "linea": "telecomunicaciones",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "accionistas de Telmex (ofertas públicas)",
+   "cpais": "",
+   "fuente": "América Móvil 20-F 2019"
   },
   {
    "a": 2011,
@@ -1460,7 +1940,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "23 USD",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Carso",
+   "linea": "energía",
+   "termina": "",
+   "fuera": true,
+   "ext": false,
+   "cp": "no se dice",
+   "cpais": "",
+   "fuente": "Grupo Carso RA 2025, historia de la emisora"
   },
   {
    "a": 2011,
@@ -1470,7 +1958,15 @@
    "tipo": "otro",
    "forma": "crea",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Carso",
+   "linea": "energía",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "",
+   "cpais": "",
+   "fuente": "Grupo Carso RA 2025, historia de la emisora"
   },
   {
    "a": 2011,
@@ -1480,7 +1976,15 @@
    "tipo": "compra",
    "forma": "compra_minoritarios",
    "monto": "5 USD",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Carso",
+   "linea": "infraestructura y construcción",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "no se dice",
+   "cpais": "",
+   "fuente": "Grupo Carso RA 2025, historia de la emisora"
   },
   {
    "a": 2012,
@@ -1490,7 +1994,15 @@
    "tipo": "compra",
    "forma": "compra_minoritarios",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Carso",
+   "linea": "infraestructura y construcción",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "accionistas de CICSA (oferta pública)",
+   "cpais": "",
+   "fuente": "Grupo Carso RA 2025, historia de la emisora"
   },
   {
    "a": 2013,
@@ -1500,7 +2012,15 @@
    "tipo": "otro",
    "forma": "coloca",
    "monto": "10,511 MXN millones",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Carso",
+   "linea": "comercial",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "inversionistas de la BMV y del extranjero (regla 144A)",
+   "cpais": "México",
+   "fuente": "Grupo Carso RA 2025, historia de la emisora"
   },
   {
    "a": 2013,
@@ -1510,7 +2030,15 @@
    "tipo": "venta",
    "forma": "vende",
    "monto": "590 USD",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Carso",
+   "linea": "tabaco",
+   "termina": "sí",
+   "fuera": false,
+   "ext": false,
+   "cp": "Philip Morris International",
+   "cpais": "no se dice",
+   "fuente": "Grupo Carso RA 2025, historia de la emisora"
   },
   {
    "a": 2014,
@@ -1520,7 +2048,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "AMX",
+   "linea": "Europa",
+   "termina": "",
+   "fuera": true,
+   "ext": false,
+   "cp": "no se dice",
+   "cpais": "",
+   "fuente": "América Móvil 20-F 2017"
   },
   {
    "a": 2015,
@@ -1530,7 +2066,15 @@
    "tipo": "otro",
    "forma": "reorganiza",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Carso",
+   "linea": "inmuebles",
+   "termina": "sí",
+   "fuera": false,
+   "ext": false,
+   "cp": "accionistas de Inmuebles Carso en la BMV (oferta pública de CEC)",
+   "cpais": "",
+   "fuente": "Inmuebles Carso RA 2025 (BMV), historia y accionistas"
   },
   {
    "a": 2015,
@@ -1540,7 +2084,15 @@
    "tipo": "otro",
    "forma": "asociacion",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Carso",
+   "linea": "energía",
+   "termina": "",
+   "fuera": true,
+   "ext": false,
+   "cp": "Energy Transfer Partners y Mastec",
+   "cpais": "no se dice",
+   "fuente": "Grupo Carso RA 2025, historia de la emisora"
   },
   {
    "a": 2015,
@@ -1550,7 +2102,15 @@
    "tipo": "otro",
    "forma": "crea",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Carso",
+   "linea": "energía",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "",
+   "cpais": "",
+   "fuente": "Grupo Carso RA 2025, historia de la emisora"
   },
   {
    "a": 2015,
@@ -1560,7 +2120,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Inbursa",
+   "linea": "banca",
+   "termina": "",
+   "fuera": true,
+   "ext": false,
+   "cp": "Standard Bank Group",
+   "cpais": "no se dice",
+   "fuente": "GFInbursa RA 2025, historia de la emisora"
   },
   {
    "a": 2015,
@@ -1570,7 +2138,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Inbursa",
+   "linea": "banca",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "WalMex",
+   "cpais": "México",
+   "fuente": "GFInbursa RA 2025, historia de la emisora"
   },
   {
    "a": 2015,
@@ -1580,7 +2156,15 @@
    "tipo": "otro",
    "forma": "reorganiza",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "AMX",
+   "linea": "torres",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "",
+   "cpais": "",
+   "fuente": "América Móvil 20-F 2017"
   },
   {
    "a": 2016,
@@ -1590,7 +2174,15 @@
    "tipo": "otro",
    "forma": "asociacion",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Inbursa",
+   "linea": "crédito al consumo",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "FCA México (hoy Stellantis México)",
+   "cpais": "México",
+   "fuente": "GFInbursa RA 2025, historia de la emisora"
   },
   {
    "a": 2016,
@@ -1600,7 +2192,15 @@
    "tipo": "venta",
    "forma": "vende",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "AMX",
+   "linea": "Europa",
+   "termina": "",
+   "fuera": true,
+   "ext": false,
+   "cp": "inversionistas en bolsa",
+   "cpais": "",
+   "fuente": "América Móvil 20-F 2017"
   },
   {
    "a": 2017,
@@ -1610,7 +2210,15 @@
    "tipo": "otro",
    "forma": "crea",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Carso",
+   "linea": "energía",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "",
+   "cpais": "",
+   "fuente": "Grupo Carso RA 2025, historia de la emisora"
   },
   {
    "a": 2018,
@@ -1620,7 +2228,15 @@
    "tipo": "venta",
    "forma": "vende",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Carso",
+   "linea": "industrial",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "no se dice",
+   "cpais": "",
+   "fuente": "Grupo Carso RA 2025, historia de la emisora"
   },
   {
    "a": 2018,
@@ -1630,7 +2246,15 @@
    "tipo": "venta",
    "forma": "vende",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Inbursa",
+   "linea": "seguros",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "no se dice",
+   "cpais": "",
+   "fuente": "GFInbursa RA 2025, historia de la emisora"
   },
   {
    "a": 2019,
@@ -1640,7 +2264,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Carso",
+   "linea": "comercial",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "no se dice",
+   "cpais": "",
+   "fuente": "Grupo Carso RA 2025, historia de la emisora"
   },
   {
    "a": 2019,
@@ -1650,7 +2282,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "333 USD",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "AMX",
+   "linea": "Centroamérica",
+   "termina": "",
+   "fuera": true,
+   "ext": false,
+   "cp": "Telefónica, S.A.",
+   "cpais": "no se dice",
+   "fuente": "América Móvil 20-F 2019"
   },
   {
    "a": 2019,
@@ -1660,7 +2300,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "948 USD",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "AMX",
+   "linea": "Brasil",
+   "termina": "",
+   "fuera": true,
+   "ext": false,
+   "cp": "NII Holdings y AI Brazil Holdings",
+   "cpais": "no se dice",
+   "fuente": "América Móvil 20-F 2019"
   },
   {
    "a": 2020,
@@ -1670,7 +2318,15 @@
    "tipo": "otro",
    "forma": "reorganiza",
    "monto": "151 USD",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Carso",
+   "linea": "energía",
+   "termina": "",
+   "fuera": true,
+   "ext": false,
+   "cp": "Promotora del Desarrollo de América Latina (IDEAL)",
+   "cpais": "México",
+   "fuente": "Grupo Carso RA 2025, historia de la emisora"
   },
   {
    "a": 2020,
@@ -1680,7 +2336,15 @@
    "tipo": "otro",
    "forma": "reorganiza",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Inbursa",
+   "linea": "readaptación social",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "IDEAL",
+   "cpais": "no se dice",
+   "fuente": "GFInbursa dictaminado 2024, activos de larga duración disponibles para su venta (fuentes/gfinbur/ra_2024_dictaminado.txt)"
   },
   {
    "a": 2020,
@@ -1690,7 +2354,15 @@
    "tipo": "otro",
    "forma": "coloca",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "IDEAL",
+   "linea": "infraestructura",
+   "termina": "",
+   "fuera": false,
+   "ext": true,
+   "cp": "CPPIB y Ontario Teachers'",
+   "cpais": "Canadá",
+   "fuente": "IDEAL RA 2025, historia de la emisora"
   },
   {
    "a": 2020,
@@ -1700,7 +2372,15 @@
    "tipo": "otro",
    "forma": "reorganiza",
    "monto": "151 USD",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "IDEAL",
+   "linea": "energía",
+   "termina": "sí",
+   "fuera": true,
+   "ext": true,
+   "cp": "Carso Energy Corp. (Grupo Carso)",
+   "cpais": "Estados Unidos",
+   "fuente": "Grupo Carso RA 2025, historia de la emisora"
   },
   {
    "a": 2020,
@@ -1710,7 +2390,15 @@
    "tipo": "otro",
    "forma": "reorganiza",
    "monto": "5,785 MXN millones",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "IDEAL",
+   "linea": "readaptación social",
+   "termina": "sí",
+   "fuera": false,
+   "ext": false,
+   "cp": "Capital Inbursa (Grupo Financiero Inbursa)",
+   "cpais": "no se dice",
+   "fuente": "IDEAL dictaminado 2020, operaciones discontinuas (texto en fuentes/ideal/ra_2020_dictaminado.txt)"
   },
   {
    "a": 2021,
@@ -1720,7 +2408,15 @@
    "tipo": "otro",
    "forma": "asociacion",
    "monto": "410 MXN millones",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Carso",
+   "linea": "aviación",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "no se dice",
+   "cpais": "",
+   "fuente": "Grupo Carso RA 2025, historia de la emisora"
   },
   {
    "a": 2021,
@@ -1730,7 +2426,15 @@
    "tipo": "venta",
    "forma": "vende",
    "monto": "3,626 USD",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "AMX",
+   "linea": "Estados Unidos",
+   "termina": "sí",
+   "fuera": true,
+   "ext": false,
+   "cp": "Verizon Communications",
+   "cpais": "no se dice",
+   "fuente": "América Móvil 20-F 2022"
   },
   {
    "a": 2022,
@@ -1740,7 +2444,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Carso",
+   "linea": "materiales de construcción",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "Kaluz y accionistas relacionados",
+   "cpais": "México",
+   "fuente": "Grupo Carso RA 2025, historia de la emisora"
   },
   {
    "a": 2022,
@@ -1750,7 +2462,15 @@
    "tipo": "compra",
    "forma": "compra_minoritarios",
    "monto": "7,657 MXN millones",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Carso",
+   "linea": "comercial",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "accionistas de Sanborns en la BMV (oferta pública)",
+   "cpais": "",
+   "fuente": "Grupo Carso RA 2025, historia de la emisora"
   },
   {
    "a": 2022,
@@ -1760,7 +2480,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Inbursa",
+   "linea": "crédito al consumo",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "no se dice",
+   "cpais": "",
+   "fuente": "GFInbursa RA 2025, historia de la emisora"
   },
   {
    "a": 2022,
@@ -1770,7 +2498,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "4 BRL miles de millones",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "AMX",
+   "linea": "Brasil",
+   "termina": "",
+   "fuera": true,
+   "ext": false,
+   "cp": "Oi Group",
+   "cpais": "no se dice",
+   "fuente": "América Móvil 20-F 2022"
   },
   {
    "a": 2022,
@@ -1780,7 +2516,15 @@
    "tipo": "otro",
    "forma": "reorganiza",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "AMX",
+   "linea": "torres",
+   "termina": "",
+   "fuera": true,
+   "ext": false,
+   "cp": "",
+   "cpais": "",
+   "fuente": "América Móvil 20-F 2022"
   },
   {
    "a": 2022,
@@ -1790,7 +2534,15 @@
    "tipo": "venta",
    "forma": "vende",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "AMX",
+   "linea": "Panamá",
+   "termina": "sí",
+   "fuera": true,
+   "ext": false,
+   "cp": "Cable & Wireless Panamá (filial de LLA)",
+   "cpais": "no se dice",
+   "fuente": "América Móvil 20-F 2022"
   },
   {
    "a": 2022,
@@ -1800,7 +2552,15 @@
    "tipo": "otro",
    "forma": "asociacion",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "AMX",
+   "linea": "Chile",
+   "termina": "",
+   "fuera": true,
+   "ext": false,
+   "cp": "Liberty Latin America (VTR)",
+   "cpais": "no se dice",
+   "fuente": "América Móvil 20-F 2022"
   },
   {
    "a": 2022,
@@ -1810,7 +2570,15 @@
    "tipo": "otro",
    "forma": "coloca",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "IDEAL",
+   "linea": "infraestructura",
+   "termina": "",
+   "fuera": false,
+   "ext": true,
+   "cp": "Ontario Teachers y CPPIB",
+   "cpais": "Canadá",
+   "fuente": "IDEAL RA 2025, historia de la emisora"
   },
   {
    "a": 2023,
@@ -1820,7 +2588,15 @@
    "tipo": "otro",
    "forma": "crea",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Carso",
+   "linea": "energía",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "",
+   "cpais": "",
+   "fuente": "Grupo Carso RA 2025, historia de la emisora"
   },
   {
    "a": 2023,
@@ -1830,7 +2606,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Carso",
+   "linea": "energía",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "no se dice",
+   "cpais": "",
+   "fuente": "Grupo Carso RA 2025, historia de la emisora"
   },
   {
    "a": 2023,
@@ -1840,7 +2624,15 @@
    "tipo": "otro",
    "forma": "reorganiza",
    "monto": "6 MXN miles de millones",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "AMX",
+   "linea": "torres",
+   "termina": "",
+   "fuera": true,
+   "ext": false,
+   "cp": "Sitios Latinoamérica",
+   "cpais": "México",
+   "fuente": "América Móvil 20-F 2023"
   },
   {
    "a": 2023,
@@ -1850,7 +2642,15 @@
    "tipo": "otro",
    "forma": "reorganiza",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "AMX",
+   "linea": "Europa",
+   "termina": "",
+   "fuera": true,
+   "ext": false,
+   "cp": "",
+   "cpais": "",
+   "fuente": "América Móvil 20-F 2023"
   },
   {
    "a": 2023,
@@ -1860,7 +2660,15 @@
    "tipo": "compra",
    "forma": "compra_minoritarios",
    "monto": "6,215 MXN millones",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "AMX",
+   "linea": "Europa",
+   "termina": "",
+   "fuera": true,
+   "ext": false,
+   "cp": "un inversionista privado y el mercado",
+   "cpais": "no se dice",
+   "fuente": "América Móvil 20-F 2025"
   },
   {
    "a": 2024,
@@ -1870,7 +2678,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Carso",
+   "linea": "energía",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "Grupo BAL",
+   "cpais": "México",
+   "fuente": "Grupo Carso RA 2025, historia de la emisora"
   },
   {
    "a": 2024,
@@ -1880,7 +2696,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Inbursa",
+   "linea": "crédito al consumo",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "BNP Paribas Personal Finance",
+   "cpais": "no se dice",
+   "fuente": "GFInbursa RA 2025, historia de la emisora"
   },
   {
    "a": 2024,
@@ -1890,7 +2714,15 @@
    "tipo": "otro",
    "forma": "reorganiza",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Frisco",
+   "linea": "minería",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "",
+   "cpais": "",
+   "fuente": "Minera Frisco RA 2025, historia de la emisora"
   },
   {
    "a": 2024,
@@ -1900,7 +2732,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "AMX",
+   "linea": "Chile",
+   "termina": "",
+   "fuera": true,
+   "ext": false,
+   "cp": "Liberty Latin America",
+   "cpais": "no se dice",
+   "fuente": "América Móvil 20-F 2024"
   },
   {
    "a": 2024,
@@ -1910,7 +2750,15 @@
    "tipo": "compra",
    "forma": "compra_minoritarios",
    "monto": "2,306 MXN millones",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "AMX",
+   "linea": "Europa",
+   "termina": "",
+   "fuera": true,
+   "ext": false,
+   "cp": "mercado",
+   "cpais": "",
+   "fuente": "América Móvil 20-F 2025"
   },
   {
    "a": 2025,
@@ -1920,7 +2768,15 @@
    "tipo": "venta",
    "forma": "vende",
    "monto": "620 USD",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Carso",
+   "linea": "materiales de construcción",
+   "termina": "",
+   "fuera": true,
+   "ext": false,
+   "cp": "Heidelberg Materials US",
+   "cpais": "no se dice",
+   "fuente": "Grupo Carso RA 2025, historia de la emisora"
   },
   {
    "a": 2025,
@@ -1930,7 +2786,15 @@
    "tipo": "venta",
    "forma": "vende",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Inbursa",
+   "linea": "crédito al consumo",
+   "termina": "",
+   "fuera": false,
+   "ext": true,
+   "cp": "Fidis S.p.A. (Stellantis)",
+   "cpais": "Italia",
+   "fuente": "GFInbursa RA 2025, historia de la emisora"
   },
   {
    "a": 2025,
@@ -1940,7 +2804,15 @@
    "tipo": "compra",
    "forma": "compra_minoritarios",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "AMX",
+   "linea": "Chile",
+   "termina": "",
+   "fuera": true,
+   "ext": false,
+   "cp": "no se dice",
+   "cpais": "",
+   "fuente": "América Móvil 20-F 2025"
   },
   {
    "a": 2025,
@@ -1950,7 +2822,269 @@
    "tipo": "compra",
    "forma": "compra_minoritarios",
    "monto": "441 MXN millones",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "AMX",
+   "linea": "Europa",
+   "termina": "",
+   "fuera": true,
+   "ext": false,
+   "cp": "mercado",
+   "cpais": "",
+   "fuente": "América Móvil 20-F 2025"
+  }
+ ],
+ "lineas": [
+  {
+   "em": "Carso",
+   "nombre": "Grupo Carso",
+   "linea": "tabaco",
+   "inicio": 1990,
+   "fin": 2013
+  },
+  {
+   "em": "Carso",
+   "nombre": "Grupo Carso",
+   "linea": "papel y artes gráficas",
+   "inicio": 1990,
+   "fin": 2008
+  },
+  {
+   "em": "Carso",
+   "nombre": "Grupo Carso",
+   "linea": "comercial",
+   "inicio": 1990,
+   "fin": null
+  },
+  {
+   "em": "Carso",
+   "nombre": "Grupo Carso",
+   "linea": "minería",
+   "inicio": 1990,
+   "fin": 2010
+  },
+  {
+   "em": "Carso",
+   "nombre": "Grupo Carso",
+   "linea": "industrial",
+   "inicio": 1990,
+   "fin": null
+  },
+  {
+   "em": "Carso",
+   "nombre": "Grupo Carso",
+   "linea": "cerámica",
+   "inicio": 1990,
+   "fin": 2007
+  },
+  {
+   "em": "Carso",
+   "nombre": "Grupo Carso",
+   "linea": "telecomunicaciones",
+   "inicio": 1990,
+   "fin": 1996
+  },
+  {
+   "em": "Carso",
+   "nombre": "Grupo Carso",
+   "linea": "llantas",
+   "inicio": 1991,
+   "fin": 1998
+  },
+  {
+   "em": "Carso",
+   "nombre": "Grupo Carso",
+   "linea": "ferrocarril",
+   "inicio": 1999,
+   "fin": null
+  },
+  {
+   "em": "Carso",
+   "nombre": "Grupo Carso",
+   "linea": "cómputo (CompUSA)",
+   "inicio": 1999,
+   "fin": 2001
+  },
+  {
+   "em": "Carso",
+   "nombre": "Grupo Carso",
+   "linea": "infraestructura y construcción",
+   "inicio": 2003,
+   "fin": null
+  },
+  {
+   "em": "Carso",
+   "nombre": "Grupo Carso",
+   "linea": "hoteles",
+   "inicio": 2003,
+   "fin": null
+  },
+  {
+   "em": "Carso",
+   "nombre": "Grupo Carso",
+   "linea": "química",
+   "inicio": 2004,
+   "fin": 2004
+  },
+  {
+   "em": "Carso",
+   "nombre": "Grupo Carso",
+   "linea": "inmuebles",
+   "inicio": 2010,
+   "fin": 2015
+  },
+  {
+   "em": "Carso",
+   "nombre": "Grupo Carso",
+   "linea": "energía",
+   "inicio": 2011,
+   "fin": null
+  },
+  {
+   "em": "Carso",
+   "nombre": "Grupo Carso",
+   "linea": "aviación",
+   "inicio": 2021,
+   "fin": null
+  },
+  {
+   "em": "Carso",
+   "nombre": "Grupo Carso",
+   "linea": "materiales de construcción",
+   "inicio": 2022,
+   "fin": null
+  },
+  {
+   "em": "Inbursa",
+   "nombre": "Grupo Financiero Inbursa",
+   "linea": "casa de bolsa",
+   "inicio": 1965,
+   "fin": null
+  },
+  {
+   "em": "Inbursa",
+   "nombre": "Grupo Financiero Inbursa",
+   "linea": "seguros",
+   "inicio": 1984,
+   "fin": null
+  },
+  {
+   "em": "Inbursa",
+   "nombre": "Grupo Financiero Inbursa",
+   "linea": "banca",
+   "inicio": 1992,
+   "fin": null
+  },
+  {
+   "em": "Inbursa",
+   "nombre": "Grupo Financiero Inbursa",
+   "linea": "afore",
+   "inicio": 1996,
+   "fin": null
+  },
+  {
+   "em": "Inbursa",
+   "nombre": "Grupo Financiero Inbursa",
+   "linea": "infraestructura",
+   "inicio": 2005,
+   "fin": 2005
+  },
+  {
+   "em": "Inbursa",
+   "nombre": "Grupo Financiero Inbursa",
+   "linea": "crédito al consumo",
+   "inicio": 2010,
+   "fin": null
+  },
+  {
+   "em": "Inbursa",
+   "nombre": "Grupo Financiero Inbursa",
+   "linea": "readaptación social",
+   "inicio": 2020,
+   "fin": null
+  },
+  {
+   "em": "Frisco",
+   "nombre": "Minera Frisco",
+   "linea": "minería",
+   "inicio": 2010,
+   "fin": null
+  },
+  {
+   "em": "AMX",
+   "nombre": "América Móvil",
+   "linea": "telecomunicaciones",
+   "inicio": 2000,
+   "fin": null
+  },
+  {
+   "em": "AMX",
+   "nombre": "América Móvil",
+   "linea": "Europa",
+   "inicio": 2014,
+   "fin": null
+  },
+  {
+   "em": "AMX",
+   "nombre": "América Móvil",
+   "linea": "torres",
+   "inicio": 2015,
+   "fin": null
+  },
+  {
+   "em": "AMX",
+   "nombre": "América Móvil",
+   "linea": "Centroamérica",
+   "inicio": 2019,
+   "fin": null
+  },
+  {
+   "em": "AMX",
+   "nombre": "América Móvil",
+   "linea": "Brasil",
+   "inicio": 2019,
+   "fin": null
+  },
+  {
+   "em": "AMX",
+   "nombre": "América Móvil",
+   "linea": "Estados Unidos",
+   "inicio": 2021,
+   "fin": 2021
+  },
+  {
+   "em": "AMX",
+   "nombre": "América Móvil",
+   "linea": "Panamá",
+   "inicio": 2022,
+   "fin": 2022
+  },
+  {
+   "em": "AMX",
+   "nombre": "América Móvil",
+   "linea": "Chile",
+   "inicio": 2022,
+   "fin": null
+  },
+  {
+   "em": "IDEAL",
+   "nombre": "IDEAL",
+   "linea": "infraestructura",
+   "inicio": 2005,
+   "fin": null
+  },
+  {
+   "em": "IDEAL",
+   "nombre": "IDEAL",
+   "linea": "energía",
+   "inicio": 2020,
+   "fin": 2020
+  },
+  {
+   "em": "IDEAL",
+   "nombre": "IDEAL",
+   "linea": "readaptación social",
+   "inicio": 2020,
+   "fin": 2020
   }
  ],
  "subsidiarias": [

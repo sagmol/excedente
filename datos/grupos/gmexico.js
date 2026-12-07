@@ -896,7 +896,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "GMexico",
+   "linea": "Minería",
+   "termina": "",
+   "fuera": false,
+   "ext": true,
+   "cp": "Asarco (American Smelting and Refining Co.)",
+   "cpais": "EUA",
+   "fuente": "GMEXICO RA 2025, historia de la emisora"
   },
   {
    "a": 1974,
@@ -906,7 +914,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "GMexico",
+   "linea": "Minería",
+   "termina": "",
+   "fuera": false,
+   "ext": true,
+   "cp": "Asarco",
+   "cpais": "EUA",
+   "fuente": "GMEXICO RA 2025, historia de la emisora"
   },
   {
    "a": 1978,
@@ -916,7 +932,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "GMexico",
+   "linea": "Minería",
+   "termina": "",
+   "fuera": false,
+   "ext": true,
+   "cp": "Asarco (canje)",
+   "cpais": "EUA",
+   "fuente": "GMEXICO RA 2025, historia de la emisora"
   },
   {
    "a": 1988,
@@ -926,7 +950,15 @@
    "tipo": "estado",
    "forma": "compra",
    "monto": "680 USD",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "GMexico",
+   "linea": "Minería",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "Gobierno federal (NAFIN y Comisión de Fomento Minero)",
+   "cpais": "México",
+   "fuente": "GMEXICO RA 2025, historia de la emisora"
   },
   {
    "a": 1990,
@@ -936,7 +968,15 @@
    "tipo": "estado",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "GMexico",
+   "linea": "Minería",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "Gobierno federal",
+   "cpais": "México",
+   "fuente": "GMEXICO RA 2025, estructura corporativa"
   },
   {
    "a": 1994,
@@ -946,7 +986,15 @@
    "tipo": "otro",
    "forma": "reorganiza",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "GMexico",
+   "linea": "Minería",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "",
+   "cpais": "",
+   "fuente": "GMEXICO RA 2025, historia de la emisora"
   },
   {
    "a": 1997,
@@ -956,7 +1004,15 @@
    "tipo": "estado",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "GMexico",
+   "linea": "Ferrocarril",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "Gobierno federal (licitación)",
+   "cpais": "México",
+   "fuente": "GMEXICO RA 2025, historia de la emisora"
   },
   {
    "a": 1997,
@@ -966,7 +1022,15 @@
    "tipo": "compra",
    "forma": "compra_minoritarios",
    "monto": "122 USD",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "GMexico",
+   "linea": "Minería",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "un inversionista minoritario (no se nombra)",
+   "cpais": "no se dice",
+   "fuente": "GMEXICO RA 2025, estructura corporativa"
   },
   {
    "a": 1999,
@@ -976,7 +1040,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "GMexico",
+   "linea": "Minería",
+   "termina": "",
+   "fuera": true,
+   "ext": true,
+   "cp": "accionistas de Asarco (bolsa de Nueva York)",
+   "cpais": "EUA",
+   "fuente": "GMEXICO RA 2025, historia de la emisora"
   },
   {
    "a": 2003,
@@ -986,7 +1058,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "GMexico",
+   "linea": "Minería",
+   "termina": "",
+   "fuera": true,
+   "ext": true,
+   "cp": "Asarco (subsidiaria del propio grupo)",
+   "cpais": "EUA",
+   "fuente": "GMEXICO RA 2025, estructura corporativa"
   },
   {
    "a": 2005,
@@ -996,7 +1076,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "GMexico",
+   "linea": "Ferrocarril",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "",
+   "cpais": "",
+   "fuente": "GMEXICO RA 2025, historia de la emisora"
   },
   {
    "a": 2005,
@@ -1006,7 +1094,15 @@
    "tipo": "otro",
    "forma": "reorganiza",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "GMexico",
+   "linea": "Minería",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "",
+   "cpais": "",
+   "fuente": "GMEXICO RA 2025, historia de la emisora"
   },
   {
    "a": 2009,
@@ -1016,7 +1112,15 @@
    "tipo": "compra",
    "forma": "compra_minoritarios",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "GMexico",
+   "linea": "Minería",
+   "termina": "",
+   "fuera": true,
+   "ext": false,
+   "cp": "accionistas minoritarios de SCC",
+   "cpais": "no se dice",
+   "fuente": "GMEXICO RA 2025, estructura corporativa"
   },
   {
    "a": 2009,
@@ -1026,7 +1130,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "GMexico",
+   "linea": "Minería",
+   "termina": "",
+   "fuera": true,
+   "ext": true,
+   "cp": "acreedores de Asarco (tribunal de quiebras)",
+   "cpais": "EUA",
+   "fuente": "GMEXICO RA 2025, historia de la emisora"
   },
   {
    "a": 2009,
@@ -1036,7 +1148,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "GMexico",
+   "linea": "Perforación",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "el principal accionista de Grupo México",
+   "cpais": "México",
+   "fuente": "GMEXICO RA 2025, historia de la emisora"
   },
   {
    "a": 2010,
@@ -1046,7 +1166,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "GMexico",
+   "linea": "Aeropuertos",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "mercado (BMV)",
+   "cpais": "",
+   "fuente": "Avisos 9-jul-2010 y 5-oct-2011 (INF_ES_2010_01, INF_ES_2011_04)"
   },
   {
    "a": 2011,
@@ -1056,7 +1184,15 @@
    "tipo": "otro",
    "forma": "crea",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "GMexico",
+   "linea": "Autopistas",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "",
+   "cpais": "",
+   "fuente": "GMEXICO RA 2025, historia de la emisora"
   },
   {
    "a": 2011,
@@ -1066,7 +1202,15 @@
    "tipo": "otro",
    "forma": "crea",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "GMexico",
+   "linea": "Energía",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "",
+   "cpais": "",
+   "fuente": "GMEXICO RA 2025, historia de la emisora"
   },
   {
    "a": 2015,
@@ -1076,7 +1220,15 @@
    "tipo": "otro",
    "forma": "reorganiza",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "GMexico",
+   "linea": "Ferrocarril",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "",
+   "cpais": "",
+   "fuente": "Evento relevante BMV 3-feb-2015 (INF_ES_2015_06); GMEXICO RA 2025, historia de la emisora"
   },
   {
    "a": 2015,
@@ -1086,7 +1238,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "GMexico",
+   "linea": "Minería",
+   "termina": "",
+   "fuera": true,
+   "ext": true,
+   "cp": "Junta de Andalucía (concurso)",
+   "cpais": "España",
+   "fuente": "GMEXICO RA 2025, estructura corporativa; evento relevante BMV 15-may-2015"
   },
   {
    "a": 2015,
@@ -1096,7 +1256,15 @@
    "tipo": "compra",
    "forma": "compra_minoritarios",
    "monto": "1,008 USD",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "GMexico",
+   "linea": "Minería",
+   "termina": "",
+   "fuera": true,
+   "ext": false,
+   "cp": "accionistas minoritarios de SCC",
+   "cpais": "no se dice",
+   "fuente": "GMEXICO dictaminado 2017, estado de cambios en el capital y nota 18"
   },
   {
    "a": 2017,
@@ -1106,7 +1274,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "2,003 USD",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "GMexico",
+   "linea": "Ferrocarril",
+   "termina": "",
+   "fuera": true,
+   "ext": true,
+   "cp": "Florida East Coast Holdings Corp.",
+   "cpais": "EUA",
+   "fuente": "GMEXICO RA 2025, historia de la emisora"
   },
   {
    "a": 2017,
@@ -1116,7 +1292,15 @@
    "tipo": "otro",
    "forma": "coloca",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "GMexico",
+   "linea": "Ferrocarril",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "",
+   "cpais": "",
+   "fuente": "GMEXICO RA 2025, historia de la emisora"
   },
   {
    "a": 2018,
@@ -1126,7 +1310,15 @@
    "tipo": "otro",
    "forma": "crea",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "GMexico",
+   "linea": "Autopistas",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "",
+   "cpais": "",
+   "fuente": "GMEXICO RA 2025, historia de la emisora"
   },
   {
    "a": 2018,
@@ -1136,7 +1328,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "400 USD",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "GMexico",
+   "linea": "Minería",
+   "termina": "",
+   "fuera": true,
+   "ext": true,
+   "cp": "Estado peruano (ProInversión)",
+   "cpais": "Perú",
+   "fuente": "Evento relevante BMV 21-feb-2018 (INF_ES_2018_03)"
   },
   {
    "a": 2020,
@@ -1146,7 +1346,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "GMexico",
+   "linea": "Energía",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "",
+   "cpais": "",
+   "fuente": "GMEXICO RA 2025, historia de la emisora"
   },
   {
    "a": 2021,
@@ -1156,7 +1364,15 @@
    "tipo": "venta",
    "forma": "vende",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "GMexico",
+   "linea": "Aeropuertos",
+   "termina": "sí",
+   "fuera": false,
+   "ext": false,
+   "cp": "mercado (BMV)",
+   "cpais": "",
+   "fuente": "Evento relevante 10-dic-2021 (INF_ES_CNVB_Y_BMV_2021_22)"
   },
   {
    "a": 2021,
@@ -1166,7 +1382,15 @@
    "tipo": "otro",
    "forma": "asociacion",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "GMexico",
+   "linea": "Construcción",
+   "termina": "",
+   "fuera": false,
+   "ext": true,
+   "cp": "Acciona",
+   "cpais": "España",
+   "fuente": "GMEXICO RA 2025, historia de la emisora; evento relevante 22-nov-2022"
   },
   {
    "a": 2022,
@@ -1176,7 +1400,15 @@
    "tipo": "otro",
    "forma": "reorganiza",
    "monto": "10,033 MXN",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "GMexico",
+   "linea": "Ferrocarril",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "",
+   "cpais": "",
+   "fuente": "Eventos relevantes GMXT 15-mar y 26-abr-2022; folleto de fusión"
   },
   {
    "a": 2023,
@@ -1186,7 +1418,15 @@
    "tipo": "venta",
    "forma": "vende",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "GMexico",
+   "linea": "Ferrocarril",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "Gobierno federal (Ferrocarril del Istmo, Marina)",
+   "cpais": "México",
+   "fuente": "Eventos relevantes 19-may y 02-jun-2023"
   },
   {
    "a": 2023,
@@ -1196,7 +1436,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "4,490 MXN",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "GMexico",
+   "linea": "Inmobiliario",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "accionistas de Planigrupo (BMV)",
+   "cpais": "",
+   "fuente": "GMEXICO RA 2025, historia de la emisora; eventos relevantes 14-mar y 14-abr-2023"
   },
   {
    "a": 2024,
@@ -1206,7 +1454,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "GMexico",
+   "linea": "Ferrocarril",
+   "termina": "",
+   "fuera": true,
+   "ext": true,
+   "cp": "Rail Ferry Investment Holdings y G&W Agave Holdings",
+   "cpais": "EUA",
+   "fuente": "Eventos relevantes GMXT 26-dic-2023 y 30-sep-2024; GMXT dictaminado 2024 nota 10"
   },
   {
    "a": 2024,
@@ -1216,7 +1472,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "GMexico",
+   "linea": "Inmobiliario",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "",
+   "cpais": "",
+   "fuente": "GMEXICO RA 2025, historia de la emisora; Planigrupo RA 2025"
   },
   {
    "a": 2025,
@@ -1226,7 +1490,15 @@
    "tipo": "compra",
    "forma": "compra_minoritarios",
    "monto": "7,590 MXN",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "GMexico",
+   "linea": "Ferrocarril",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "público inversionista",
+   "cpais": "",
+   "fuente": "GMEXICO RA 2025, historia de la emisora; eventos relevantes GMXT 27-jun-2025 y 16-ene-2026"
   },
   {
    "a": 2025,
@@ -1236,7 +1508,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "GMexico",
+   "linea": "Inmobiliario",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "",
+   "cpais": "",
+   "fuente": "GMEXICO dictaminado 2025, nota 1b, eventos relevantes"
   },
   {
    "a": 2026,
@@ -1246,7 +1526,15 @@
    "tipo": "venta",
    "forma": "vende",
    "monto": "7,700 MXN",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "GMexico",
+   "linea": "Autopistas",
+   "termina": "sí",
+   "fuera": false,
+   "ext": false,
+   "cp": "",
+   "cpais": "",
+   "fuente": "GMEXICO dictaminado 2025, nota 1b; eventos relevantes 13-jun-2025 y 16-abr-2026 (títulos en BIVA)"
   },
   {
    "a": 2026,
@@ -1256,7 +1544,73 @@
    "tipo": "otro",
    "forma": "asociacion",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "GMexico",
+   "linea": "Energía",
+   "termina": "",
+   "fuera": false,
+   "ext": true,
+   "cp": "Saavi Energía (Global Infrastructure Partners, BlackRock)",
+   "cpais": "EUA",
+   "fuente": "Eventos relevantes 27-abr-2026 y 8-sep-2026 (títulos en BIVA; texto por revisar)"
+  }
+ ],
+ "lineas": [
+  {
+   "em": "GMexico",
+   "nombre": "Grupo México",
+   "linea": "Minería",
+   "inicio": 1965,
+   "fin": null
+  },
+  {
+   "em": "GMexico",
+   "nombre": "Grupo México",
+   "linea": "Ferrocarril",
+   "inicio": 1997,
+   "fin": null
+  },
+  {
+   "em": "GMexico",
+   "nombre": "Grupo México",
+   "linea": "Perforación",
+   "inicio": 2009,
+   "fin": null
+  },
+  {
+   "em": "GMexico",
+   "nombre": "Grupo México",
+   "linea": "Aeropuertos",
+   "inicio": 2010,
+   "fin": 2021
+  },
+  {
+   "em": "GMexico",
+   "nombre": "Grupo México",
+   "linea": "Autopistas",
+   "inicio": 2011,
+   "fin": 2026
+  },
+  {
+   "em": "GMexico",
+   "nombre": "Grupo México",
+   "linea": "Energía",
+   "inicio": 2011,
+   "fin": null
+  },
+  {
+   "em": "GMexico",
+   "nombre": "Grupo México",
+   "linea": "Construcción",
+   "inicio": 2021,
+   "fin": null
+  },
+  {
+   "em": "GMexico",
+   "nombre": "Grupo México",
+   "linea": "Inmobiliario",
+   "inicio": 2023,
+   "fin": null
   }
  ],
  "subsidiarias": [

@@ -249,3 +249,17 @@
 .documentos .marcador.con-imagen img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
 .documentos .marcador.doc.con-imagen { aspect-ratio: 16 / 9; }
 .documentos .marcador.doc.con-imagen img { object-fit: contain; background: #fff; }
+
+/* Líneas de acumulación (2026-12-07): la gráfica del expediente, en el estilo del sitio */
+.la-figura { --ext: #1f6fb2; }
+.la-figura h3 { font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; margin: 0 0 10px; }
+.la-leyenda { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 13px; color: var(--tinta); margin-bottom: 8px; }
+.la-leyenda span { display: inline-flex; align-items: center; gap: 6px; }
+.la-marco { overflow-x: auto; }
+.la-svg { width: 100%; min-width: 720px; height: auto; display: block; }
+.la-reja { stroke: var(--reja); stroke-width: 1; }
+.la-eje { font-size: 11px; fill: var(--tenue); }
+.la-negocio { font-size: 12px; fill: var(--tinta); }
+.la-emisora { font-size: 12px; font-weight: 700; fill: var(--tinta); letter-spacing: 0.04em; }
+.la-estacion { cursor: help; outline: none; }
+.la-estacion:hover, .la-estacion:focus { opacity: .6; }

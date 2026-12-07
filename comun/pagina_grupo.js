@@ -91,7 +91,8 @@
     const ac = S.acumulacion || {}, ev = d.eventos || [];
     agregar("acumulacion", "Cómo acumula", "Paso 8 · concentración, centralización, diversificación e internacionalización", (ev.length || ac.destacado) && `
       <div class="s-texto">${ac.destacado ? `<p class="destacado">${ac.destacado}</p>` : ""}${parrafos(ac.texto)}</div>
-      ${ev.length ? `<figure class="figura ancha">${lineaTiempo(ev)}<figcaption><span class="clave clave-priv"></span>compra al Estado <span class="clave clave-compra"></span>compra <span class="clave clave-otro"></span>crea, se asocia o reorganiza <span class="clave clave-venta"></span>venta. ${ev.length} movimientos. Fuente: <code>${d.carpeta}/acumulacion/eventos.csv</code>.</figcaption></figure>` : ""}`);
+      ${ev.length && (d.lineas || []).length ? `<figure class="figura ancha la-figura"><h3>Líneas de acumulación: cada negocio en el tiempo</h3>${leyendaLineas(ev)}${lineasAcumulacion(ev, d.lineas)}<figcaption>Cada negocio nace con su primer movimiento documentado; la línea se corta cuando el grupo sale de él y sigue punteada si continúa hoy. Pasa el cursor (o toca) una estación para ver el movimiento, la contraparte y la fuente. Concentración: crece con inversión propia (círculo vacío). Centralización: compra capitales que ya existen (círculo lleno). ${ev.length} movimientos; la forma de cada uno es clasificación nuestra. Fuente: <code>${d.carpeta}/acumulacion/eventos.csv</code>.</figcaption>${listaMovimientos(ev)}</figure>`
+        : ev.length ? `<figure class="figura ancha">${lineaTiempo(ev)}<figcaption><span class="clave clave-priv"></span>compra al Estado <span class="clave clave-compra"></span>compra <span class="clave clave-otro"></span>crea, se asocia o reorganiza <span class="clave clave-venta"></span>venta. ${ev.length} movimientos. Fuente: <code>${d.carpeta}/acumulacion/eventos.csv</code>.</figcaption></figure>` : ""}`);
 
     /* 08–10 */
     const fi = S.financiarizacion;
@@ -154,6 +155,64 @@
     const li = `<li class="ar-${n.tipo || "nodo"}"><span class="ar-nombre">${esc(n.nombre)}${n.pct ? ` <b>${esc(n.pct)}</b>` : ""}</span>${n.nota ? `<span class="ar-nota">${esc(n.nota)}</span>` : ""}` +
       (n.hijos?.length ? `<ul>${n.hijos.map(h => arbol(h, false)).join("")}</ul>` : "") + "</li>";
     return raiz ? `<ul>${li}</ul>` : li;
+  }
+
+  /* Líneas de acumulación (2026-12-07): la misma gráfica del expediente (nucleo/plantilla.html), en el estilo del sitio.
+     Cada negocio (emisora + línea de eventos.csv) es una línea que nace con su primer movimiento y termina si el
+     grupo sale de él; cada movimiento es una estación con su forma. */
+  const FORMAS = { crea: "Crea (inversión propia)", compra: "Compra una empresa o negocio", compra_minoritarios: "Compra la parte de sus socios",
+    asociacion: "Se asocia con otro capital", vende: "Vende", cierra: "Cierra o suspende", reorganiza: "Reorganiza dentro del grupo", coloca: "Coloca acciones en bolsa" };
+  function marcaLA(x, y, f, fuera, ext, titulo) {
+    const c = ext ? "var(--ext)" : "var(--tinta)";
+    const t = { crea: "o", compra: "*", compra_minoritarios: "*", asociacion: "d", vende: "x", cierra: "s", reorganiza: ".", coloca: "t" }[f] || ".";
+    let g = "";
+    if (t === "o") g += `<circle cx="${x}" cy="${y}" r="5" fill="var(--papel)" stroke="${c}" stroke-width="2"/>`;
+    if (t === "*") g += `<circle cx="${x}" cy="${y}" r="5.5" fill="${c}"/>`;
+    if (t === "d") g += `<path d="M${x},${y - 6}L${x + 6},${y}L${x},${y + 6}L${x - 6},${y}Z" fill="${c}"/>`;
+    if (t === "x") g += `<path d="M${x - 5},${y - 5}L${x + 5},${y + 5}M${x + 5},${y - 5}L${x - 5},${y + 5}" stroke="${c}" stroke-width="2.5"/>`;
+    if (t === "s") g += `<rect x="${x - 4.5}" y="${y - 4.5}" width="9" height="9" fill="${c}"/>`;
+    if (t === ".") g += `<circle cx="${x}" cy="${y}" r="3" fill="var(--tenue)"/>`;
+    if (t === "t") g += `<path d="M${x},${y - 6}L${x + 6},${y + 5}L${x - 6},${y + 5}Z" fill="${c}"/>`;
+    if (fuera) g += `<circle cx="${x}" cy="${y}" r="9.5" fill="none" stroke="var(--tinta)" stroke-width="1.5"/>`;
+    return `<g class="la-estacion" tabindex="0">${titulo ? `<title>${esc(titulo)}</title>` : ""}${g}</g>`;
+  }
+  function leyendaLineas(ev) {
+    const ico = (svg, w = 22) => `<svg width="${w}" height="22" viewBox="${-w / 2} -11 ${w} 22" aria-hidden="true">${svg}</svg>`;
+    const formas = Object.keys(FORMAS).filter(f => ev.some(e => e.forma === f));
+    return `<div class="la-leyenda">${formas.map(f => `<span>${ico(marcaLA(0, 0, f, false, false, ""))}${FORMAS[f]}</span>`).join("")}` +
+      (ev.some(e => e.ext) ? `<span>${ico('<circle r="5.5" fill="var(--ext)"/>')}contraparte extranjera</span>` : "") +
+      (ev.some(e => e.fuera) ? `<span>${ico('<circle r="9.5" fill="none" stroke="var(--tinta)" stroke-width="1.5"/>')}negocio fuera de México</span>` : "") +
+      `<span>${ico('<line x1="-13" x2="13" stroke="var(--acento-g)" stroke-width="5" stroke-dasharray="2 5" opacity=".5"/>', 30)}sigue hasta hoy</span></div>`;
+  }
+  function lineasAcumulacion(ev, LN) {
+    const hoy = Math.max(...ev.map(e => e.a)), a0 = Math.floor(Math.min(...ev.map(e => e.a)) / 10) * 10, a1 = hoy + 2;
+    const W = 900, L = 250, R = 14, T = 22, rh = 30, emis = [...new Set(LN.map(l => l.em))], varias = emis.length > 1;
+    const alto = T + LN.length * rh + (varias ? emis.length * 22 : 0) + 10;
+    const X = a => (L + (a - a0) / (a1 - a0) * (W - L - R)).toFixed(1);
+    let h = "";
+    for (let a = Math.ceil(a0 / 10) * 10; a <= a1; a += 10)
+      h += `<line class="la-reja" x1="${X(a)}" x2="${X(a)}" y1="${T - 6}" y2="${alto - 10}"/><text class="la-eje" x="${X(a)}" y="12" text-anchor="middle">${a}</text>`;
+    let y = T, previa = null;
+    LN.forEach(l => {
+      if (varias && l.em !== previa) { y += 22; h += `<text class="la-emisora" x="4" y="${y - 6}">${esc(l.nombre)}</text>`; previa = l.em; }
+      const yc = y + rh / 2, fin = l.fin || hoy;
+      h += `<text class="la-negocio" x="${L - 10}" y="${yc + 4}" text-anchor="end">${esc(l.linea)}</text>`;
+      h += `<line x1="${X(l.inicio)}" x2="${X(fin)}" y1="${yc}" y2="${yc}" stroke="var(--acento-g)" stroke-width="5" stroke-linecap="round" opacity=".85"/>`;
+      if (!l.fin) h += `<line x1="${X(fin)}" x2="${X(a1)}" y1="${yc}" y2="${yc}" stroke="var(--acento-g)" stroke-width="5" stroke-dasharray="2 5" opacity=".5"/>`;
+      const usados = {};
+      ev.filter(e => e.em === l.em && e.linea === l.linea).forEach(e => {
+        const n = usados[e.a] = (usados[e.a] || 0) + 1;
+        const tit = `${e.a} · ${FORMAS[e.forma] || e.forma} · ${e.t}${e.fuera ? " (" + e.lugar + ")" : ""}\n${e.d}` +
+          (e.cp ? `\nContraparte: ${e.cp}${e.cpais ? " (" + e.cpais + ")" : ""}` : "") + (e.monto ? `\nMonto: ${e.monto}` : "") + `\nFuente: ${e.fuente}`;
+        h += marcaLA(+X(e.a) + (n - 1) * 7, yc, e.forma, e.fuera, e.ext, tit);
+      });
+      y += rh;
+    });
+    return `<div class="la-marco"><svg class="la-svg" viewBox="0 0 ${W} ${alto}" role="img" aria-label="Líneas de acumulación: cada negocio del grupo en el tiempo, con sus compras, ventas, creaciones y asociaciones">${h}</svg></div>`;
+  }
+  function listaMovimientos(ev) {
+    const fila = e => `<li class="lt-${e.tipo}"><span class="lt-anio">${e.a}</span><b>${esc(e.t)}</b><span class="lt-lugar">${esc(e.lugar)}</span><p>${esc(e.d)}${e.monto ? ` <span class="lt-monto">${esc(e.monto)}</span>` : ""}</p></li>`;
+    return `<details class="lt-mas"><summary>Ver los ${ev.length} movimientos</summary><ol class="lt-lista">${ev.map(fila).join("")}</ol></details>`;
   }
 
   function lineaTiempo(ev) {

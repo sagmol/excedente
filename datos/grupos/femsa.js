@@ -792,7 +792,15 @@
    "tipo": "otro",
    "forma": "crea",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "FEMSA",
+   "linea": "Cerveza",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "por confirmar",
+   "cpais": "",
+   "fuente": "Atlas FEMSA, evento H001: FEMSA (2005, p. 16); Pérez Sánchez (2015, p. 626) — https://www.sec.gov/Archives/edgar/data/1061736/000119312505072413/d20f.htm"
   },
   {
    "a": 1935,
@@ -802,7 +810,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "FEMSA",
+   "linea": "Cerveza",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "por confirmar",
+   "cpais": "",
+   "fuente": "Atlas FEMSA, evento H005: FEMSA (2003, p. 17) — https://www.sec.gov/Archives/edgar/data/1061736/000115752303002671/a4422668.txt"
   },
   {
    "a": 1936,
@@ -812,7 +828,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "FEMSA",
+   "linea": "Controladora",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "por confirmar",
+   "cpais": "",
+   "fuente": "Atlas FEMSA, evento H007: FEMSA (2005, p. 16); Pérez Sánchez (2015, p. 628); Morera Camacho (1998, p. 241) — https://www.sec.gov/Archives/edgar/data/1061736/000119312505072413/d20f.htm"
   },
   {
    "a": 1936,
@@ -822,7 +846,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "FEMSA",
+   "linea": "Empaques y refrigeración",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "por confirmar",
+   "cpais": "",
+   "fuente": "Atlas FEMSA, evento H008: FEMSA (2005, p. 16); FEMSA (2003, p. 17) — https://www.sec.gov/Archives/edgar/data/1061736/000119312505072413/d20f.htm"
   },
   {
    "a": 1957,
@@ -832,7 +864,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "FEMSA",
+   "linea": "Empaques y refrigeración",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "por confirmar",
+   "cpais": "",
+   "fuente": "Atlas FEMSA, evento H010: FEMSA (2005, p. 16); FEMSA (2003, p. 17) — https://www.sec.gov/Archives/edgar/data/1061736/000119312505072413/d20f.htm"
   },
   {
    "a": 1974,
@@ -842,7 +882,15 @@
    "tipo": "venta",
    "forma": "vende",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "FEMSA",
+   "linea": "Controladora",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "por confirmar",
+   "cpais": "",
+   "fuente": "Atlas FEMSA, evento H012: FEMSA (2005, p. 16); Pérez Sánchez (2015, p. 628); Pérez Sánchez (2015, p. 629); FEMSA (2003, p. 18); Basave Kunhardt (2001, p. 69); Basave Kunhardt (2001, p. 70); Cordero y Santín (1977, p. 29) — https://www.sec.gov/Archives/edgar/data/1061736/000119312505072413/d20f.htm"
   },
   {
    "a": 1978,
@@ -852,7 +900,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "FEMSA",
+   "linea": "Comercio (OXXO)",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "por confirmar",
+   "cpais": "",
+   "fuente": "Atlas FEMSA, evento H015: FEMSA (2005, p. 55) — https://www.sec.gov/Archives/edgar/data/1061736/000119312505072413/d20f.htm"
   },
   {
    "a": 1979,
@@ -862,7 +918,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "FEMSA",
+   "linea": "Empaques y refrigeración",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "por confirmar",
+   "cpais": "",
+   "fuente": "Atlas FEMSA, evento H018: FEMSA (2003, p. 63); Pérez Sánchez (2015, p. 638) — https://www.sec.gov/Archives/edgar/data/1061736/000115752303002671/a4422668.txt"
   },
   {
    "a": 1979,
@@ -872,7 +936,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "FEMSA",
+   "linea": "Refrescos (Coca-Cola FEMSA)",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "por confirmar",
+   "cpais": "",
+   "fuente": "Atlas FEMSA, evento H017: FEMSA (2004, sección «Coca-Cola FEMSA Overview and Background») — https://www.sec.gov/Archives/edgar/data/1061736/000102444604000019/fmx_form20f.htm"
   },
   {
    "a": 1982,
@@ -882,7 +954,15 @@
    "tipo": "venta",
    "forma": "vende",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "FEMSA",
+   "linea": "Banca, pagos y Spin",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "por confirmar",
+   "cpais": "",
+   "fuente": "Atlas FEMSA, evento H020: FEMSA (2005, p. 17); FEMSA (2005, p. 16) — https://www.sec.gov/Archives/edgar/data/1061736/000119312505072413/d20f.htm"
   },
   {
    "a": 1985,
@@ -892,7 +972,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "FEMSA",
+   "linea": "Cerveza",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "por confirmar",
+   "cpais": "",
+   "fuente": "Atlas FEMSA, evento H024: FEMSA (2005, p. 17); Pérez Sánchez (2015, p. 633); FEMSA (2003, p. 18); Basave Kunhardt (1994, p. 157) — https://www.sec.gov/Archives/edgar/data/1061736/000119312505072413/d20f.htm"
   },
   {
    "a": 1985,
@@ -902,7 +990,15 @@
    "tipo": "otro",
    "forma": "reorganiza",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "FEMSA",
+   "linea": "Controladora",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "por confirmar",
+   "cpais": "",
+   "fuente": "Atlas FEMSA, evento H025: Pérez Sánchez (2015, p. 633) — http://www.web.facpya.uanl.mx/vinculategica/Revistas/621-644%20FEMSA%20UN%20GRUPO%20ECONOMICO%20NACIONAL.pdf#page=13"
   },
   {
    "a": 1988,
@@ -912,7 +1008,15 @@
    "tipo": "otro",
    "forma": "reorganiza",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "FEMSA",
+   "linea": "Controladora",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "por confirmar",
+   "cpais": "",
+   "fuente": "Atlas FEMSA, evento H028: FEMSA (2005, p. 17); FEMSA (2003, p. 18); Morera Camacho (1998, p. 158) — https://www.sec.gov/Archives/edgar/data/1061736/000119312505072413/d20f.htm"
   },
   {
    "a": 1988,
@@ -922,7 +1026,15 @@
    "tipo": "venta",
    "forma": "vende",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "FEMSA",
+   "linea": "Controladora",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "por confirmar",
+   "cpais": "",
+   "fuente": "Atlas FEMSA, evento H029: Pérez Sánchez (2015, p. 634); FEMSA (2005, p. 16); FEMSA (2003, p. 18); Basave Kunhardt (1994, p. 157) — http://www.web.facpya.uanl.mx/vinculategica/Revistas/621-644%20FEMSA%20UN%20GRUPO%20ECONOMICO%20NACIONAL.pdf#page=14"
   },
   {
    "a": 1988,
@@ -932,7 +1044,15 @@
    "tipo": "venta",
    "forma": "vende",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "FEMSA",
+   "linea": "Controladora",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "por confirmar",
+   "cpais": "",
+   "fuente": "Atlas FEMSA, evento H030: FEMSA (2003, p. 18) — https://www.sec.gov/Archives/edgar/data/1061736/000115752303002671/a4422668.txt"
   },
   {
    "a": 1990,
@@ -942,7 +1062,15 @@
    "tipo": "venta",
    "forma": "vende",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "FEMSA",
+   "linea": "Controladora",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "por confirmar",
+   "cpais": "",
+   "fuente": "Atlas FEMSA, evento H031: Basave Kunhardt (1994, p. 157) — https://ru.dgb.unam.mx/handle/20.500.14330/TES01000214538"
   },
   {
    "a": 1991,
@@ -952,7 +1080,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "FEMSA",
+   "linea": "Banca, pagos y Spin",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "por confirmar",
+   "cpais": "",
+   "fuente": "Atlas FEMSA, evento H033: FEMSA (2005, p. 17); Pérez Sánchez (2015, p. 638); FEMSA (2003, p. 18); Garrido (1994, p. 171); Morera Camacho (1998, p. 190); Morera Camacho (1998, p. 191); Morera Camacho (1998, p. 203); Basave Kunhardt (1994, p. 162) — https://www.sec.gov/Archives/edgar/data/1061736/000119312505072413/d20f.htm"
   },
   {
    "a": 1991,
@@ -962,7 +1098,15 @@
    "tipo": "otro",
    "forma": "reorganiza",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "FEMSA",
+   "linea": "Refrescos (Coca-Cola FEMSA)",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "por confirmar",
+   "cpais": "",
+   "fuente": "Atlas FEMSA, evento H034: FEMSA (2004, sección «Coca-Cola FEMSA Overview and Background») — https://www.sec.gov/Archives/edgar/data/1061736/000102444604000019/fmx_form20f.htm"
   },
   {
    "a": 1992,
@@ -972,7 +1116,15 @@
    "tipo": "otro",
    "forma": "reorganiza",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "FEMSA",
+   "linea": "Banca, pagos y Spin",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "por confirmar",
+   "cpais": "",
+   "fuente": "Atlas FEMSA, evento H036: FEMSA (2005, p. 17); FEMSA (2003, p. 18) — https://www.sec.gov/Archives/edgar/data/1061736/000119312505072413/d20f.htm"
   },
   {
    "a": 1992,
@@ -982,7 +1134,15 @@
    "tipo": "venta",
    "forma": "vende",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "FEMSA",
+   "linea": "Controladora",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "por confirmar",
+   "cpais": "",
+   "fuente": "Atlas FEMSA, evento H039: FEMSA (2003, p. 18) — https://www.sec.gov/Archives/edgar/data/1061736/000115752303002671/a4422668.txt"
   },
   {
    "a": 1992,
@@ -992,7 +1152,15 @@
    "tipo": "venta",
    "forma": "vende",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "FEMSA",
+   "linea": "Refrescos (Coca-Cola FEMSA)",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "por confirmar",
+   "cpais": "",
+   "fuente": "Atlas FEMSA, evento H037: Pérez Sánchez (2015, p. 638); FEMSA (2003, p. 19); Morera Camacho (1998, p. 187); Basave Kunhardt (1994, p. 179) — http://www.web.facpya.uanl.mx/vinculategica/Revistas/621-644%20FEMSA%20UN%20GRUPO%20ECONOMICO%20NACIONAL.pdf#page=18"
   },
   {
    "a": 1993,
@@ -1002,7 +1170,15 @@
    "tipo": "venta",
    "forma": "vende",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "FEMSA",
+   "linea": "Refrescos (Coca-Cola FEMSA)",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "por confirmar",
+   "cpais": "",
+   "fuente": "Atlas FEMSA, evento H041: FEMSA (2005, p. 21); Pérez Sánchez (2015, p. 636) — https://www.sec.gov/Archives/edgar/data/1061736/000119312505072413/d20f.htm"
   },
   {
    "a": 1993,
@@ -1012,7 +1188,15 @@
    "tipo": "otro",
    "forma": "reorganiza",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "FEMSA",
+   "linea": "Refrescos (Coca-Cola FEMSA)",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "por confirmar",
+   "cpais": "",
+   "fuente": "Atlas FEMSA, evento H042: FEMSA (2005, p. 21) — https://www.sec.gov/Archives/edgar/data/1061736/000119312505072413/d20f.htm"
   },
   {
    "a": 1994,
@@ -1022,7 +1206,15 @@
    "tipo": "venta",
    "forma": "vende",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "FEMSA",
+   "linea": "Cerveza",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "por confirmar",
+   "cpais": "",
+   "fuente": "Atlas FEMSA, evento H044: FEMSA (2005, p. 17); FEMSA (2003, p. 22) — https://www.sec.gov/Archives/edgar/data/1061736/000119312505072413/d20f.htm"
   },
   {
    "a": 1994,
@@ -1032,7 +1224,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "FEMSA",
+   "linea": "Refrescos (Coca-Cola FEMSA)",
+   "termina": "",
+   "fuera": true,
+   "ext": false,
+   "cp": "por confirmar",
+   "cpais": "",
+   "fuente": "Atlas FEMSA, evento H045: FEMSA (2005, p. 21); FEMSA (2005, p. 86); Basave Kunhardt y Bravo (2024, p. 96) — https://www.sec.gov/Archives/edgar/data/1061736/000119312505072413/d20f.htm"
   },
   {
    "a": 1996,
@@ -1042,7 +1242,15 @@
    "tipo": "venta",
    "forma": "vende",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "FEMSA",
+   "linea": "Banca, pagos y Spin",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "por confirmar",
+   "cpais": "",
+   "fuente": "Atlas FEMSA, evento H048: FEMSA (2005, p. 17); FEMSA (2003, p. 18) — https://www.sec.gov/Archives/edgar/data/1061736/000119312505072413/d20f.htm"
   },
   {
    "a": 1996,
@@ -1052,7 +1260,15 @@
    "tipo": "otro",
    "forma": "asociacion",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "FEMSA",
+   "linea": "Empaques y refrigeración",
+   "termina": "",
+   "fuera": true,
+   "ext": false,
+   "cp": "por confirmar",
+   "cpais": "",
+   "fuente": "Atlas FEMSA, evento H049: FEMSA (2003, p. 52) — https://www.sec.gov/Archives/edgar/data/1061736/000115752303002671/a4422668.txt"
   },
   {
    "a": 1996,
@@ -1062,7 +1278,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "FEMSA",
+   "linea": "Refrescos (Coca-Cola FEMSA)",
+   "termina": "",
+   "fuera": true,
+   "ext": false,
+   "cp": "por confirmar",
+   "cpais": "",
+   "fuente": "Atlas FEMSA, evento H047: FEMSA (2005, p. 21) — https://www.sec.gov/Archives/edgar/data/1061736/000119312505072413/d20f.htm"
   },
   {
    "a": 1998,
@@ -1072,7 +1296,15 @@
    "tipo": "venta",
    "forma": "vende",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "FEMSA",
+   "linea": "Cerveza",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "por confirmar",
+   "cpais": "",
+   "fuente": "Atlas FEMSA, evento H051: FEMSA (2003, p. 22) — https://www.sec.gov/Archives/edgar/data/1061736/000115752303002671/a4422668.txt"
   },
   {
    "a": 1998,
@@ -1082,7 +1314,15 @@
    "tipo": "otro",
    "forma": "reorganiza",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "FEMSA",
+   "linea": "Controladora",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "por confirmar",
+   "cpais": "",
+   "fuente": "Atlas FEMSA, evento H050: FEMSA (2005, p. 17) — https://www.sec.gov/Archives/edgar/data/1061736/000119312505072413/d20f.htm"
   },
   {
    "a": 2000,
@@ -1092,7 +1332,15 @@
    "tipo": "venta",
    "forma": "vende",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "FEMSA",
+   "linea": "Empaques y refrigeración",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "por confirmar",
+   "cpais": "",
+   "fuente": "Atlas FEMSA, evento H054: FEMSA (2003, p. 58) — https://www.sec.gov/Archives/edgar/data/1061736/000115752303002671/a4422668.txt"
   },
   {
    "a": 2001,
@@ -1102,7 +1350,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "FEMSA",
+   "linea": "Refrescos (Coca-Cola FEMSA)",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "por confirmar",
+   "cpais": "",
+   "fuente": "Atlas FEMSA, evento H055: FEMSA (2005, p. 27); FEMSA (2003, p. 17); Pérez Sánchez (2015, p. 635); FEMSA (2011, p. 55) — https://www.sec.gov/Archives/edgar/data/1061736/000119312505072413/d20f.htm"
   },
   {
    "a": 2002,
@@ -1112,7 +1368,15 @@
    "tipo": "venta",
    "forma": "vende",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "FEMSA",
+   "linea": "Controladora",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "por confirmar",
+   "cpais": "",
+   "fuente": "Atlas FEMSA, evento H057: FEMSA (2005, p. 17) — https://www.sec.gov/Archives/edgar/data/1061736/000119312505072413/d20f.htm"
   },
   {
    "a": 2003,
@@ -1122,7 +1386,15 @@
    "tipo": "otro",
    "forma": "reorganiza",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "FEMSA",
+   "linea": "Empaques y refrigeración",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "por confirmar",
+   "cpais": "",
+   "fuente": "Atlas FEMSA, evento H062: FEMSA (2004, sección «FEMSA Empaques Business Overview») — https://www.sec.gov/Archives/edgar/data/1061736/000102444604000019/fmx_form20f.htm"
   },
   {
    "a": 2003,
@@ -1132,7 +1404,15 @@
    "tipo": "otro",
    "forma": "asociacion",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "FEMSA",
+   "linea": "Logística y distribución",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "por confirmar",
+   "cpais": "",
+   "fuente": "Atlas FEMSA, evento H060: FEMSA (2004, sección «Other Business Segment») — https://www.sec.gov/Archives/edgar/data/1061736/000102444604000019/fmx_form20f.htm"
   },
   {
    "a": 2003,
@@ -1142,7 +1422,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "FEMSA",
+   "linea": "Refrescos (Coca-Cola FEMSA)",
+   "termina": "",
+   "fuera": true,
+   "ext": false,
+   "cp": "por confirmar",
+   "cpais": "",
+   "fuente": "Atlas FEMSA, evento H059: FEMSA (2005, p. 17); FEMSA (2005, p. 18); FEMSA (2005, p. 2); Pérez Sánchez (2015, p. 636); FEMSA (2003, p. 19) — https://www.sec.gov/Archives/edgar/data/1061736/000119312505072413/d20f.htm"
   },
   {
    "a": 2004,
@@ -1152,7 +1440,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "FEMSA",
+   "linea": "Cerveza",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "por confirmar",
+   "cpais": "",
+   "fuente": "Atlas FEMSA, evento H064: FEMSA (2005, p. 18); FEMSA (2005, p. 91); Pérez Sánchez (2015, p. 635) — https://www.sec.gov/Archives/edgar/data/1061736/000119312505072413/d20f.htm"
   },
   {
    "a": 2004,
@@ -1162,7 +1458,15 @@
    "tipo": "otro",
    "forma": "reorganiza",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "FEMSA",
+   "linea": "Refrescos (Coca-Cola FEMSA)",
+   "termina": "",
+   "fuera": true,
+   "ext": false,
+   "cp": "por confirmar",
+   "cpais": "",
+   "fuente": "Atlas FEMSA, evento H065: FEMSA (2005, p. 22) — https://www.sec.gov/Archives/edgar/data/1061736/000119312505072413/d20f.htm"
   },
   {
    "a": 2005,
@@ -1172,7 +1476,15 @@
    "tipo": "otro",
    "forma": "reorganiza",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "FEMSA",
+   "linea": "Controladora",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "por confirmar",
+   "cpais": "",
+   "fuente": "Atlas FEMSA, evento H068: FEMSA (2006, p. 19) — https://www.sec.gov/Archives/edgar/data/1061736/000119312506139222/d20f.htm"
   },
   {
    "a": 2006,
@@ -1182,7 +1494,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "FEMSA",
+   "linea": "Cerveza",
+   "termina": "",
+   "fuera": true,
+   "ext": false,
+   "cp": "por confirmar",
+   "cpais": "",
+   "fuente": "Atlas FEMSA, evento H071: FEMSA (2007, p. 19); FEMSA (2007, p. 12) — https://www.sec.gov/Archives/edgar/data/1061736/000119312507145533/d20f.htm"
   },
   {
    "a": 2007,
@@ -1192,7 +1512,15 @@
    "tipo": "otro",
    "forma": "asociacion",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "FEMSA",
+   "linea": "Refrescos (Coca-Cola FEMSA)",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "por confirmar",
+   "cpais": "",
+   "fuente": "Atlas FEMSA, evento H075: FEMSA (2008, p. 18); FEMSA (2008, p. 23); FEMSA (2007, p. 24) — https://www.sec.gov/Archives/edgar/data/1061736/000119312508143966/d20f.htm"
   },
   {
    "a": 2007,
@@ -1202,7 +1530,15 @@
    "tipo": "venta",
    "forma": "vende",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "FEMSA",
+   "linea": "Refrescos (Coca-Cola FEMSA)",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "por confirmar",
+   "cpais": "",
+   "fuente": "Atlas FEMSA, evento H077: FEMSA (2009, p. 24) — https://www.sec.gov/Archives/edgar/data/1061736/000119312509141851/d20f.htm"
   },
   {
    "a": 2008,
@@ -1212,7 +1548,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "FEMSA",
+   "linea": "Refrescos (Coca-Cola FEMSA)",
+   "termina": "",
+   "fuera": true,
+   "ext": false,
+   "cp": "por confirmar",
+   "cpais": "",
+   "fuente": "Atlas FEMSA, evento H081: FEMSA (2009, p. 19) — https://www.sec.gov/Archives/edgar/data/1061736/000119312509141851/d20f.htm"
   },
   {
    "a": 2008,
@@ -1222,7 +1566,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "FEMSA",
+   "linea": "Refrescos (Coca-Cola FEMSA)",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "por confirmar",
+   "cpais": "",
+   "fuente": "Atlas FEMSA, evento H082: FEMSA (2009, p. 24) — https://www.sec.gov/Archives/edgar/data/1061736/000119312509141851/d20f.htm"
   },
   {
    "a": 2008,
@@ -1232,7 +1584,15 @@
    "tipo": "venta",
    "forma": "vende",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "FEMSA",
+   "linea": "Refrescos (Coca-Cola FEMSA)",
+   "termina": "",
+   "fuera": true,
+   "ext": false,
+   "cp": "por confirmar",
+   "cpais": "",
+   "fuente": "Atlas FEMSA, evento H083: FEMSA (2009, p. 24) — https://www.sec.gov/Archives/edgar/data/1061736/000119312509141851/d20f.htm"
   },
   {
    "a": 2009,
@@ -1242,7 +1602,15 @@
    "tipo": "otro",
    "forma": "asociacion",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "FEMSA",
+   "linea": "Refrescos (Coca-Cola FEMSA)",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "por confirmar",
+   "cpais": "",
+   "fuente": "Atlas FEMSA, evento H088: FEMSA (2010, p. 26); Pérez Sánchez (2015, p. 637) — https://www.sec.gov/Archives/edgar/data/1061736/000119312510147430/d20f.htm"
   },
   {
    "a": 2010,
@@ -1252,7 +1620,15 @@
    "tipo": "venta",
    "forma": "vende",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "FEMSA",
+   "linea": "Cerveza",
+   "termina": "",
+   "fuera": true,
+   "ext": false,
+   "cp": "por confirmar",
+   "cpais": "",
+   "fuente": "Atlas FEMSA, evento H089: FEMSA (2011, p. 21); FEMSA (2011, p. 2); FEMSA (2011, p. F-25); FEMSA (2011, p. F-8); Pérez Sánchez (2015, p. 637); Pérez Sánchez (2015, p. 639); Basave Kunhardt y Bravo (2024, p. 101) — https://www.sec.gov/Archives/edgar/data/1061736/000119312511175989/d20f.htm"
   },
   {
    "a": 2010,
@@ -1262,7 +1638,15 @@
    "tipo": "venta",
    "forma": "vende",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "FEMSA",
+   "linea": "Empaques y refrigeración",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "por confirmar",
+   "cpais": "",
+   "fuente": "Atlas FEMSA, evento H092: FEMSA (2011, p. 21); FEMSA (2012, p. F-26) — https://www.sec.gov/Archives/edgar/data/1061736/000119312511175989/d20f.htm"
   },
   {
    "a": 2010,
@@ -1272,7 +1656,15 @@
    "tipo": "otro",
    "forma": "asociacion",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "FEMSA",
+   "linea": "Refrescos (Coca-Cola FEMSA)",
+   "termina": "",
+   "fuera": true,
+   "ext": false,
+   "cp": "por confirmar",
+   "cpais": "",
+   "fuente": "Atlas FEMSA, evento H090: FEMSA (2014, p. 25); FEMSA (2011, p. F-25) — https://www.sec.gov/Archives/edgar/data/1061736/000119312514145967/d698770d20f.htm"
   },
   {
    "a": 2010,
@@ -1282,7 +1674,15 @@
    "tipo": "venta",
    "forma": "vende",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "FEMSA",
+   "linea": "Refrescos (Coca-Cola FEMSA)",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "por confirmar",
+   "cpais": "",
+   "fuente": "Atlas FEMSA, evento H091: FEMSA (2011, p. 21); FEMSA (2012, p. F-26) — https://www.sec.gov/Archives/edgar/data/1061736/000119312511175989/d20f.htm"
   },
   {
    "a": 2011,
@@ -1292,7 +1692,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "FEMSA",
+   "linea": "Logística y distribución",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "por confirmar",
+   "cpais": "",
+   "fuente": "Atlas FEMSA, evento H096: FEMSA (2011, p. 22) — https://www.sec.gov/Archives/edgar/data/1061736/000119312511175989/d20f.htm"
   },
   {
    "a": 2011,
@@ -1302,7 +1710,15 @@
    "tipo": "otro",
    "forma": "asociacion",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "FEMSA",
+   "linea": "Refrescos (Coca-Cola FEMSA)",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "por confirmar",
+   "cpais": "",
+   "fuente": "Atlas FEMSA, evento H095: FEMSA (2012, p. 23); Pérez Sánchez (2015, p. 636); FEMSA (2011, p. 22); FEMSA (2012) — https://www.sec.gov/Archives/edgar/data/1061736/000119312512191729/d333867d20f.htm"
   },
   {
    "a": 2011,
@@ -1312,7 +1728,15 @@
    "tipo": "otro",
    "forma": "asociacion",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "FEMSA",
+   "linea": "Refrescos (Coca-Cola FEMSA)",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "por confirmar",
+   "cpais": "",
+   "fuente": "Atlas FEMSA, evento H097: FEMSA (2012, p. 23) — https://www.sec.gov/Archives/edgar/data/1061736/000119312512191729/d333867d20f.htm"
   },
   {
    "a": 2011,
@@ -1322,7 +1746,15 @@
    "tipo": "otro",
    "forma": "asociacion",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "FEMSA",
+   "linea": "Refrescos (Coca-Cola FEMSA)",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "por confirmar",
+   "cpais": "",
+   "fuente": "Atlas FEMSA, evento H098: FEMSA (2012, p. 23) — https://www.sec.gov/Archives/edgar/data/1061736/000119312512191729/d333867d20f.htm"
   },
   {
    "a": 2012,
@@ -1332,7 +1764,15 @@
    "tipo": "venta",
    "forma": "vende",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "FEMSA",
+   "linea": "Empaques y refrigeración",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "por confirmar",
+   "cpais": "",
+   "fuente": "Atlas FEMSA, evento H104: FEMSA (2013, p. 21) — https://www.sec.gov/Archives/edgar/data/1061736/000119312513146138/d513408d20f.htm"
   },
   {
    "a": 2012,
@@ -1342,7 +1782,15 @@
    "tipo": "venta",
    "forma": "vende",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "FEMSA",
+   "linea": "Logística y distribución",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "por confirmar",
+   "cpais": "",
+   "fuente": "Atlas FEMSA, evento H101: FEMSA (2012, p. 24); FEMSA (2013, p. 20) — https://www.sec.gov/Archives/edgar/data/1061736/000119312512191729/d333867d20f.htm"
   },
   {
    "a": 2012,
@@ -1352,7 +1800,15 @@
    "tipo": "otro",
    "forma": "asociacion",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "FEMSA",
+   "linea": "Refrescos (Coca-Cola FEMSA)",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "por confirmar",
+   "cpais": "",
+   "fuente": "Atlas FEMSA, evento H102: FEMSA (2013, p. 20) — https://www.sec.gov/Archives/edgar/data/1061736/000119312513146138/d513408d20f.htm"
   },
   {
    "a": 2013,
@@ -1362,7 +1818,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "FEMSA",
+   "linea": "Comercio (OXXO)",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "por confirmar",
+   "cpais": "",
+   "fuente": "Atlas FEMSA, evento H112: FEMSA (2014, p. 21); FEMSA (2019, p. 20); FEMSA (2014, p. F-40) — https://www.sec.gov/Archives/edgar/data/1061736/000119312514145967/d698770d20f.htm"
   },
   {
    "a": 2013,
@@ -1372,7 +1836,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "FEMSA",
+   "linea": "Logística y distribución",
+   "termina": "",
+   "fuera": true,
+   "ext": false,
+   "cp": "por confirmar",
+   "cpais": "",
+   "fuente": "Atlas FEMSA, evento H113: FEMSA (2014, p. F-40) — https://www.sec.gov/Archives/edgar/data/1061736/000119312514145967/d698770d20f.htm"
   },
   {
    "a": 2013,
@@ -1382,7 +1854,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "FEMSA",
+   "linea": "Refrescos (Coca-Cola FEMSA)",
+   "termina": "",
+   "fuera": true,
+   "ext": false,
+   "cp": "por confirmar",
+   "cpais": "",
+   "fuente": "Atlas FEMSA, evento H106: FEMSA (2014, p. 21); Basave Kunhardt y Bravo (2024, p. 96); FEMSA (2013, p. 21) — https://www.sec.gov/Archives/edgar/data/1061736/000119312514145967/d698770d20f.htm"
   },
   {
    "a": 2013,
@@ -1392,7 +1872,15 @@
    "tipo": "otro",
    "forma": "asociacion",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "FEMSA",
+   "linea": "Refrescos (Coca-Cola FEMSA)",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "por confirmar",
+   "cpais": "",
+   "fuente": "Atlas FEMSA, evento H107: FEMSA (2014, p. 21); FEMSA (2014, p. 27); FEMSA (2014, p. F-36); FEMSA (2015, p. 73) — https://www.sec.gov/Archives/edgar/data/1061736/000119312514145967/d698770d20f.htm"
   },
   {
    "a": 2013,
@@ -1402,7 +1890,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "FEMSA",
+   "linea": "Refrescos (Coca-Cola FEMSA)",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "por confirmar",
+   "cpais": "",
+   "fuente": "Atlas FEMSA, evento H110: FEMSA (2014, p. 21); FEMSA (2014, p. F-35) — https://www.sec.gov/Archives/edgar/data/1061736/000119312514145967/d698770d20f.htm"
   },
   {
    "a": 2013,
@@ -1412,7 +1908,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "FEMSA",
+   "linea": "Refrescos (Coca-Cola FEMSA)",
+   "termina": "",
+   "fuera": true,
+   "ext": false,
+   "cp": "por confirmar",
+   "cpais": "",
+   "fuente": "Atlas FEMSA, evento H111: FEMSA (2014, p. 21); FEMSA (2015, p. 25); FEMSA (2014, p. F-34) — https://www.sec.gov/Archives/edgar/data/1061736/000119312514145967/d698770d20f.htm"
   },
   {
    "a": 2013,
@@ -1422,7 +1926,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "FEMSA",
+   "linea": "Salud (farmacias)",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "por confirmar",
+   "cpais": "",
+   "fuente": "Atlas FEMSA, evento H108: FEMSA (2013, p. 21); FEMSA (2014, p. 21); FEMSA (2014, p. F-40) — https://www.sec.gov/Archives/edgar/data/1061736/000119312513146138/d513408d20f.htm"
   },
   {
    "a": 2013,
@@ -1432,7 +1944,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "FEMSA",
+   "linea": "Salud (farmacias)",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "por confirmar",
+   "cpais": "",
+   "fuente": "Atlas FEMSA, evento H109: FEMSA (2014, p. 21); FEMSA (2014, p. F-40) — https://www.sec.gov/Archives/edgar/data/1061736/000119312514145967/d698770d20f.htm"
   },
   {
    "a": 2015,
@@ -1442,7 +1962,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "FEMSA",
+   "linea": "Salud (farmacias)",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "por confirmar",
+   "cpais": "",
+   "fuente": "Atlas FEMSA, evento H117: FEMSA (2015, p. 20); FEMSA (2016, p. 22); FEMSA (2016, p. F-41) — https://www.sec.gov/Archives/edgar/data/1061736/000119312515140330/d897805d20f.htm"
   },
   {
    "a": 2015,
@@ -1452,7 +1980,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "FEMSA",
+   "linea": "Salud (farmacias)",
+   "termina": "",
+   "fuera": true,
+   "ext": false,
+   "cp": "por confirmar",
+   "cpais": "",
+   "fuente": "Atlas FEMSA, evento H118: FEMSA (2016, p. 22); FEMSA (2016, p. F-37) — https://www.sec.gov/Archives/edgar/data/1061736/000119312516548524/d172566d20f.htm"
   },
   {
    "a": 2016,
@@ -1462,7 +1998,15 @@
    "tipo": "compra",
    "forma": "compra_minoritarios",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "FEMSA",
+   "linea": "Comercio (OXXO)",
+   "termina": "",
+   "fuera": true,
+   "ext": false,
+   "cp": "por confirmar",
+   "cpais": "",
+   "fuente": "Atlas FEMSA, evento H119: FEMSA (2017, p. 23); FEMSA (2017, p. F-38) — https://www.sec.gov/Archives/edgar/data/1061736/000119312517132722/d257565d20f.htm"
   },
   {
    "a": 2016,
@@ -1472,7 +2016,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "FEMSA",
+   "linea": "Comercio (OXXO)",
+   "termina": "",
+   "fuera": true,
+   "ext": false,
+   "cp": "por confirmar",
+   "cpais": "",
+   "fuente": "Atlas FEMSA, evento H120: FEMSA (2017, p. 23); FEMSA (2017, p. F-38) — https://www.sec.gov/Archives/edgar/data/1061736/000119312517132722/d257565d20f.htm"
   },
   {
    "a": 2016,
@@ -1482,7 +2034,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "FEMSA",
+   "linea": "Refrescos (Coca-Cola FEMSA)",
+   "termina": "",
+   "fuera": true,
+   "ext": false,
+   "cp": "por confirmar",
+   "cpais": "",
+   "fuente": "Atlas FEMSA, evento H123: FEMSA (2017, p. 23); FEMSA (2017, p. 28); FEMSA (2017, p. F-35); FEMSA (2017, p. 93) — https://www.sec.gov/Archives/edgar/data/1061736/000119312517132722/d257565d20f.htm"
   },
   {
    "a": 2016,
@@ -1492,7 +2052,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "FEMSA",
+   "linea": "Salud (farmacias)",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "por confirmar",
+   "cpais": "",
+   "fuente": "Atlas FEMSA, evento H121: FEMSA (2017, p. 52); FEMSA (2017, p. F-38) — https://www.sec.gov/Archives/edgar/data/1061736/000119312517132722/d257565d20f.htm"
   },
   {
    "a": 2016,
@@ -1502,7 +2070,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "FEMSA",
+   "linea": "Salud (farmacias)",
+   "termina": "",
+   "fuera": true,
+   "ext": false,
+   "cp": "por confirmar",
+   "cpais": "",
+   "fuente": "Atlas FEMSA, evento H122: FEMSA (2017, p. 52); FEMSA (2017, p. F-38) — https://www.sec.gov/Archives/edgar/data/1061736/000119312517132722/d257565d20f.htm"
   },
   {
    "a": 2017,
@@ -1512,7 +2088,15 @@
    "tipo": "venta",
    "forma": "vende",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "FEMSA",
+   "linea": "Cerveza",
+   "termina": "",
+   "fuera": true,
+   "ext": false,
+   "cp": "por confirmar",
+   "cpais": "",
+   "fuente": "Atlas FEMSA, evento H127: FEMSA (2018, p. 22); FEMSA (2018, p. F-44); FEMSA (2018, p. F-17) — https://www.sec.gov/Archives/edgar/data/1061736/000119312518129003/d536132d20f.htm"
   },
   {
    "a": 2018,
@@ -1522,7 +2106,15 @@
    "tipo": "otro",
    "forma": "reorganiza",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "FEMSA",
+   "linea": "Comercio (OXXO)",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "por confirmar",
+   "cpais": "",
+   "fuente": "Atlas FEMSA, evento H132: FEMSA (2019, p. 20) — https://www.sec.gov/Archives/edgar/data/1061736/000119312519117240/d694088d20f.htm"
   },
   {
    "a": 2018,
@@ -1532,7 +2124,15 @@
    "tipo": "venta",
    "forma": "vende",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "FEMSA",
+   "linea": "Refrescos (Coca-Cola FEMSA)",
+   "termina": "",
+   "fuera": true,
+   "ext": false,
+   "cp": "por confirmar",
+   "cpais": "",
+   "fuente": "Atlas FEMSA, evento H130: FEMSA (2020, p. 20); FEMSA (2019, p. 59); FEMSA (2019, p. 80) — https://www.sec.gov/Archives/edgar/data/1061736/000119312520123260/d869153d20f.htm"
   },
   {
    "a": 2019,
@@ -1542,7 +2142,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "FEMSA",
+   "linea": "Logística y distribución",
+   "termina": "",
+   "fuera": true,
+   "ext": false,
+   "cp": "por confirmar",
+   "cpais": "",
+   "fuente": "Atlas FEMSA, evento H136: FEMSA (2020, p. 20); FEMSA (2020, p. F-46) — https://www.sec.gov/Archives/edgar/data/1061736/000119312520123260/d869153d20f.htm"
   },
   {
    "a": 2019,
@@ -1552,7 +2160,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "FEMSA",
+   "linea": "Salud (farmacias)",
+   "termina": "",
+   "fuera": true,
+   "ext": false,
+   "cp": "por confirmar",
+   "cpais": "",
+   "fuente": "Atlas FEMSA, evento H133: FEMSA (2019, p. 20); FEMSA (2020, p. 20); FEMSA (2020, p. F-46) — https://www.sec.gov/Archives/edgar/data/1061736/000119312519117240/d694088d20f.htm"
   },
   {
    "a": 2020,
@@ -1562,7 +2178,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "FEMSA",
+   "linea": "Logística y distribución",
+   "termina": "",
+   "fuera": true,
+   "ext": false,
+   "cp": "por confirmar",
+   "cpais": "",
+   "fuente": "Atlas FEMSA, evento H141: FEMSA (2021, p. 22); FEMSA (2021, p. F-45) — https://www.sec.gov/Archives/edgar/data/1061736/000155837021004287/fmx-20201231x20f.htm"
   },
   {
    "a": 2020,
@@ -1572,7 +2196,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "FEMSA",
+   "linea": "Logística y distribución",
+   "termina": "",
+   "fuera": true,
+   "ext": false,
+   "cp": "por confirmar",
+   "cpais": "",
+   "fuente": "Atlas FEMSA, evento H142: FEMSA (2021, p. 22); FEMSA (2021, p. F-46) — https://www.sec.gov/Archives/edgar/data/1061736/000155837021004287/fmx-20201231x20f.htm"
   },
   {
    "a": 2021,
@@ -1582,7 +2214,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "FEMSA",
+   "linea": "Logística y distribución",
+   "termina": "",
+   "fuera": true,
+   "ext": false,
+   "cp": "por confirmar",
+   "cpais": "",
+   "fuente": "Atlas FEMSA, evento H143: FEMSA (2022a, p. 18); FEMSA (2023, p. F-46) — https://www.sec.gov/Archives/edgar/data/1061736/000155837022005450/tmb-20211231x20f.htm"
   },
   {
    "a": 2021,
@@ -1592,7 +2232,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "FEMSA",
+   "linea": "Logística y distribución",
+   "termina": "",
+   "fuera": true,
+   "ext": false,
+   "cp": "por confirmar",
+   "cpais": "",
+   "fuente": "Atlas FEMSA, evento H144: FEMSA (2022a, p. 18); FEMSA (2023, p. F-46) — https://www.sec.gov/Archives/edgar/data/1061736/000155837022005450/tmb-20211231x20f.htm"
   },
   {
    "a": 2021,
@@ -1602,7 +2250,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "FEMSA",
+   "linea": "Logística y distribución",
+   "termina": "",
+   "fuera": true,
+   "ext": false,
+   "cp": "por confirmar",
+   "cpais": "",
+   "fuente": "Atlas FEMSA, evento H145: FEMSA (2022a, p. 18); FEMSA (2023, p. F-46) — https://www.sec.gov/Archives/edgar/data/1061736/000155837022005450/tmb-20211231x20f.htm"
   },
   {
    "a": 2022,
@@ -1612,7 +2268,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "FEMSA",
+   "linea": "Comercio (OXXO)",
+   "termina": "",
+   "fuera": true,
+   "ext": false,
+   "cp": "por confirmar",
+   "cpais": "",
+   "fuente": "Atlas FEMSA, evento H150: FEMSA (2021, p. 22); FEMSA (2022a, p. 18); FEMSA (2022a, p. F-123) — https://www.sec.gov/Archives/edgar/data/1061736/000155837021004287/fmx-20201231x20f.htm"
   },
   {
    "a": 2022,
@@ -1622,7 +2286,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "FEMSA",
+   "linea": "Comercio (OXXO)",
+   "termina": "",
+   "fuera": true,
+   "ext": false,
+   "cp": "por confirmar",
+   "cpais": "",
+   "fuente": "Atlas FEMSA, evento H151: FEMSA (2023, p. 15); FEMSA (2023, p. F-41) — https://www.sec.gov/Archives/edgar/data/1061736/000162828023012491/fmx-20221231.htm"
   },
   {
    "a": 2022,
@@ -1632,7 +2304,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "FEMSA",
+   "linea": "Logística y distribución",
+   "termina": "",
+   "fuera": true,
+   "ext": false,
+   "cp": "por confirmar",
+   "cpais": "",
+   "fuente": "Atlas FEMSA, evento H148: FEMSA (2023, p. 15); FEMSA (2023, p. F-42) — https://www.sec.gov/Archives/edgar/data/1061736/000162828023012491/fmx-20221231.htm"
   },
   {
    "a": 2022,
@@ -1642,7 +2322,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "FEMSA",
+   "linea": "Logística y distribución",
+   "termina": "",
+   "fuera": true,
+   "ext": false,
+   "cp": "por confirmar",
+   "cpais": "",
+   "fuente": "Atlas FEMSA, evento H153: FEMSA (2023, p. F-45); FEMSA (2024, p. F-42) — https://www.sec.gov/Archives/edgar/data/1061736/000162828023012491/fmx-20221231.htm"
   },
   {
    "a": 2022,
@@ -1652,7 +2340,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "FEMSA",
+   "linea": "Refrescos (Coca-Cola FEMSA)",
+   "termina": "",
+   "fuera": true,
+   "ext": false,
+   "cp": "por confirmar",
+   "cpais": "",
+   "fuente": "Atlas FEMSA, evento H149: FEMSA (2022a, p. 18); FEMSA (2023, p. F-41); FEMSA (2022a, p. F-123) — https://www.sec.gov/Archives/edgar/data/1061736/000155837022005450/tmb-20211231x20f.htm"
   },
   {
    "a": 2022,
@@ -1662,7 +2358,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "FEMSA",
+   "linea": "Refrescos (Coca-Cola FEMSA)",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "por confirmar",
+   "cpais": "",
+   "fuente": "Atlas FEMSA, evento H152: FEMSA (2023, p. F-44) — https://www.sec.gov/Archives/edgar/data/1061736/000162828023012491/fmx-20221231.htm"
   },
   {
    "a": 2023,
@@ -1672,7 +2376,15 @@
    "tipo": "venta",
    "forma": "vende",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "FEMSA",
+   "linea": "Cerveza",
+   "termina": "",
+   "fuera": true,
+   "ext": false,
+   "cp": "por confirmar",
+   "cpais": "",
+   "fuente": "Atlas FEMSA, evento H156: FEMSA (2026, p. 18); FEMSA (2023, p. 15) — https://www.sec.gov/Archives/edgar/data/1061736/000162828026027231/fmx-20251231.htm"
   },
   {
    "a": 2023,
@@ -1682,7 +2394,15 @@
    "tipo": "venta",
    "forma": "vende",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "FEMSA",
+   "linea": "Cerveza",
+   "termina": "",
+   "fuera": true,
+   "ext": false,
+   "cp": "por confirmar",
+   "cpais": "",
+   "fuente": "Atlas FEMSA, evento H160: FEMSA (2024, p. 17) — https://www.sec.gov/Archives/edgar/data/1061736/000162828024017454/fmx-20231231.htm"
   },
   {
    "a": 2023,
@@ -1692,7 +2412,15 @@
    "tipo": "venta",
    "forma": "vende",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "FEMSA",
+   "linea": "Comercio (OXXO)",
+   "termina": "",
+   "fuera": true,
+   "ext": false,
+   "cp": "por confirmar",
+   "cpais": "",
+   "fuente": "Atlas FEMSA, evento H158: FEMSA (2026, p. 18) — https://www.sec.gov/Archives/edgar/data/1061736/000162828026027231/fmx-20251231.htm"
   },
   {
    "a": 2023,
@@ -1702,7 +2430,15 @@
    "tipo": "otro",
    "forma": "asociacion",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "FEMSA",
+   "linea": "Logística y distribución",
+   "termina": "",
+   "fuera": true,
+   "ext": false,
+   "cp": "por confirmar",
+   "cpais": "",
+   "fuente": "Atlas FEMSA, evento H159: FEMSA (2026, p. 57); FEMSA (2026, p. 18) — https://www.sec.gov/Archives/edgar/data/1061736/000162828026027231/fmx-20251231.htm"
   },
   {
    "a": 2024,
@@ -1712,7 +2448,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "FEMSA",
+   "linea": "Banca, pagos y Spin",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "por confirmar",
+   "cpais": "",
+   "fuente": "Atlas FEMSA, evento H166: FEMSA (2026, p. 18); FEMSA (2025, p. 55) — https://www.sec.gov/Archives/edgar/data/1061736/000162828026027231/fmx-20251231.htm"
   },
   {
    "a": 2024,
@@ -1722,7 +2466,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "FEMSA",
+   "linea": "Comercio (OXXO)",
+   "termina": "",
+   "fuera": true,
+   "ext": false,
+   "cp": "por confirmar",
+   "cpais": "",
+   "fuente": "Atlas FEMSA, evento H165: FEMSA (2026, p. 18); FEMSA (2025, p. F-41) — https://www.sec.gov/Archives/edgar/data/1061736/000162828026027231/fmx-20251231.htm"
   },
   {
    "a": 2024,
@@ -1732,7 +2484,15 @@
    "tipo": "venta",
    "forma": "vende",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "FEMSA",
+   "linea": "Empaques y refrigeración",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "por confirmar",
+   "cpais": "",
+   "fuente": "Atlas FEMSA, evento H167: FEMSA (2026, p. 18) — https://www.sec.gov/Archives/edgar/data/1061736/000162828026027231/fmx-20251231.htm"
   },
   {
    "a": 2025,
@@ -1742,7 +2502,15 @@
    "tipo": "venta",
    "forma": "vende",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "FEMSA",
+   "linea": "Cerveza",
+   "termina": "sí",
+   "fuera": true,
+   "ext": false,
+   "cp": "por confirmar",
+   "cpais": "",
+   "fuente": "Atlas FEMSA, evento H172: FEMSA (2026, p. 18) — https://www.sec.gov/Archives/edgar/data/1061736/000162828026027231/fmx-20251231.htm"
   },
   {
    "a": 2025,
@@ -1752,7 +2520,15 @@
    "tipo": "venta",
    "forma": "vende",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "FEMSA",
+   "linea": "Empaques y refrigeración",
+   "termina": "sí",
+   "fuera": false,
+   "ext": false,
+   "cp": "por confirmar",
+   "cpais": "",
+   "fuente": "Atlas FEMSA, evento H171: FEMSA (2026, p. 18) — https://www.sec.gov/Archives/edgar/data/1061736/000162828026027231/fmx-20251231.htm"
   },
   {
    "a": 2025,
@@ -1762,7 +2538,15 @@
    "tipo": "venta",
    "forma": "vende",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "FEMSA",
+   "linea": "Logística y distribución",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "por confirmar",
+   "cpais": "",
+   "fuente": "Atlas FEMSA, evento H173: FEMSA (2026, p. 18); FEMSA (2025, p. 18) — https://www.sec.gov/Archives/edgar/data/1061736/000162828026027231/fmx-20251231.htm"
   },
   {
    "a": 2026,
@@ -1772,7 +2556,73 @@
    "tipo": "otro",
    "forma": "asociacion",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "FEMSA",
+   "linea": "Logística y distribución",
+   "termina": "",
+   "fuera": true,
+   "ext": false,
+   "cp": "por confirmar",
+   "cpais": "",
+   "fuente": "Atlas FEMSA, evento H178: FEMSA (2026, p. 2); FEMSA (2026, p. 57) — https://www.sec.gov/Archives/edgar/data/1061736/000162828026027231/fmx-20251231.htm"
+  }
+ ],
+ "lineas": [
+  {
+   "em": "FEMSA",
+   "nombre": "FEMSA",
+   "linea": "Cerveza",
+   "inicio": 1890,
+   "fin": 2025
+  },
+  {
+   "em": "FEMSA",
+   "nombre": "FEMSA",
+   "linea": "Controladora",
+   "inicio": 1936,
+   "fin": null
+  },
+  {
+   "em": "FEMSA",
+   "nombre": "FEMSA",
+   "linea": "Empaques y refrigeración",
+   "inicio": 1936,
+   "fin": 2025
+  },
+  {
+   "em": "FEMSA",
+   "nombre": "FEMSA",
+   "linea": "Comercio (OXXO)",
+   "inicio": 1978,
+   "fin": null
+  },
+  {
+   "em": "FEMSA",
+   "nombre": "FEMSA",
+   "linea": "Refrescos (Coca-Cola FEMSA)",
+   "inicio": 1979,
+   "fin": null
+  },
+  {
+   "em": "FEMSA",
+   "nombre": "FEMSA",
+   "linea": "Banca, pagos y Spin",
+   "inicio": 1982,
+   "fin": null
+  },
+  {
+   "em": "FEMSA",
+   "nombre": "FEMSA",
+   "linea": "Logística y distribución",
+   "inicio": 2003,
+   "fin": null
+  },
+  {
+   "em": "FEMSA",
+   "nombre": "FEMSA",
+   "linea": "Salud (farmacias)",
+   "inicio": 2013,
+   "fin": null
   }
  ],
  "subsidiarias": [

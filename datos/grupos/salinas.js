@@ -411,7 +411,15 @@
    "tipo": "estado",
    "forma": "compra",
    "monto": "642 USD",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "TVAzteca",
+   "linea": "Televisión abierta",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "Gobierno Mexicano",
+   "cpais": "México",
+   "fuente": "TV Azteca informe anual 2022, p.36"
   },
   {
    "a": 1996,
@@ -421,7 +429,15 @@
    "tipo": "otro",
    "forma": "reorganiza",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Elektra",
+   "linea": "Tenencia en CASA",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "",
+   "cpais": "",
+   "fuente": "Elektra informe anual 2008, p.103 (nota 7, inversiones en acciones)"
   },
   {
    "a": 1997,
@@ -431,7 +447,15 @@
    "tipo": "otro",
    "forma": "crea",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Elektra",
+   "linea": "Tiendas fuera de México",
+   "termina": "",
+   "fuera": true,
+   "ext": false,
+   "cp": "",
+   "cpais": "",
+   "fuente": "Elektra RA 2025, pp.58-61 (evolución de la emisora y subsidiarias)"
   },
   {
    "a": 1998,
@@ -441,7 +465,15 @@
    "tipo": "otro",
    "forma": "crea",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Elektra",
+   "linea": "Tiendas fuera de México",
+   "termina": "",
+   "fuera": true,
+   "ext": false,
+   "cp": "",
+   "cpais": "",
+   "fuente": "Elektra RA 2025, pp.58-61 (evolución de la emisora y subsidiarias)"
   },
   {
    "a": 1999,
@@ -451,7 +483,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Elektra",
+   "linea": "Tiendas en México",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "sindicato de bancos accionista mayoritario y accionistas individuales",
+   "cpais": "",
+   "fuente": "Elektra informe anual 2005, sección Salinas y Rocha (adquisición de Grupo SyR)"
   },
   {
    "a": 1999,
@@ -461,7 +501,15 @@
    "tipo": "venta",
    "forma": "vende",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Elektra",
+   "linea": "Tiendas en México",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "El Puerto de Liverpool",
+   "cpais": "México",
+   "fuente": "Elektra informe anual 2005, sección Salinas y Rocha (adquisición de Grupo SyR)"
   },
   {
    "a": 2000,
@@ -471,7 +519,15 @@
    "tipo": "otro",
    "forma": "reorganiza",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Elektra",
+   "linea": "Tiendas en México",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "",
+   "cpais": "",
+   "fuente": "Elektra RA 2025, pp.58-61 (evolución de la emisora y subsidiarias)"
   },
   {
    "a": 2002,
@@ -481,7 +537,15 @@
    "tipo": "otro",
    "forma": "crea",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Elektra",
+   "linea": "Banca y crédito en México",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "",
+   "cpais": "",
+   "fuente": "Elektra RA 2025, pp.58-61 (evolución de la emisora y subsidiarias)"
   },
   {
    "a": 2002,
@@ -491,7 +555,15 @@
    "tipo": "venta",
    "forma": "vende",
    "monto": "86 MXN",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Elektra",
+   "linea": "Tiendas fuera de México",
+   "termina": "",
+   "fuera": true,
+   "ext": false,
+   "cp": "no se nombra",
+   "cpais": "",
+   "fuente": "Elektra informe anual 2008, p.19"
   },
   {
    "a": 2002,
@@ -501,7 +573,15 @@
    "tipo": "venta",
    "forma": "cierra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Elektra",
+   "linea": "Tiendas fuera de México",
+   "termina": "",
+   "fuera": true,
+   "ext": false,
+   "cp": "",
+   "cpais": "",
+   "fuente": "Elektra RA 2025, pp.58-61 (evolución de la emisora y subsidiarias)"
   },
   {
    "a": 2003,
@@ -511,7 +591,15 @@
    "tipo": "otro",
    "forma": "crea",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Elektra",
+   "linea": "Seguros y afore",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "",
+   "cpais": "",
+   "fuente": "Elektra RA 2025, pp.58-61 (evolución de la emisora y subsidiarias)"
   },
   {
    "a": 2003,
@@ -521,7 +609,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Elektra",
+   "linea": "Seguros y afore",
+   "termina": "",
+   "fuera": false,
+   "ext": true,
+   "cp": "Cigna",
+   "cpais": "Estados Unidos",
+   "fuente": "Elektra RA 2025, pp.58-61 (evolución de la emisora y subsidiarias)"
   },
   {
    "a": 2005,
@@ -531,7 +627,15 @@
    "tipo": "otro",
    "forma": "crea",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Elektra",
+   "linea": "Banca fuera de México",
+   "termina": "",
+   "fuera": true,
+   "ext": false,
+   "cp": "",
+   "cpais": "",
+   "fuente": "Elektra RA 2025, pp.58-61 (evolución de la emisora y subsidiarias)"
   },
   {
    "a": 2005,
@@ -541,7 +645,15 @@
    "tipo": "otro",
    "forma": "crea",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Elektra",
+   "linea": "Motocicletas",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "",
+   "cpais": "",
+   "fuente": "Elektra RA 2025, pp.58-61 (evolución de la emisora y subsidiarias)"
   },
   {
    "a": 2006,
@@ -551,7 +663,15 @@
    "tipo": "venta",
    "forma": "cierra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Elektra",
+   "linea": "Tiendas en México",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "",
+   "cpais": "",
+   "fuente": "Elektra RA 2025, pp.58-61 (evolución de la emisora y subsidiarias)"
   },
   {
    "a": 2007,
@@ -561,7 +681,15 @@
    "tipo": "otro",
    "forma": "crea",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Elektra",
+   "linea": "Banca fuera de México",
+   "termina": "",
+   "fuera": true,
+   "ext": false,
+   "cp": "",
+   "cpais": "",
+   "fuente": "Elektra RA 2025, pp.58-61 (evolución de la emisora y subsidiarias)"
   },
   {
    "a": 2007,
@@ -571,7 +699,15 @@
    "tipo": "otro",
    "forma": "crea",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Elektra",
+   "linea": "Tiendas fuera de México",
+   "termina": "",
+   "fuera": true,
+   "ext": false,
+   "cp": "",
+   "cpais": "",
+   "fuente": "Elektra RA 2025, pp.58-61 (evolución de la emisora y subsidiarias)"
   },
   {
    "a": 2007,
@@ -581,7 +717,15 @@
    "tipo": "otro",
    "forma": "crea",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Elektra",
+   "linea": "Automóviles",
+   "termina": "",
+   "fuera": false,
+   "ext": true,
+   "cp": "FAW",
+   "cpais": "China",
+   "fuente": "Elektra RA 2025, pp.58-61 (evolución de la emisora y subsidiarias)"
   },
   {
    "a": 2008,
@@ -591,7 +735,15 @@
    "tipo": "otro",
    "forma": "crea",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Elektra",
+   "linea": "Banca fuera de México",
+   "termina": "",
+   "fuera": true,
+   "ext": false,
+   "cp": "",
+   "cpais": "",
+   "fuente": "Elektra RA 2025, pp.58-61 (evolución de la emisora y subsidiarias)"
   },
   {
    "a": 2008,
@@ -601,7 +753,15 @@
    "tipo": "otro",
    "forma": "crea",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Elektra",
+   "linea": "Tiendas fuera de México",
+   "termina": "",
+   "fuera": true,
+   "ext": false,
+   "cp": "",
+   "cpais": "",
+   "fuente": "Elektra RA 2025, pp.58-61 (evolución de la emisora y subsidiarias)"
   },
   {
    "a": 2008,
@@ -611,7 +771,15 @@
    "tipo": "otro",
    "forma": "crea",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Elektra",
+   "linea": "Motocicletas",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "",
+   "cpais": "",
+   "fuente": "Elektra RA 2025, pp.58-61 (evolución de la emisora y subsidiarias)"
   },
   {
    "a": 2009,
@@ -621,7 +789,15 @@
    "tipo": "venta",
    "forma": "cierra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Elektra",
+   "linea": "Automóviles",
+   "termina": "sí",
+   "fuera": false,
+   "ext": false,
+   "cp": "",
+   "cpais": "",
+   "fuente": "Elektra RA 2025, pp.58-61 (evolución de la emisora y subsidiarias)"
   },
   {
    "a": 2010,
@@ -631,7 +807,15 @@
    "tipo": "otro",
    "forma": "crea",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Totalplay",
+   "linea": "Fibra al hogar",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "",
+   "cpais": "",
+   "fuente": "Totalplay RA 2021, pp.49-50 (historia y desarrollo de la emisora)"
   },
   {
    "a": 2011,
@@ -641,7 +825,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Elektra",
+   "linea": "Tiendas fuera de México",
+   "termina": "",
+   "fuera": true,
+   "ext": false,
+   "cp": "no se nombra",
+   "cpais": "",
+   "fuente": "Elektra RA 2025, pp.58-61 (evolución de la emisora y subsidiarias)"
   },
   {
    "a": 2012,
@@ -651,7 +843,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Elektra",
+   "linea": "Préstamos en Estados Unidos",
+   "termina": "",
+   "fuera": true,
+   "ext": true,
+   "cp": "accionistas de Advance America",
+   "cpais": "Estados Unidos",
+   "fuente": "Elektra RA 2025, pp.58-61 (evolución de la emisora y subsidiarias)"
   },
   {
    "a": 2013,
@@ -661,7 +861,15 @@
    "tipo": "venta",
    "forma": "cierra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Elektra",
+   "linea": "Tiendas fuera de México",
+   "termina": "",
+   "fuera": true,
+   "ext": false,
+   "cp": "",
+   "cpais": "",
+   "fuente": "Elektra RA 2025, pp.58-61 (evolución de la emisora y subsidiarias)"
   },
   {
    "a": 2013,
@@ -671,7 +879,15 @@
    "tipo": "otro",
    "forma": "crea",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "TVAzteca",
+   "linea": "Televisión en Centroamérica",
+   "termina": "",
+   "fuera": true,
+   "ext": false,
+   "cp": "",
+   "cpais": "",
+   "fuente": "TV Azteca informe anual 2016, p.50"
   },
   {
    "a": 2014,
@@ -681,7 +897,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Elektra",
+   "linea": "Renta de películas",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "no se nombra",
+   "cpais": "",
+   "fuente": "Elektra RA 2025, pp.58-61 (evolución de la emisora y subsidiarias)"
   },
   {
    "a": 2015,
@@ -691,7 +915,15 @@
    "tipo": "venta",
    "forma": "cierra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Elektra",
+   "linea": "Tiendas fuera de México",
+   "termina": "",
+   "fuera": true,
+   "ext": false,
+   "cp": "",
+   "cpais": "",
+   "fuente": "Elektra RA 2025, pp.58-61 (evolución de la emisora y subsidiarias)"
   },
   {
    "a": 2015,
@@ -701,7 +933,15 @@
    "tipo": "venta",
    "forma": "vende",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Totalplay",
+   "linea": "Telefonía móvil (Iusacell)",
+   "termina": "sí",
+   "fuera": false,
+   "ext": true,
+   "cp": "AT&T",
+   "cpais": "Estados Unidos",
+   "fuente": "Totalplay RA 2021, pp.49-50 (historia y desarrollo de la emisora)"
   },
   {
    "a": 2016,
@@ -711,7 +951,15 @@
    "tipo": "venta",
    "forma": "cierra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Elektra",
+   "linea": "Renta de películas",
+   "termina": "sí",
+   "fuera": false,
+   "ext": false,
+   "cp": "",
+   "cpais": "",
+   "fuente": "Elektra RA 2025, pp.58-61 (evolución de la emisora y subsidiarias)"
   },
   {
    "a": 2017,
@@ -721,7 +969,15 @@
    "tipo": "venta",
    "forma": "vende",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "TVAzteca",
+   "linea": "Televisión en Estados Unidos",
+   "termina": "sí",
+   "fuera": true,
+   "ext": true,
+   "cp": "HC2",
+   "cpais": "Estados Unidos",
+   "fuente": "TV Azteca informe anual 2019, p.16 y p.99"
   },
   {
    "a": 2017,
@@ -731,7 +987,15 @@
    "tipo": "venta",
    "forma": "vende",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "TVAzteca",
+   "linea": "Fibra óptica en Colombia y Perú",
+   "termina": "",
+   "fuera": true,
+   "ext": false,
+   "cp": "no se nombra",
+   "cpais": "",
+   "fuente": "TV Azteca informe anual 2019, p.99"
   },
   {
    "a": 2019,
@@ -741,7 +1005,15 @@
    "tipo": "venta",
    "forma": "vende",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Elektra",
+   "linea": "Banca fuera de México",
+   "termina": "",
+   "fuera": true,
+   "ext": false,
+   "cp": "Grupo Perinversiones",
+   "cpais": "no se dice",
+   "fuente": "Elektra RA 2025, pp.58-61 (evolución de la emisora y subsidiarias)"
   },
   {
    "a": 2020,
@@ -751,7 +1023,15 @@
    "tipo": "venta",
    "forma": "vende",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Elektra",
+   "linea": "Banca fuera de México",
+   "termina": "",
+   "fuera": true,
+   "ext": true,
+   "cp": "inversionistas peruanos",
+   "cpais": "Perú",
+   "fuente": "Elektra RA 2025, pp.58-61 (evolución de la emisora y subsidiarias)"
   },
   {
    "a": 2020,
@@ -761,7 +1041,15 @@
    "tipo": "venta",
    "forma": "vende",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "TVAzteca",
+   "linea": "Fútbol",
+   "termina": "sí",
+   "fuera": false,
+   "ext": false,
+   "cp": "no se nombra",
+   "cpais": "",
+   "fuente": "TV Azteca informe anual 2022, p.17"
   },
   {
    "a": 2021,
@@ -771,7 +1059,136 @@
    "tipo": "venta",
    "forma": "cierra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "TVAzteca",
+   "linea": "Fibra óptica en Colombia y Perú",
+   "termina": "sí",
+   "fuera": true,
+   "ext": true,
+   "cp": "Gobierno del Perú",
+   "cpais": "Perú",
+   "fuente": "TV Azteca informe anual 2022, p.17"
+  }
+ ],
+ "lineas": [
+  {
+   "em": "Elektra",
+   "nombre": "Grupo Elektra",
+   "linea": "Tenencia en CASA",
+   "inicio": 1996,
+   "fin": null
+  },
+  {
+   "em": "Elektra",
+   "nombre": "Grupo Elektra",
+   "linea": "Tiendas fuera de México",
+   "inicio": 1997,
+   "fin": null
+  },
+  {
+   "em": "Elektra",
+   "nombre": "Grupo Elektra",
+   "linea": "Tiendas en México",
+   "inicio": 1999,
+   "fin": null
+  },
+  {
+   "em": "Elektra",
+   "nombre": "Grupo Elektra",
+   "linea": "Banca y crédito en México",
+   "inicio": 2002,
+   "fin": null
+  },
+  {
+   "em": "Elektra",
+   "nombre": "Grupo Elektra",
+   "linea": "Seguros y afore",
+   "inicio": 2003,
+   "fin": null
+  },
+  {
+   "em": "Elektra",
+   "nombre": "Grupo Elektra",
+   "linea": "Banca fuera de México",
+   "inicio": 2005,
+   "fin": null
+  },
+  {
+   "em": "Elektra",
+   "nombre": "Grupo Elektra",
+   "linea": "Motocicletas",
+   "inicio": 2005,
+   "fin": null
+  },
+  {
+   "em": "Elektra",
+   "nombre": "Grupo Elektra",
+   "linea": "Automóviles",
+   "inicio": 2007,
+   "fin": 2009
+  },
+  {
+   "em": "Elektra",
+   "nombre": "Grupo Elektra",
+   "linea": "Préstamos en Estados Unidos",
+   "inicio": 2012,
+   "fin": null
+  },
+  {
+   "em": "Elektra",
+   "nombre": "Grupo Elektra",
+   "linea": "Renta de películas",
+   "inicio": 2014,
+   "fin": 2016
+  },
+  {
+   "em": "TVAzteca",
+   "nombre": "TV Azteca",
+   "linea": "Televisión abierta",
+   "inicio": 1993,
+   "fin": null
+  },
+  {
+   "em": "TVAzteca",
+   "nombre": "TV Azteca",
+   "linea": "Televisión en Centroamérica",
+   "inicio": 2013,
+   "fin": null
+  },
+  {
+   "em": "TVAzteca",
+   "nombre": "TV Azteca",
+   "linea": "Televisión en Estados Unidos",
+   "inicio": 2017,
+   "fin": 2017
+  },
+  {
+   "em": "TVAzteca",
+   "nombre": "TV Azteca",
+   "linea": "Fibra óptica en Colombia y Perú",
+   "inicio": 2017,
+   "fin": 2021
+  },
+  {
+   "em": "TVAzteca",
+   "nombre": "TV Azteca",
+   "linea": "Fútbol",
+   "inicio": 2020,
+   "fin": 2020
+  },
+  {
+   "em": "Totalplay",
+   "nombre": "Totalplay",
+   "linea": "Fibra al hogar",
+   "inicio": 2010,
+   "fin": null
+  },
+  {
+   "em": "Totalplay",
+   "nombre": "Totalplay",
+   "linea": "Telefonía móvil (Iusacell)",
+   "inicio": 2015,
+   "fin": 2015
   }
  ],
  "subsidiarias": [

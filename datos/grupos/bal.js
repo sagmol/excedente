@@ -434,7 +434,15 @@
    "tipo": "otro",
    "forma": "crea",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Palacio",
+   "linea": "Tiendas",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "",
+   "cpais": "",
+   "fuente": "Palacio RA 2025, historia de la emisora (cronología)"
   },
   {
    "a": 1961,
@@ -444,7 +452,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Penoles",
+   "linea": "Minería",
+   "termina": "",
+   "fuera": false,
+   "ext": true,
+   "cp": "accionistas anteriores (no se nombran)",
+   "cpais": "extranjero",
+   "fuente": "Peñoles RA 2025, historia de la emisora"
   },
   {
    "a": 1963,
@@ -454,7 +470,15 @@
    "tipo": "otro",
    "forma": "crea",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Penoles",
+   "linea": "Química",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "",
+   "cpais": "",
+   "fuente": "Peñoles RA 2025, historia de la emisora"
   },
   {
    "a": 1964,
@@ -464,7 +488,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Penoles",
+   "linea": "Minería",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "no se nombra",
+   "cpais": "",
+   "fuente": "Peñoles RA 2025, historia de la emisora"
   },
   {
    "a": 1968,
@@ -474,7 +506,15 @@
    "tipo": "otro",
    "forma": "reorganiza",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Penoles",
+   "linea": "Minería",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "",
+   "cpais": "",
+   "fuente": "Peñoles RA 2025, historia de la emisora"
   },
   {
    "a": 1972,
@@ -484,7 +524,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "GNP",
+   "linea": "Seguros",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "no se nombra",
+   "cpais": "",
+   "fuente": "GNP RA 2022, historia de la emisora"
   },
   {
    "a": 1980,
@@ -494,7 +542,15 @@
    "tipo": "otro",
    "forma": "crea",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Palacio",
+   "linea": "Tiendas",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "",
+   "cpais": "",
+   "fuente": "Palacio RA 2025, historia de la emisora (cronología)"
   },
   {
    "a": 1989,
@@ -504,7 +560,15 @@
    "tipo": "otro",
    "forma": "crea",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Palacio",
+   "linea": "Renta de locales",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "",
+   "cpais": "",
+   "fuente": "Palacio RA 2025, historia de la emisora (cronología)"
   },
   {
    "a": 1991,
@@ -514,7 +578,15 @@
    "tipo": "otro",
    "forma": "crea",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Penoles",
+   "linea": "Cadena: venta, transporte, energía",
+   "termina": "",
+   "fuera": true,
+   "ext": false,
+   "cp": "",
+   "cpais": "",
+   "fuente": "Refinitiv TreeStructure ago-2024 (fecha de constitución 17-dic-1991); Peñoles RA 2025, estructura corporativa (actividad)"
   },
   {
    "a": 1992,
@@ -524,7 +596,15 @@
    "tipo": "otro",
    "forma": "crea",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Penoles",
+   "linea": "Cadena: venta, transporte, energía",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "",
+   "cpais": "",
+   "fuente": "Peñoles RA 2019, historia de la emisora"
   },
   {
    "a": 1992,
@@ -534,7 +614,15 @@
    "tipo": "otro",
    "forma": "reorganiza",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "GNP",
+   "linea": "Seguros",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "",
+   "cpais": "",
+   "fuente": "GNP RA 2025, historia de la emisora"
   },
   {
    "a": 1993,
@@ -544,7 +632,15 @@
    "tipo": "otro",
    "forma": "asociacion",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Palacio",
+   "linea": "Tiendas",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "copropietarios (no se nombran)",
+   "cpais": "",
+   "fuente": "Palacio RA 2025, historia de la emisora (cronología)"
   },
   {
    "a": 1996,
@@ -554,7 +650,15 @@
    "tipo": "compra",
    "forma": "compra_minoritarios",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Penoles",
+   "linea": "Minería",
+   "termina": "",
+   "fuera": false,
+   "ext": true,
+   "cp": "AMAX, Inc.",
+   "cpais": "Estados Unidos",
+   "fuente": "Peñoles RA 2025, historia de la emisora"
   },
   {
    "a": 1997,
@@ -564,7 +668,15 @@
    "tipo": "otro",
    "forma": "asociacion",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Profuturo",
+   "linea": "Afore y pensiones",
+   "termina": "",
+   "fuera": false,
+   "ext": true,
+   "cp": "BBVA y American International Group",
+   "cpais": "España y Estados Unidos",
+   "fuente": "Profuturo RA 2025, historia y estructura corporativa"
   },
   {
    "a": 1997,
@@ -574,7 +686,15 @@
    "tipo": "otro",
    "forma": "crea",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Palacio",
+   "linea": "Tiendas",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "",
+   "cpais": "",
+   "fuente": "Palacio RA 2025, historia de la emisora (cronología)"
   },
   {
    "a": 1998,
@@ -584,7 +704,15 @@
    "tipo": "otro",
    "forma": "asociacion",
    "monto": "77 USD",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Penoles",
+   "linea": "Minería",
+   "termina": "",
+   "fuera": false,
+   "ext": true,
+   "cp": "Newmont Gold",
+   "cpais": "Estados Unidos",
+   "fuente": "Peñoles RA 2019, historia de la emisora"
   },
   {
    "a": 1998,
@@ -594,7 +722,15 @@
    "tipo": "otro",
    "forma": "asociacion",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Penoles",
+   "linea": "Cadena: venta, transporte, energía",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "Grupo Acerero del Norte",
+   "cpais": "México",
+   "fuente": "Peñoles RA 2025, historia de la emisora"
   },
   {
    "a": 1998,
@@ -604,7 +740,15 @@
    "tipo": "otro",
    "forma": "crea",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Palacio",
+   "linea": "Tiendas",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "",
+   "cpais": "",
+   "fuente": "Palacio RA 2025, historia de la emisora (cronología)"
   },
   {
    "a": 1999,
@@ -614,7 +758,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Penoles",
+   "linea": "Agua",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "no se nombra",
+   "cpais": "",
+   "fuente": "Peñoles RA 2019, historia de la emisora"
   },
   {
    "a": 2000,
@@ -624,7 +776,15 @@
    "tipo": "otro",
    "forma": "asociacion",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Penoles",
+   "linea": "Minería",
+   "termina": "",
+   "fuera": false,
+   "ext": true,
+   "cp": "Dowa Mining y Sumitomo Corporation",
+   "cpais": "Japón",
+   "fuente": "Peñoles RA 2025, historia de la emisora"
   },
   {
    "a": 2001,
@@ -634,7 +794,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "GNP",
+   "linea": "Crédito y arrendamiento",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "no se nombra",
+   "cpais": "",
+   "fuente": "GNP RA 2025, historia de la emisora"
   },
   {
    "a": 2001,
@@ -644,7 +812,15 @@
    "tipo": "compra",
    "forma": "compra_minoritarios",
    "monto": "2,263 MXN",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Profuturo",
+   "linea": "Afore y pensiones",
+   "termina": "",
+   "fuera": false,
+   "ext": true,
+   "cp": "Banco Bilbao Vizcaya Argentaria",
+   "cpais": "España",
+   "fuente": "Profuturo RA 2025, historia y estructura corporativa"
   },
   {
    "a": 2001,
@@ -654,7 +830,15 @@
    "tipo": "otro",
    "forma": "reorganiza",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Profuturo",
+   "linea": "Afore y pensiones",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "",
+   "cpais": "",
+   "fuente": "Profuturo RA 2025, historia y estructura corporativa"
   },
   {
    "a": 2002,
@@ -664,7 +848,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Penoles",
+   "linea": "Agua",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "Azurix",
+   "cpais": "no se dice",
+   "fuente": "Peñoles RA 2019, historia de la emisora"
   },
   {
    "a": 2002,
@@ -674,7 +866,15 @@
    "tipo": "otro",
    "forma": "asociacion",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Palacio",
+   "linea": "Tiendas",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "copropietarios (no se nombran)",
+   "cpais": "",
+   "fuente": "Palacio RA 2025, historia de la emisora (cronología)"
   },
   {
    "a": 2002,
@@ -684,7 +884,15 @@
    "tipo": "otro",
    "forma": "crea",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Palacio",
+   "linea": "Viajes",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "",
+   "cpais": "",
+   "fuente": "Palacio RA 2025, historia de la emisora (cronología)"
   },
   {
    "a": 2003,
@@ -694,7 +902,15 @@
    "tipo": "compra",
    "forma": "compra_minoritarios",
    "monto": "200 USD",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Profuturo",
+   "linea": "Afore y pensiones",
+   "termina": "",
+   "fuera": false,
+   "ext": true,
+   "cp": "American International Group",
+   "cpais": "Estados Unidos",
+   "fuente": "Profuturo RA 2025, historia y estructura corporativa"
   },
   {
    "a": 2004,
@@ -704,7 +920,15 @@
    "tipo": "compra",
    "forma": "compra_minoritarios",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Penoles",
+   "linea": "Minería",
+   "termina": "",
+   "fuera": false,
+   "ext": true,
+   "cp": "Dowa Mining y Sumitomo Corporation",
+   "cpais": "Japón",
+   "fuente": "Peñoles RA 2025, historia de la emisora"
   },
   {
    "a": 2005,
@@ -714,7 +938,15 @@
    "tipo": "otro",
    "forma": "asociacion",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Palacio",
+   "linea": "Tiendas",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "copropietarios (no se nombran)",
+   "cpais": "",
+   "fuente": "Palacio RA 2025, historia de la emisora (cronología)"
   },
   {
    "a": 2006,
@@ -724,7 +956,15 @@
    "tipo": "otro",
    "forma": "crea",
    "monto": "242 USD",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Penoles",
+   "linea": "Minería",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "",
+   "cpais": "",
+   "fuente": "Peñoles RA 2019, historia de la emisora"
   },
   {
    "a": 2007,
@@ -734,7 +974,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "GNP",
+   "linea": "Salud",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "Nalterfin, S.A. de C.V.",
+   "cpais": "México",
+   "fuente": "GNP RA 2025, historia de la emisora"
   },
   {
    "a": 2008,
@@ -744,7 +992,15 @@
    "tipo": "otro",
    "forma": "coloca",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Penoles",
+   "linea": "Minería",
+   "termina": "",
+   "fuera": true,
+   "ext": true,
+   "cp": "inversionistas de la Bolsa de Londres",
+   "cpais": "extranjero",
+   "fuente": "Peñoles RA 2025, historia de la emisora"
   },
   {
    "a": 2008,
@@ -754,7 +1010,15 @@
    "tipo": "otro",
    "forma": "crea",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Palacio",
+   "linea": "Tiendas",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "",
+   "cpais": "",
+   "fuente": "Palacio RA 2025, historia de la emisora (cronología)"
   },
   {
    "a": 2011,
@@ -764,7 +1028,15 @@
    "tipo": "otro",
    "forma": "crea",
    "monto": "175 USD",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Penoles",
+   "linea": "Cadena: venta, transporte, energía",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "",
+   "cpais": "",
+   "fuente": "Peñoles RA 2019, historia de la emisora"
   },
   {
    "a": 2011,
@@ -774,7 +1046,15 @@
    "tipo": "otro",
    "forma": "crea",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Penoles",
+   "linea": "Minería",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "",
+   "cpais": "",
+   "fuente": "Peñoles RA 2025, historia de la emisora"
   },
   {
    "a": 2011,
@@ -784,7 +1064,15 @@
    "tipo": "otro",
    "forma": "crea",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Palacio",
+   "linea": "Tiendas",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "",
+   "cpais": "",
+   "fuente": "Palacio RA 2025, historia de la emisora (cronología)"
   },
   {
    "a": 2012,
@@ -794,7 +1082,15 @@
    "tipo": "venta",
    "forma": "vende",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "GNP",
+   "linea": "Salud",
+   "termina": "sí",
+   "fuera": false,
+   "ext": false,
+   "cp": "no se nombra",
+   "cpais": "",
+   "fuente": "GNP RA 2024, historia de la emisora"
   },
   {
    "a": 2012,
@@ -804,7 +1100,15 @@
    "tipo": "otro",
    "forma": "crea",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Palacio",
+   "linea": "Tiendas",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "",
+   "cpais": "",
+   "fuente": "Palacio RA 2025, historia de la emisora (cronología)"
   },
   {
    "a": 2013,
@@ -814,7 +1118,15 @@
    "tipo": "venta",
    "forma": "vende",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Penoles",
+   "linea": "Agua",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "no se nombra",
+   "cpais": "",
+   "fuente": "Peñoles RA 2019, historia de la emisora"
   },
   {
    "a": 2014,
@@ -824,7 +1136,15 @@
    "tipo": "compra",
    "forma": "compra_minoritarios",
    "monto": "450 USD",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Penoles",
+   "linea": "Minería",
+   "termina": "",
+   "fuera": false,
+   "ext": true,
+   "cp": "Newmont USA Limited",
+   "cpais": "Estados Unidos",
+   "fuente": "Peñoles RA 2025, historia de la emisora"
   },
   {
    "a": 2014,
@@ -834,7 +1154,15 @@
    "tipo": "otro",
    "forma": "crea",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Palacio",
+   "linea": "Tiendas",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "",
+   "cpais": "",
+   "fuente": "Palacio RA 2025, historia de la emisora (cronología)"
   },
   {
    "a": 2015,
@@ -844,7 +1172,15 @@
    "tipo": "venta",
    "forma": "vende",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Penoles",
+   "linea": "Agua",
+   "termina": "sí",
+   "fuera": false,
+   "ext": false,
+   "cp": "GBM Hidráulica",
+   "cpais": "México",
+   "fuente": "Peñoles RA 2019, historia de la emisora"
   },
   {
    "a": 2015,
@@ -854,7 +1190,15 @@
    "tipo": "venta",
    "forma": "vende",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Penoles",
+   "linea": "Química",
+   "termina": "",
+   "fuera": true,
+   "ext": false,
+   "cp": "no se nombra",
+   "cpais": "",
+   "fuente": "Peñoles RA 2025, historia de la emisora"
   },
   {
    "a": 2016,
@@ -864,7 +1208,15 @@
    "tipo": "otro",
    "forma": "crea",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Penoles",
+   "linea": "Minería",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "",
+   "cpais": "",
+   "fuente": "Peñoles RA 2025, historia de la emisora"
   },
   {
    "a": 2016,
@@ -874,7 +1226,15 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "GNP",
+   "linea": "Seguros",
+   "termina": "",
+   "fuera": true,
+   "ext": false,
+   "cp": "no se nombra",
+   "cpais": "",
+   "fuente": "GNP RA 2025, historia de la emisora"
   },
   {
    "a": 2019,
@@ -884,7 +1244,15 @@
    "tipo": "otro",
    "forma": "asociacion",
    "monto": "440 USD",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Penoles",
+   "linea": "Minería",
+   "termina": "",
+   "fuera": false,
+   "ext": true,
+   "cp": "MAG Silver Corp",
+   "cpais": "Canadá",
+   "fuente": "Peñoles RA 2025, historia de la emisora"
   },
   {
    "a": 2019,
@@ -894,7 +1262,15 @@
    "tipo": "otro",
    "forma": "crea",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Palacio",
+   "linea": "Tiendas",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "",
+   "cpais": "",
+   "fuente": "Palacio RA 2025, historia de la emisora (cronología)"
   },
   {
    "a": 2020,
@@ -904,7 +1280,15 @@
    "tipo": "otro",
    "forma": "reorganiza",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "GNP",
+   "linea": "Crédito y arrendamiento",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "Solvimás (del grupo)",
+   "cpais": "México",
+   "fuente": "GNP RA 2025, historia de la emisora"
   },
   {
    "a": 2021,
@@ -914,7 +1298,15 @@
    "tipo": "otro",
    "forma": "reorganiza",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Palacio",
+   "linea": "Tiendas",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "",
+   "cpais": "",
+   "fuente": "Palacio RA 2024, historia de la emisora"
   },
   {
    "a": 2023,
@@ -924,7 +1316,15 @@
    "tipo": "venta",
    "forma": "cierra",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Penoles",
+   "linea": "Minería",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "",
+   "cpais": "",
+   "fuente": "Peñoles RA 2025, historia de la emisora"
   },
   {
    "a": 2024,
@@ -934,7 +1334,15 @@
    "tipo": "otro",
    "forma": "asociacion",
    "monto": "0 USD",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Penoles",
+   "linea": "Minería",
+   "termina": "",
+   "fuera": true,
+   "ext": true,
+   "cp": "SQM",
+   "cpais": "Chile",
+   "fuente": "Fresnillo Annual Report 2025, p.236"
   },
   {
    "a": 2024,
@@ -944,7 +1352,15 @@
    "tipo": "otro",
    "forma": "crea",
    "monto": "",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Palacio",
+   "linea": "Tiendas",
+   "termina": "",
+   "fuera": false,
+   "ext": false,
+   "cp": "",
+   "cpais": "",
+   "fuente": "Palacio RA 2024, historia de la emisora"
   },
   {
    "a": 2026,
@@ -954,7 +1370,94 @@
    "tipo": "compra",
    "forma": "compra",
    "monto": "555 USD",
-   "dato": "dato"
+   "dato": "dato",
+   "em": "Penoles",
+   "linea": "Minería",
+   "termina": "",
+   "fuera": true,
+   "ext": true,
+   "cp": "accionistas de Probe Gold",
+   "cpais": "Canadá",
+   "fuente": "Fresnillo Annual Report 2025, p.264 y p.199"
+  }
+ ],
+ "lineas": [
+  {
+   "em": "Penoles",
+   "nombre": "Peñoles",
+   "linea": "Minería",
+   "inicio": 1961,
+   "fin": null
+  },
+  {
+   "em": "Penoles",
+   "nombre": "Peñoles",
+   "linea": "Química",
+   "inicio": 1963,
+   "fin": null
+  },
+  {
+   "em": "Penoles",
+   "nombre": "Peñoles",
+   "linea": "Cadena: venta, transporte, energía",
+   "inicio": 1991,
+   "fin": null
+  },
+  {
+   "em": "Penoles",
+   "nombre": "Peñoles",
+   "linea": "Agua",
+   "inicio": 1999,
+   "fin": 2015
+  },
+  {
+   "em": "GNP",
+   "nombre": "GNP",
+   "linea": "Seguros",
+   "inicio": 1972,
+   "fin": null
+  },
+  {
+   "em": "GNP",
+   "nombre": "GNP",
+   "linea": "Crédito y arrendamiento",
+   "inicio": 2001,
+   "fin": null
+  },
+  {
+   "em": "GNP",
+   "nombre": "GNP",
+   "linea": "Salud",
+   "inicio": 2007,
+   "fin": 2012
+  },
+  {
+   "em": "Profuturo",
+   "nombre": "Profuturo",
+   "linea": "Afore y pensiones",
+   "inicio": 1997,
+   "fin": null
+  },
+  {
+   "em": "Palacio",
+   "nombre": "Palacio de Hierro",
+   "linea": "Tiendas",
+   "inicio": 1958,
+   "fin": null
+  },
+  {
+   "em": "Palacio",
+   "nombre": "Palacio de Hierro",
+   "linea": "Renta de locales",
+   "inicio": 1989,
+   "fin": null
+  },
+  {
+   "em": "Palacio",
+   "nombre": "Palacio de Hierro",
+   "linea": "Viajes",
+   "inicio": 2002,
+   "fin": null
   }
  ],
  "subsidiarias": [
