@@ -9,27 +9,27 @@
  "color": "#2c6e55",
  "orden": 4,
  "estado": "publicado",
- "actualizado": "2026-11-30",
+ "actualizado": "2026-12-06",
  "fuente_sintesis": "11_femsa/SINTESIS.md",
- "nota": "Primera versión. Las decisiones propias del grupo (S1–S8 en 11_femsa/SINGULARIDADES.md) están por confirmar. Base: Atlas FEMSA de Davida (dav243-code), verificado contra los 20-F.",
- "forma": "Sin brazo financiero",
- "forma_larga": "Capital comercial que paga renta de marca y de suelo, y reparte al accionista lo que vende",
+ "nota": "Terminada el 2026-12-06 como los otros grupos: la cuenta se parte en Coca-Cola FEMSA y el resto, y Coca-Cola FEMSA es el circuito principal (D5). Las decisiones propias del grupo (S1–S9 en 11_femsa/SINGULARIDADES.md) se revisan con el investigador de FEMSA. Base: Atlas FEMSA de Davida (dav243-code) y la entrega de datos de David, verificados contra los 20-F.",
+ "forma": "Renta de marca y rotación",
+ "forma_larga": "Una embotelladora que le paga renta de marca a The Coca-Cola Company, unas tiendas que pagan renta de suelo, y un grupo que reparte al accionista lo que vende",
  "titulo": "Paga renta y rota el capital",
- "tesis": "Vende, no presta. Paga la renta de la marca Coca-Cola y la del suelo, y reparte al accionista lo que obtiene al vender sus negocios.",
+ "tesis": "Vende, no presta. Su circuito principal es la embotelladora, que le paga a la dueña de la marca más de lo que le queda; las tiendas pagan la renta del suelo, y el grupo reparte al accionista lo que obtiene al vender sus negocios.",
  "cifra": {
   "valor": "332,297",
   "unidad": "millones de pesos a The Coca-Cola Company",
-  "texto": "Concentrado pagado por Coca-Cola FEMSA en 2018–2025: 17.5–19.5% de sus ingresos.",
+  "texto": "Concentrado pagado por Coca-Cola FEMSA en 2018–2025: 52.3% de su excedente bruto y 130.1% de su excedente de operación.",
   "tipo": "dato"
  },
  "portada": {
   "resumen": "FEMSA no tiene banco: lo tuvo hasta 1982 y repartió Bancomer a sus accionistas en 1996. Hoy vende: tiendas OXXO, farmacias, gasolineras, kioscos en Europa y refrescos de Coca-Cola FEMSA. Antes de llegar a la utilidad paga dos rentas grandes, la del concentrado a The Coca-Cola Company y la de los locales. En 2023 vendió Heineken, su antigua cervecería, y repartió ese dinero en dividendos extraordinarios y recompras.",
-  "inferencia": "si hay financiarización, es de cartera: los negocios se compran y se venden como activos."
+  "inferencia": "hipótesis: si hay financiarización, es de cartera: los negocios se compran y se venden como activos."
  },
  "circuito": {
   "centro": [
-   "sin brazo",
-   "financiero"
+   "renta de",
+   "la marca"
   ],
   "nodos": [
    [
@@ -95,7 +95,7 @@
    },
    {
     "t": "Paga dos rentas antes de llegar a la utilidad.",
-    "d": "Coca-Cola FEMSA pagó a The Coca-Cola Company 332,297 millones de pesos por concentrado en 2018–2025, a un precio que es un porcentaje del precio al público. La renta de los locales pasó de 18% a 33% del excedente de operación entre 2019 y 2025."
+    "d": "Coca-Cola FEMSA, que genera 55.9% del excedente de operación del grupo, pagó a The Coca-Cola Company 332,297 millones de pesos por concentrado en 2018–2025: 130.1% de su propio excedente de operación, a un precio que es un porcentaje del precio al público. La renta de los locales pasó de 18% a 33% del excedente de operación entre 2019 y 2025."
    },
    {
     "t": "El trabajo pesa mucho, y una parte no está en la nómina.",
@@ -103,11 +103,11 @@
    },
    {
     "t": "Acreedores y Estado se llevan una parte media.",
-    "d": "Acreedores: 19% del excedente de operación. Estado: 26% (2018–2025). En 2023 los intereses cobrados superaron a los pagados, por la caja que dejó Heineken."
+    "d": "Acreedores: 19% del excedente de operación. Estado: 26% (2018–2025). Pesan más en el resto del grupo que en la embotelladora. En 2023 los intereses cobrados superaron a los pagados, por la caja que dejó Heineken."
    },
    {
     "t": "Reparte casi todo, y rota el capital.",
-    "d": "Dividendos y recompras: 70% de la utilidad neta. 47 compras (26 fuera de México) y 29 ventas. <em>Inferencia:</em> lo que obtiene al vender lo devuelve al accionista."
+    "d": "Dividendos y recompras: 70% de la utilidad neta. 47 compras (26 fuera de México) y 29 ventas. Es el que más reparte y el que menos retiene (30%) de los cinco grupos. <em>Inferencia:</em> lo que obtiene al vender lo devuelve al accionista."
    }
   ],
   "control": {
@@ -184,7 +184,7 @@
    "titulo": "Mercantil y embotellador",
    "destacado": "De las 103 sociedades vigentes del árbol de Refinitiv, 43 son mercantiles, 28 productivas, 18 de tenencia, 9 de servicio interno y 2 dinerarias (Spin y el crédito al consumo de Valora).",
    "texto": [
-    "Contar sociedades no mide peso. En 2025, Proximidad Américas da 38% de los ingresos, Coca-Cola FEMSA 34%, Salud 10%, Combustibles 8% y Europa 7%. FEMSA no publica la utilidad por división desde 2012."
+    "Contar sociedades no mide peso. En 2025, Proximidad Américas da 38% de los ingresos, Coca-Cola FEMSA 34%, Salud 10%, Combustibles 8% y Europa 7%. FEMSA no publica la utilidad por división desde 2012, pero Coca-Cola FEMSA tiene su propio 20-F: con él la cuenta se parte en dos. La embotelladora genera 55.9% del excedente de operación de 2018–2025 con 42.3% del excedente bruto; el resto, sobre todo las tiendas, paga la mayor parte de los salarios."
    ],
    "grafica": "peso",
    "conteos": [
@@ -236,7 +236,7 @@
     "concentrado"
    ],
    "texto": [
-    "TCCC cobra además dividendos como dueña de 27.8% de Coca-Cola FEMSA: unos 4,300 millones en 2025 (inferencia).",
+    "En 2018–2025 el concentrado fue 52.3% del excedente bruto de Coca-Cola FEMSA y 130.1% de su excedente de operación. TCCC cobra además dividendos como dueña de 27.8% de Coca-Cola FEMSA: 24,203 de los 87,748 millones de pesos que pagó en el periodo (inferencia).",
     "En 2010 FEMSA cambió su cervecería por 20% de Heineken, y durante diez años cobró dividendos y su parte de la utilidad. En 2023 vendió 133,222 millones y en 2025 el resto (7,598). En 2024–2025 repartió 92,779 millones en dividendos y recompras, y compró empresas por 14,280.",
     "OXXO también cobra recibos, recibe depósitos para bancos y paga remesas, y Spin da crédito al consumo. El 20-F no publica ningún monto de eso."
    ],
@@ -296,7 +296,7 @@
      ],
      [
       "Pagos a empresas de las familias",
-      "sin registro"
+      "s/d: el 20-F no los reporta"
      ]
     ]
    },
@@ -311,11 +311,11 @@
    }
   },
   "sistema": {
-   "destacado": "FEMSA es el que más reparte de los cuatro grupos (70% de la utilidad neta) y el que más vende negocios (las ventas equivalen a 60% de su inversión).",
+   "destacado": "FEMSA es el que más reparte de los cinco grupos (70% de la utilidad neta) y el que más vende negocios (las ventas equivalen a 60% de su inversión).",
    "aparte": {
     "titulo": "Quién cobra la renta",
     "texto": [
-     "En Grupo México la renta la cobra el grupo: el excedente de operación es 59% del excedente bruto. En FEMSA la paga el grupo, a la marca y al suelo, y el excedente de operación es 30% del excedente bruto.",
+     "En Grupo México la renta la cobra el grupo: el excedente de operación es 59% del excedente bruto. En FEMSA la paga el grupo, a la marca y al suelo: el excedente de operación es 30% del excedente bruto, y el concentrado es 130.1% del excedente de operación de la embotelladora.",
      "<em>Inferencia:</em> la tasa de apropiación es baja porque FEMSA está en medio de la cadena, entre el dueño de la marca y el dueño del local."
     ]
    },
@@ -328,7 +328,7 @@
    ]
   },
   "financiarizacion": {
-   "destacado": "No es la financiarización «hacia abajo» de Salinas ni la «como acreedor» de BAL. Es una financiarización de cartera: los negocios se compran y se venden como activos, y lo que se vende vuelve al accionista.",
+   "destacado": "No es la financiarización de Salinas (crédito a hogares) ni la de BAL (ahorro hacia deuda pública). <em>Hipótesis:</em> es una financiarización de cartera: los negocios se compran y se venden como activos, y lo que se vende vuelve al accionista.",
    "texto": [
     "Se parece a la literatura (Powell, Zeolla-Santarcangelo) en el reparto al accionista y en la rotación de la cartera, pero su inversión no cae: 78% del excedente de operación en 2018–2025.",
     "<em>Inferencia:</em> lo que estabiliza al grupo no es un banco sino la escala de las tiendas y el contrato con TCCC; hasta 2023, también Heineken, un activo financiero que pagaba dividendos y luego se vendió."
@@ -339,9 +339,9 @@
    "Cuánto tiene cada grupo del fideicomiso, y sus acciones fuera de él.",
    "Cuánto pagan los comisionistas de OXXO y los agentes de Valora a su personal.",
    "Qué porcentaje del precio al público es el concentrado.",
-   "La utilidad de operación por división desde 2012.",
+   "Cuánto le vende Coca-Cola FEMSA a OXXO: no se publica.",
    "La contraparte y su país en cada compra y venta.",
-   "Las decisiones S1–S8 de la cuenta, por confirmar."
+   "Las decisiones S1–S9 de la cuenta se revisan con el investigador de FEMSA."
   ],
   "fuentes": {
    "documentos": [
@@ -671,7 +671,7 @@
  },
  "explicacion": [
   "FEMSA vive de vender, no de prestar: refrescos, a través de Coca-Cola FEMSA, y productos de todos los días en más de 24 mil tiendas OXXO en México.",
-  "Antes de quedarse con su ganancia, paga dos [[renta|rentas]]. Una a The Coca-Cola Company, por el concentrado y la marca: 332,297 millones de pesos entre 2018 y 2025, entre 17.5 y 19.5 de cada 100 pesos que vende Coca-Cola FEMSA. Otra a los dueños de los locales donde están sus tiendas.",
+  "Antes de quedarse con su ganancia, paga dos [[renta|rentas]]. Una a The Coca-Cola Company, por el concentrado y la marca: 332,297 millones de pesos entre 2018 y 2025, más de lo que a la embotelladora le queda como excedente de operación. Otra a los dueños de los locales donde están sus tiendas.",
   "Además compra y vende negocios. Entre 2023 y 2025 vendió su parte de Heineken por 140,820 millones de pesos, y en 2024–2025 repartió 92,779 millones entre sus accionistas en [[dividendos|dividendos]] y [[recompras|recompras]]. Cerca de 35 de cada 100 pesos de dividendos llegan al fideicomiso que controla la empresa."
  ],
  "medidas": {

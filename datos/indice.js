@@ -1,6 +1,6 @@
 /* Generado por herramientas/construir_datos.py. No editar a mano. */
 window.EXCEDENTE = {
- "actualizado": "2026-12-03",
+ "actualizado": "2026-12-06",
  "medidas": [
   {
    "id": "brazo_pct_exc_oper",
@@ -286,19 +286,19 @@ window.EXCEDENTE = {
    "color": "#2c6e55",
    "orden": 4,
    "estado": "publicado",
-   "forma": "Sin brazo financiero",
-   "forma_larga": "Capital comercial que paga renta de marca y de suelo, y reparte al accionista lo que vende",
-   "tesis": "Vende, no presta. Paga la renta de la marca Coca-Cola y la del suelo, y reparte al accionista lo que obtiene al vender sus negocios.",
+   "forma": "Renta de marca y rotación",
+   "forma_larga": "Una embotelladora que le paga renta de marca a The Coca-Cola Company, unas tiendas que pagan renta de suelo, y un grupo que reparte al accionista lo que vende",
+   "tesis": "Vende, no presta. Su circuito principal es la embotelladora, que le paga a la dueña de la marca más de lo que le queda; las tiendas pagan la renta del suelo, y el grupo reparte al accionista lo que obtiene al vender sus negocios.",
    "cifra": {
     "valor": "332,297",
     "unidad": "millones de pesos a The Coca-Cola Company",
-    "texto": "Concentrado pagado por Coca-Cola FEMSA en 2018–2025: 17.5–19.5% de sus ingresos.",
+    "texto": "Concentrado pagado por Coca-Cola FEMSA en 2018–2025: 52.3% de su excedente bruto y 130.1% de su excedente de operación.",
     "tipo": "dato"
    },
    "circuito": {
     "centro": [
-     "sin brazo",
-     "financiero"
+     "renta de",
+     "la marca"
     ],
     "nodos": [
      [
@@ -327,14 +327,14 @@ window.EXCEDENTE = {
     "salida": "dividendos: cerca de 35% al fideicomiso",
     "palabra": "rotación"
    },
-   "nota": "Primera versión. Las decisiones propias del grupo (S1–S8 en 11_femsa/SINGULARIDADES.md) están por confirmar. Base: Atlas FEMSA de Davida (dav243-code), verificado contra los 20-F.",
+   "nota": "Terminada el 2026-12-06 como los otros grupos: la cuenta se parte en Coca-Cola FEMSA y el resto, y Coca-Cola FEMSA es el circuito principal (D5). Las decisiones propias del grupo (S1–S9 en 11_femsa/SINGULARIDADES.md) se revisan con el investigador de FEMSA. Base: Atlas FEMSA de Davida (dav243-code) y la entrega de datos de David, verificados contra los 20-F.",
    "canal": {
     "titulo": "Dividendos y recompras",
     "texto": "42,313 millones de pesos al fideicomiso de voto en 2018–2025 (inferencia): 20% de la utilidad de la controladora. Las recompras de 2024–2025 subieron su parte del capital de 38.69% a 40.64%. No se reportan pagos a empresas de las familias."
    },
    "explicacion": [
     "FEMSA vive de vender, no de prestar: refrescos, a través de Coca-Cola FEMSA, y productos de todos los días en más de 24 mil tiendas OXXO en México.",
-    "Antes de quedarse con su ganancia, paga dos [[renta|rentas]]. Una a The Coca-Cola Company, por el concentrado y la marca: 332,297 millones de pesos entre 2018 y 2025, entre 17.5 y 19.5 de cada 100 pesos que vende Coca-Cola FEMSA. Otra a los dueños de los locales donde están sus tiendas.",
+    "Antes de quedarse con su ganancia, paga dos [[renta|rentas]]. Una a The Coca-Cola Company, por el concentrado y la marca: 332,297 millones de pesos entre 2018 y 2025, más de lo que a la embotelladora le queda como excedente de operación. Otra a los dueños de los locales donde están sus tiendas.",
     "Además compra y vende negocios. Entre 2023 y 2025 vendió su parte de Heineken por 140,820 millones de pesos, y en 2024–2025 repartió 92,779 millones entre sus accionistas en [[dividendos|dividendos]] y [[recompras|recompras]]. Cerca de 35 de cada 100 pesos de dividendos llegan al fideicomiso que controla la empresa."
    ],
    "medidas": {

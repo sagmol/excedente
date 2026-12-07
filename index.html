@@ -194,7 +194,7 @@
   document.getElementById("cifras").innerHTML = todos.map(g => {
     const v = g.medidas?.brazo_pct_exc_oper, ac = g.aclaraciones?.brazo_pct_exc_oper;
     return `<a class="cifra" href="${P.enlaceGrupo(g)}" style="--cg:var(--c-${g.id})"><span class="numero">${v == null ? "—" : Math.round(v) + "<small>%</small>"}</span>` +
-      `<span class="quien">${esc(g.nombre)}</span><span class="que">${v == null ? esc(P.estadoTexto(g) || "sin dato") : esc(g.forma || "")}</span>${v != null && ac ? `<span class="que acl" title="${esc(ac.largo)}">${esc(ac.corto)}</span>` : ""}</a>`;
+      `<span class="quien">${esc(g.nombre)}</span><span class="que">${esc(g.forma || "")}</span>${v == null ? `<span class="que acl">${esc(P.estadoTexto(g) || "sin dato")}</span>` : ac ? `<span class="que acl" title="${esc(ac.largo)}">${esc(ac.corto)}</span>` : ""}</a>`;
   }).join("");
 
   // circuitos: un panel por grupo con circuito documentado, en un carrusel lateral.
