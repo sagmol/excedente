@@ -1,6 +1,6 @@
 /* Generado por herramientas/construir_datos.py. No editar a mano. */
 window.EXCEDENTE = {
- "actualizado": "2026-12-06",
+ "actualizado": "2026-12-07",
  "medidas": [
   {
    "id": "brazo_pct_exc_oper",

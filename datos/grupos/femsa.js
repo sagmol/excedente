@@ -9,7 +9,7 @@
  "color": "#2c6e55",
  "orden": 4,
  "estado": "publicado",
- "actualizado": "2026-12-06",
+ "actualizado": "2026-12-07",
  "fuente_sintesis": "11_femsa/SINTESIS.md",
  "nota": "Terminada el 2026-12-06 como los otros grupos: la cuenta se parte en Coca-Cola FEMSA y el resto, y Coca-Cola FEMSA es el circuito principal (D5). Las decisiones propias del grupo (S1–S9 en 11_femsa/SINGULARIDADES.md) se revisan con el investigador de FEMSA. Base: Atlas FEMSA de Davida (dav243-code) y la entrega de datos de David, verificados contra los 20-F.",
  "forma": "Renta de marca y rotación",
@@ -113,7 +113,7 @@
   "control": {
    "destacado": "Un fideicomiso de voto de siete grupos familiares controla FEMSA: 76.27% del voto y 40.637% del capital (abril de 2026).",
    "texto": [
-    "Los grupos son Garza Lagüera Gonda y sus ramas, Garza Garza, Garza Páez, Baillères, David Michel, Michel González y otros. El 20-F no dice cuánto tiene cada uno. El fideicomiso tiene las mismas 6,922 millones de acciones serie B desde 2018: su parte del capital sube porque FEMSA cancela las acciones que recompra. Es irrevocable hasta 2030, y los participantes tienen derecho de preferencia si otro quiere vender."
+    "Son siete familias: Garza Lagüera Gonda, Garza Garza, Baillères, Calderón Rojas, Michel González, David Michel y Guichard Michel (20-F 2025, p. 99–100). El 20-F no dice cuánto tiene cada una; el último dato público es de 2007 (13D/A en la SEC): Garza Lagüera Gonda 51.5% del fideicomiso, Calderón Rojas 17.0%, Baillères 11.8%, Michel González 9.6%, Garza Garza 5.1%, David Michel 2.6% y Guichard Michel 2.4%. El fideicomiso tiene las mismas 6,922 millones de acciones serie B desde 2018: su parte del capital sube porque FEMSA cancela las acciones que recompra. Es irrevocable hasta 2030, y los participantes tienen derecho de preferencia si otro quiere vender."
    ],
    "arbol": {
     "nombre": "Fideicomiso de voto · siete grupos familiares",
@@ -184,7 +184,7 @@
    "titulo": "Mercantil y embotellador",
    "destacado": "De las 103 sociedades vigentes del árbol de Refinitiv, 43 son mercantiles, 28 productivas, 18 de tenencia, 9 de servicio interno y 2 dinerarias (Spin y el crédito al consumo de Valora).",
    "texto": [
-    "Contar sociedades no mide peso. En 2025, Proximidad Américas da 38% de los ingresos, Coca-Cola FEMSA 34%, Salud 10%, Combustibles 8% y Europa 7%. FEMSA no publica la utilidad por división desde 2012, pero Coca-Cola FEMSA tiene su propio 20-F: con él la cuenta se parte en dos. La embotelladora genera 55.9% del excedente de operación de 2018–2025 con 42.3% del excedente bruto; el resto, sobre todo las tiendas, paga la mayor parte de los salarios."
+    "Contar sociedades no mide peso. En 2025, Proximidad Américas da 38% de los ingresos, Coca-Cola FEMSA 34%, Salud 10%, Combustibles 8% y Europa 7%. FEMSA publica la utilidad antes de impuestos por división, pero no los salarios; Coca-Cola FEMSA tiene su propio 20-F, y con él la cuenta completa se parte en dos. La embotelladora genera 55.9% del excedente de operación de 2018–2025 con 42.3% del excedente bruto; el resto, sobre todo las tiendas, paga la mayor parte de los salarios."
    ],
    "grafica": "peso",
    "conteos": [
@@ -291,6 +291,22 @@
       true
      ],
      [
+      "…de eso, Garza Lagüera Gonda (51.5% del fideicomiso con los pesos de 2007; inferencia)",
+      "21,796"
+     ],
+     [
+      "…Calderón Rojas (17.0%)",
+      "7,204"
+     ],
+     [
+      "…Baillères, la familia de Grupo BAL (11.8%)",
+      "4,981"
+     ],
+     [
+      "…Michel González, Garza Garza, David Michel y Guichard Michel",
+      "4,072 · 2,149 · 1,087 · 1,023"
+     ],
+     [
       "Recompras de FEMSA, 2024–2025",
       "32,675"
      ],
@@ -336,10 +352,10 @@
   },
   "huecos": [
    "Cuánto efectivo pasa por OXXO (recibos, depósitos, remesas, OXXO Pay) y cuánto pesa Spin: el 20-F no lo publica.",
-   "Cuánto tiene cada grupo del fideicomiso, y sus acciones fuera de él.",
+   "Cuánto tiene hoy cada familia del fideicomiso: el último dato es de 2007. Fuera del fideicomiso solo se conocen las acciones de los consejeros (1.10% del capital).",
    "Cuánto pagan los comisionistas de OXXO y los agentes de Valora a su personal.",
    "Qué porcentaje del precio al público es el concentrado.",
-   "Cuánto le vende Coca-Cola FEMSA a OXXO: no se publica.",
+   "Cuánto le vende Coca-Cola FEMSA a OXXO en particular: se publica lo que le vende a todas las empresas de FEMSA (10,466 millones en 2025).",
    "La contraparte y su país en cada compra y venta.",
    "Las decisiones S1–S9 de la cuenta se revisan con el investigador de FEMSA."
   ],

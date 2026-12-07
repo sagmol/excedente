@@ -9,7 +9,7 @@
  "color": "#1e3f7a",
  "orden": 2,
  "estado": "publicado",
- "actualizado": "2026-11-25",
+ "actualizado": "2026-12-07",
  "fuente_sintesis": "09_grupo_bal/SINTESIS.md",
  "forma": "Financiarización «como acreedor»",
  "forma_larga": "El ahorro obligatorio se convierte en deuda pública",
@@ -106,7 +106,8 @@
   "control": {
    "destacado": "No hay una holding que cotice. Desde 2022 las cinco emisoras cuelgan del mismo fideicomiso, el F/32986-2, creado por la sucesión de Alberto Baillères González. Alejandro Baillères es beneficiario del 83%.",
    "texto": [
-    "Fuera de bolsa quedan Valmex, Tane, ElectroBal, AgroBal, el ITAM, la fundación y Servicios Corporativos BAL (SCB), la oficina corporativa que cobra a todas las emisoras. Hay muchos lazos entre emisoras: la plata de Sabinas va a Fresnillo, GNP asegura al resto del grupo y Peñoles le vende electricidad eólica a las demás."
+    "Fuera de bolsa quedan Valmex, Tane, ElectroBal, AgroBal, el ITAM, la fundación y Servicios Corporativos BAL (SCB), la oficina corporativa que cobra a todas las emisoras. Hay muchos lazos entre emisoras: la plata de Sabinas va a Fresnillo, GNP asegura al resto del grupo y Peñoles le vende electricidad eólica a las demás.",
+    "Fuera de sus emisoras, la familia Baillères es uno de los siete grupos del fideicomiso de voto que controla FEMSA (20-F 2025 de FEMSA, p. 99–100). Con los pesos de 2007, tiene unos 11.8% de ese fideicomiso y le tocaron unos 4,981 millones de dividendos de FEMSA en 2018–2025 (inferencia). Ese dinero no pasa por las emisoras de BAL."
    ],
    "arbol": {
     "nombre": "Familia Baillères",
