@@ -109,7 +109,7 @@ Plataforma.navegacion(document.querySelector("[data-nav]"), { enDentro: true });
     fam:  [20, 14, 200, 56, 'Familia Salinas', '73.9% de Elektra', 'out'],
     cli:  [20, 110, 200, 56, 'Clientes de crédito', '6.8 m de préstamos personales', ''],
     aho:  [20, 220, 200, 56, 'Ahorradores', 'captación tradicional', ''],
-    sat:  [20, 440, 200, 56, 'SAT', 'créditos fiscales', 'out'],
+    sat:  [20, 440, 200, 56, 'SAT', 'ISR de 2008 y 2010–2013', 'out'],
     ban:  [360, 120, 200, 80, 'Banco Azteca', 'cartera Ps.208,486 m', 'core'],
     gob:  [360, 300, 200, 56, 'Bonos del gobierno', 'excedente de depósitos', 'out'],
     tie:  [720, 120, 200, 80, 'Tiendas Elektra', 'negocio comercial', 'core'],
@@ -160,12 +160,12 @@ Plataforma.navegacion(document.querySelector("[data-nav]"), { enDentro: true });
   PASO = 5;
   line([[820, 120], [820, 42], [220, 42]], 'outf');
   label('≈ Ps.850 m', '', 520, 34);
-  el('text', { class: 'fd', x: 520, y: 60, 'text-anchor': 'middle' }, 'dividendos 2023 (74% de Ps.1,151 m)');
+  el('text', { class: 'fd', x: 520, y: 60, 'text-anchor': 'middle' }, 'último dividendo, 2024 (73.9% de Ps.1,147 m)');
   // provisión SAT (por abajo)
   PASO = 6;
   line([[920, 160], [944, 160], [944, 534], [120, 534], [120, 496]], 'outf');
   label('Ps.23,261 m', '', 530, 526);
-  el('text', { class: 'fd', x: 530, y: 552, 'text-anchor': 'middle' }, 'provisión fiscal 4T-2025');
+  el('text', { class: 'fd', x: 530, y: 552, 'text-anchor': 'middle' }, 'impuesto del 4T-2025 (extraordinario): ISR adeudado de 2008 y 2010–2013');
   // cajas
   PASO = 0;
   Object.entries(B).forEach(([cv, [x, y, w, h, t, s, k]]) => { CAJA = cv;
@@ -175,7 +175,7 @@ Plataforma.navegacion(document.querySelector("[data-nav]"), { enDentro: true });
   });
 })();
 (function () {
-  const P = [{"t": "Los hogares le llevan dinero al banco", "d": "Banco Azteca presta a los hogares con tasas por encima del promedio del sistema y capta sus depósitos en las mismas tiendas (la flecha gris es un saldo, no un pago del año).", "c": ["cli", "aho", "ban"]}, {"t": "Lo que no presta, lo pone en bonos del gobierno", "d": "Los depósitos que no se prestan se invierten en deuda pública: también es un saldo acumulado.", "c": ["ban", "gob"]}, {"t": "El banco le paga a la tienda", "d": "Por ofrecer crédito y ahorro en las tiendas, servicios administrativos, publicidad, renta del espacio y custodia de prendas empeñadas. En el consolidado de Elektra este pago se cancela; aquí se ve cómo se reparte el margen del crédito.", "c": ["ban", "tie"]}, {"t": "La tienda le paga al resto del grupo", "d": "A TV Azteca por publicidad y a Totalplay por telecomunicaciones: el dinero no sale del grupo. A Arrendadora Internacional Azteca, UPAX y SAM, empresas privadas de la familia fuera de las tres emisoras: ése sí es un canal hacia ella.", "c": ["tie", "tva", "tpl", "otr"]}, {"t": "A la familia, los dividendos", "d": "La familia tiene la mayor parte de Elektra. Los dividendos son pequeños frente a los flujos internos y frente a las recompras de acciones.", "c": ["tie", "fam"]}, {"t": "Al Estado, al final", "d": "El SAT aparece como provisión por créditos fiscales registrada al cierre de 2025, no como un pago del año.", "c": ["tie", "sat"]}];
+  const P = [{"t": "Los hogares le llevan dinero al banco", "d": "Banco Azteca presta a los hogares con tasas por encima del promedio del sistema y capta sus depósitos en las mismas tiendas (la flecha gris es un saldo, no un pago del año).", "c": ["cli", "aho", "ban"]}, {"t": "Lo que no presta, lo pone en bonos del gobierno", "d": "Los depósitos que no se prestan se invierten en deuda pública: también es un saldo acumulado.", "c": ["ban", "gob"]}, {"t": "El banco le paga a la tienda", "d": "Por ofrecer crédito y ahorro en las tiendas, servicios administrativos, publicidad, renta del espacio y custodia de prendas empeñadas. En el consolidado de Elektra este pago se cancela; aquí se ve cómo se reparte el margen del crédito.", "c": ["ban", "tie"]}, {"t": "La tienda le paga al resto del grupo", "d": "A TV Azteca por publicidad y a Totalplay por telecomunicaciones: el dinero no sale del grupo. A Arrendadora Internacional Azteca, UPAX y SAM, empresas privadas de la familia fuera de las tres emisoras: ése sí es un canal hacia ella.", "c": ["tie", "tva", "tpl", "otr"]}, {"t": "A la familia, los dividendos", "d": "La familia tiene la mayor parte de Elektra. El último dividendo se pagó en 2024; en 2025 no hubo. Los dividendos son pequeños frente a los flujos internos y frente a las recompras de acciones.", "c": ["tie", "fam"]}, {"t": "Al Estado: un cargo extraordinario", "d": "Es el ISR de 2008 y de 2010 a 2013, que Elektra litigó durante años hasta que la Suprema Corte lo resolvió en su contra en noviembre de 2025; en enero de 2026 el SAT le autorizó pagarlo en parcialidades. La cifra es el impuesto total del cuarto trimestre de 2025, que la empresa atribuye a ese adeudo.", "c": ["tie", "sat"]}];
   const raiz = document.getElementById('mapa-salinas-pasos'), svg = document.getElementById('mapa-salinas');
   const num = raiz.querySelector('.mp-num'), tit = raiz.querySelector('.mp-tit'), txt = raiz.querySelector('.mp-txt');
   const ant = raiz.querySelector('.mp-ant'), sig = raiz.querySelector('.mp-sig'), tod = raiz.querySelector('.mp-tod');
