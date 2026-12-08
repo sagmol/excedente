@@ -254,7 +254,7 @@
     "auto_renta"
    ],
    "texto": [
-    "El molibdeno, la plata y el zinc casi pagan la operación: los subproductos cubren 73% del costo en efectivo y el costo neto de una libra en 2025 es 0.58 dólares. 78% de las ventas mineras son fuera de México. La utilidad neta de Southern Copper en 2015–2025 fue de 23,013 millones de dólares: 2,554 para los minoritarios de Nueva York y Lima y 20,458 para Grupo México."
+    "El molibdeno, la plata y el zinc casi pagan la operación: los subproductos cubren 73% del costo en efectivo y el costo neto de una libra en 2025 es 0.58 dólares. 78% de las ventas mineras son fuera de México. La utilidad neta de Southern Copper en 2015–2025 fue de 23,013.1 millones de dólares: 2,554.5 para los minoritarios de Nueva York y Lima y 20,458.6 para Grupo México."
    ],
    "inferencia": "en términos clásicos es renta diferencial. El excedente depende del yacimiento y del precio mundial, y por eso la proporción entre excedente y salarios es tan alta.",
    "donde": {

@@ -37,7 +37,7 @@
   const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 
   /* --- enlaces: cada propuesta dice dónde está la plantilla de grupo --- */
-  let rutas = { grupo: "grupo.html", inicio: "index.html", metodo: "metodologia.html" };
+  let rutas = { grupo: "grupo.html", inicio: "index.html", metodo: "metodologia.html", mapas: "mapas.html" };
   const enlaceGrupo = g => g.muestra ? "#" : `${rutas.grupo}?g=${encodeURIComponent(g.id)}${nMuestra ? "&muestra=" + nMuestra : ""}`;
   const estadoTexto = g => g.muestra ? "muestra" : g.estado === "publicado" ? "" : g.estado;
 
@@ -48,6 +48,7 @@
     rutas = Object.assign(rutas, op.rutas || {});
     const lista = grupos(), max = op.maxEnLinea ?? 4, actual = op.actual;
     const aIni = `<a href="${rutas.inicio}"${op.enInicio ? ' aria-current="page"' : ""}>Inicio</a>`;
+    const aMap = `<a href="${rutas.mapas}"${op.enMapas ? ' aria-current="page"' : ""}>Mapas del dinero</a>`;
     const aMet = `<a href="${rutas.metodo}"${op.enMetodo ? ' aria-current="page"' : ""}>Metodología y fuentes</a>`;
     let medio;
     if (lista.length <= max) {
@@ -58,7 +59,7 @@
         `<details class="nav-grupos"><summary>Grupos <span class="n-cuenta">${lista.length}</span></summary>` +
         `<div class="panel-grupos" role="list">${indiceGrupos(lista, actual)}</div></details>`;
     }
-    el.innerHTML = aIni + medio + aMet;
+    el.innerHTML = aIni + medio + aMap + aMet;
     // cerrar el panel al hacer clic fuera o con Escape
     const d = el.querySelector(".nav-grupos");
     if (d) {
