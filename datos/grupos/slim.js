@@ -96,7 +96,7 @@
    },
    {
     "t": "La familia cobra sobre todo de AMX.",
-    "d": "Recibió 163,924 millones en dividendos, 16.5% de la utilidad neta del grupo: 79.6% de AMX, 7.9% de Carso, 6.9% de Inbursa y 5.6% de IDEAL. El brazo financiero da apenas 6.9% de lo que llega a la familia; en BAL, 69%."
+    "d": "Recibió 163,924 millones en dividendos, 16.5% de la utilidad neta del grupo: 79.6% de AMX, 7.9% de Carso, 6.9% de Inbursa y 5.6% de IDEAL. Inbursa da poco; en BAL, de GNP y Profuturo sale 69% de los dividendos a la familia."
    },
    {
     "t": "Las recompras pesan: la mitad de los dividendos.",
@@ -165,7 +165,7 @@
    "destacado": "348 sociedades, 167 de ellas de América Móvil. El circuito dinerario es Inbursa: 17 de las 22 sociedades dinerarias.",
    "texto": [
     "AMX produce dos terceras partes o más del excedente de operación cada año (de 67.9% a 84.0%). Sin AMX, Inbursa produce alrededor de la mitad (de 47.1% a 54.0%), salvo en 2022 (40.0%). Ese año Carso empieza a consolidar a Elementia y Fortaleza: lo que baja no es el banco, sino que la industria crece de golpe.",
-    "El brazo financiero es 12.7% del excedente de operación y 18.7% de la utilidad neta con AMX; 48.9% y 54.3% sin ella. Además administra recursos de terceros que no son suyos: 2.6 billones de pesos en valores de clientes en custodia y 205,264 millones de ahorro para el retiro."
+    "Inbursa genera 12.7% del excedente de operación y 18.7% de la utilidad neta con AMX; 48.9% y 54.3% sin AMX. Además administra recursos de terceros que no son suyos: 2.6 billones de pesos en valores de clientes en custodia y 205,264 millones de ahorro para el retiro."
    ]
   },
   "cuenta": {
@@ -267,7 +267,7 @@
    }
   },
   "sistema": {
-   "destacado": "Con AMX, Slim es el segundo grupo que más le paga a los acreedores (24% del excedente de operación; Salinas, 48%) y uno de los que más reinvierte (85%). Su brazo financiero pesa poco en el agregado (13%), y 49% sin AMX.",
+   "destacado": "Con AMX, Slim es el segundo grupo que más le paga a los acreedores (24% del excedente de operación; Salinas, 48%) y uno de los que más reinvierte (85%). Inbursa pesa poco en el agregado (13% del excedente de operación), y 49% sin AMX.",
    "aparte": {
     "titulo": "Los intereses que se quedan en casa",
     "texto": [
@@ -285,12 +285,12 @@
     "Carso cerró ocho líneas de negocio, pero tres de esas salidas fueron escisiones que se quedaron en la familia: Telmex, CompUSA y la minería. <em>Inferencia:</em> el conglomerado crece como familia de emisoras. Cuando un negocio pesa lo suficiente, se escinde y cotiza aparte con la misma familia en el control. Los inmuebles se escindieron en 2010 y en 2015 pasaron casi enteros a la familia (Inmuebles Carso). Por eso hay 18 movimientos «reorganiza», que no se cuentan como compras ni como ventas."
    ]
   },
-  "financiarizacion": {
+  "apropiacion": {
    "destacado": "Tarifas de telecomunicaciones de América Móvil → acreedores, Estado y, por dividendos, la familia; Carso, Inbursa, Frisco e IDEAL son piezas del conglomerado. La lectura anterior, «telefónica endeudada en divisas que concentra su propiedad con recompras, con un banco como tesorería», queda como hipótesis.",
    "texto": [
-    "<b>¿Desplazamiento hacia la ganancia financiera?</b> Depende de qué se mire. Con AMX, no: el banco produce 12.7% del excedente y 18.7% de la utilidad, y da 6.9% de los dividendos que llegan a la familia. Sin AMX, en buena parte: Inbursa produce 48.9% del excedente de las otras cuatro emisoras y 54.3% de su utilidad, y da 34.0% de sus dividendos a la familia.",
-    "<b>¿Reparto al accionista y deuda creciente (Powell, Zeolla-Santarcangelo)?</b> En parte. La deuda pesa: los acreedores se llevan casi una cuarta parte del excedente, casi todo por AMX. Hay recompras: 0.5 veces los dividendos. Pero el grupo retiene 56.5% de su utilidad, y AMX, Carso, Frisco e IDEAL reinvierten 84.8% de su excedente de operación. No deja de invertir para repartir.",
-    "<em>Hipótesis:</em> la recompra tiene otro sentido que en la literatura. No le reparte efectivo a la familia; si le concentra la propiedad, se parece más a la salida de bolsa gradual de Salinas que al reparto al accionista disperso. El banco cierra el círculo: el dinero que una rama paga como seguro o como interés lo cobra otra rama del mismo dueño."
+    "<b>¿Cuánto pesa el banco?</b> Depende de qué se mire. Con AMX, poco: el banco produce 12.7% del excedente y 18.7% de la utilidad, y da 6.9% de los dividendos que llegan a la familia. Sin AMX, cerca de la mitad: Inbursa produce 48.9% del excedente de las otras cuatro emisoras y 54.3% de su utilidad, y da 34.0% de sus dividendos a la familia.",
+    "<b>¿Reparte en lugar de invertir?</b> No. La deuda pesa: los acreedores se llevan casi una cuarta parte del excedente, casi todo por AMX. Hay recompras: 0.5 veces los dividendos. Pero el grupo retiene 56.5% de su utilidad, y AMX, Carso, Frisco e IDEAL reinvierten 84.8% de su excedente de operación.",
+    "<em>Hipótesis:</em> la recompra no le reparte efectivo a la familia; si le concentra la propiedad, se parece más a la salida de bolsa gradual de Salinas que a un reparto entre accionistas dispersos. El banco cierra el círculo: el dinero que una rama paga como seguro o como interés lo cobra otra rama del mismo dueño."
    ]
   },
   "huecos": [
@@ -736,13 +736,13 @@
   "Las empresas se compran y se prestan entre ellas: la telefónica le encarga su obra a Carso y asegura con Inbursa, y el banco le presta a Carso. La familia cobra sobre todo [[dividendos|dividendos]] de la telefónica, y con las [[recompras|recompras]] de acciones su parte de América Móvil sube de 60% a 70%."
  ],
  "medidas": {
-  "brazo_pct_exc_oper": 12.7,
   "salarios_pct_bruto": null,
   "acreedores_pct_exc_oper": 23.8,
   "estado_pct_exc_oper": 23.4,
   "pagos_familia_pct_exc_oper": null,
   "inversion_pct_exc_oper": 84.8,
-  "reparto_pct_un": 43.5
+  "reparto_pct_un": 43.5,
+  "brazo_pct_exc_oper": 12.7
  },
  "cascada": {
   "pasos": [
@@ -839,7 +839,7 @@
    "IDEAL"
   ],
   "notas": [
-   "El total de la cascada suma Carso, Frisco y IDEAL. Quedan fuera del total, aunque cada una conserva su propia cuenta: Inbursa (brazo financiero: su excedente bruto es margen financiero, otra magnitud); AMX (excedente bruto no comparable)."
+   "El total de la cascada suma Carso, Frisco y IDEAL. Quedan fuera del total, aunque cada una conserva su propia cuenta: Inbursa (negocio financiero: su excedente bruto es margen financiero, otra magnitud); AMX (excedente bruto no comparable)."
   ],
   "archivo": "sistema/cascada_homogenea.csv",
   "resumen": {

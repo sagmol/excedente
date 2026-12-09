@@ -24,7 +24,7 @@
  },
  "portada": {
   "resumen": "FEMSA no tiene banco: lo tuvo hasta 1982 y repartió Bancomer a sus accionistas en 1996. Hoy vende: tiendas OXXO, farmacias, gasolineras, kioscos en Europa y refrescos de Coca-Cola FEMSA. Antes de llegar a la utilidad paga dos rentas grandes, la del concentrado a The Coca-Cola Company y la de los locales. En 2023 vendió Heineken, su antigua cervecería, y repartió ese dinero en dividendos extraordinarios y recompras.",
-  "inferencia": "hipótesis: si hay financiarización, es de cartera: los negocios se compran y se venden como activos."
+  "inferencia": "hipótesis: los negocios se compran y se venden como activos."
  },
  "circuito": {
   "centro": [
@@ -343,10 +343,10 @@
     "Vende lo que lo hizo grande: la banca (1982 y 1996), la cerveza (Labatt en 1994–1998, Heineken en 2017–2025), los empaques y la refrigeración (2024–2025) y la logística (2023–2025). Compra embotelladoras, tiendas y farmacias en América Latina, Europa y EUA. Con The Coca-Cola Company es socio, no rival: TCCC suscribe 30% de KOF en 1993 y las compras en Brasil y Filipinas son conjuntas."
    ]
   },
-  "financiarizacion": {
-   "destacado": "No es la financiarización de Salinas (crédito a hogares) ni la de BAL (ahorro hacia deuda pública). <em>Hipótesis:</em> es una financiarización de cartera: los negocios se compran y se venden como activos, y lo que se vende vuelve al accionista.",
+  "apropiacion": {
+   "destacado": "<em>Hipótesis:</em> los negocios se compran y se venden como activos, y lo que se vende vuelve al accionista.",
    "texto": [
-    "Se parece a la literatura (Powell, Zeolla-Santarcangelo) en el reparto al accionista y en la rotación de la cartera, pero su inversión no cae: 78% del excedente de operación en 2018–2025.",
+    "Reparte mucho al accionista y rota sus negocios, pero no deja de invertir: 78% del excedente de operación en 2018–2025.",
     "<em>Inferencia:</em> lo que estabiliza al grupo no es un banco sino la escala de las tiendas y el contrato con TCCC; hasta 2023, también Heineken, un activo financiero que pagaba dividendos y luego se vendió."
    ]
   },
@@ -691,13 +691,13 @@
   "Además compra y vende negocios. Entre 2023 y 2025 vendió su parte de Heineken por 140,820 millones de pesos, y en 2024–2025 repartió 92,779 millones entre sus accionistas en [[dividendos|dividendos]] y [[recompras|recompras]]. Cerca de 35 de cada 100 pesos de dividendos llegan al fideicomiso que controla la empresa."
  ],
  "medidas": {
-  "brazo_pct_exc_oper": null,
   "salarios_pct_bruto": 53.6,
   "acreedores_pct_exc_oper": 19.2,
   "estado_pct_exc_oper": 26.4,
   "pagos_familia_pct_exc_oper": null,
   "inversion_pct_exc_oper": 78.3,
-  "reparto_pct_un": 69.6
+  "reparto_pct_un": 69.6,
+  "brazo_pct_exc_oper": null
  },
  "cascada": {
   "pasos": [

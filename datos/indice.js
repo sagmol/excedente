@@ -3,11 +3,6 @@ window.EXCEDENTE = {
  "actualizado": "2026-12-07",
  "medidas": [
   {
-   "id": "brazo_pct_exc_oper",
-   "medida": "Brazo financiero",
-   "detalle": "÷ excedente de operación"
-  },
-  {
    "id": "salarios_pct_bruto",
    "medida": "Salarios",
    "detalle": "÷ excedente bruto"
@@ -36,6 +31,11 @@ window.EXCEDENTE = {
    "id": "reparto_pct_un",
    "medida": "Dividendos y recompras",
    "detalle": "÷ utilidad neta"
+  },
+  {
+   "id": "brazo_pct_exc_oper",
+   "medida": "Bancos, seguros y pensiones",
+   "detalle": "÷ excedente de operación"
   }
  ],
  "periodo": "2018–2025",
@@ -48,8 +48,8 @@ window.EXCEDENTE = {
    "color": "#b0532b",
    "orden": 1,
    "estado": "publicado",
-   "forma": "Sin brazo financiero",
-   "forma_larga": "La renta del cobre va a dividendos y a una caja que cobra intereses",
+   "forma": "Renta del cobre",
+   "forma_larga": "Va a dividendos y a una caja que cobra intereses",
    "tesis": "Vive de una renta: la del cobre. Casi no debe, reinvierte poco y reparte mucho.",
    "cifra": {
     "valor": "2.34",
@@ -59,8 +59,8 @@ window.EXCEDENTE = {
    },
    "circuito": {
     "centro": [
-     "sin brazo",
-     "financiero"
+     "renta del",
+     "cobre"
     ],
     "nodos": [
      [
@@ -100,16 +100,21 @@ window.EXCEDENTE = {
     "No tiene banco ni lo necesita. Guarda parte de lo que gana en efectivo, 9,260 millones de dólares en 2025, y ese dinero guardado le paga a su vez 440 millones de dólares al año en intereses. Otra parte se reparte entre los dueños como [[dividendos|dividendos]]: 60% de las acciones son de la familia Larrea."
    ],
    "medidas": {
-    "brazo_pct_exc_oper": 0.0,
     "salarios_pct_bruto": 14.6,
     "acreedores_pct_exc_oper": 6.4,
     "estado_pct_exc_oper": 31.7,
     "pagos_familia_pct_exc_oper": 0.1,
     "inversion_pct_exc_oper": 26.6,
-    "reparto_pct_un": 57.8
+    "reparto_pct_un": 57.8,
+    "brazo_pct_exc_oper": 0.0
    },
    "aclaraciones": {},
    "periodos": {},
+   "negocio_principal": {
+    "negocio": "la minería, sobre todo cobre",
+    "pct": 84.47,
+    "nota": "por división, utilidad bruta menos gastos de administración; los «otros gastos» no se publican por división"
+   },
    "tiene_datos": true
   },
   {
@@ -120,9 +125,9 @@ window.EXCEDENTE = {
    "color": "#1e3f7a",
    "orden": 2,
    "estado": "publicado",
-   "forma": "Financiarización «como acreedor»",
+   "forma": "Minería, seguros y pensiones",
    "forma_larga": "El ahorro obligatorio se convierte en deuda pública",
-   "tesis": "La minería produce el excedente; el brazo financiero lo estabiliza con dinero ajeno que le presta al Estado.",
+   "tesis": "La minería produce el excedente; GNP y Profuturo lo estabilizan con dinero ajeno que le prestan al Estado.",
    "cifra": {
     "valor": "358",
     "unidad": "mil millones de pesos en reservas",
@@ -131,8 +136,8 @@ window.EXCEDENTE = {
    },
    "circuito": {
     "centro": [
-     "como",
-     "acreedor"
+     "deuda",
+     "pública"
     ],
     "nodos": [
      [
@@ -172,13 +177,13 @@ window.EXCEDENTE = {
     "Así, una parte de la ganancia del grupo sale del ahorro obligatorio de los trabajadores y del presupuesto público. La mayor parte la producen las minas de Peñoles, pero esa sube y baja con el precio de los metales; el ahorro y los seguros dan una parte más estable."
    ],
    "medidas": {
-    "brazo_pct_exc_oper": 29.8,
     "salarios_pct_bruto": 16.2,
     "acreedores_pct_exc_oper": 13.9,
     "estado_pct_exc_oper": 23.7,
     "pagos_familia_pct_exc_oper": 6.8,
     "inversion_pct_exc_oper": 69.6,
-    "reparto_pct_un": 43.5
+    "reparto_pct_un": 43.5,
+    "brazo_pct_exc_oper": 29.8
    },
    "aclaraciones": {
     "salarios_pct_bruto": {
@@ -187,6 +192,11 @@ window.EXCEDENTE = {
     }
    },
    "periodos": {},
+   "negocio_principal": {
+    "negocio": "Peñoles, con Fresnillo",
+    "pct": 57.83,
+    "nota": ""
+   },
    "tiene_datos": true
   },
   {
@@ -197,7 +207,7 @@ window.EXCEDENTE = {
    "color": "#c0143c",
    "orden": 3,
    "estado": "publicado",
-   "forma": "Financiarización «hacia abajo»",
+   "forma": "Intereses de los hogares",
    "forma_larga": "Crédito caro a los hogares que depositan en el mismo banco",
    "tesis": "Un sistema para cobrar intereses a los hogares de bajos ingresos. La tienda es el canal; el banco, el centro; las remesas, la materia prima.",
    "cifra": {
@@ -208,8 +218,8 @@ window.EXCEDENTE = {
    },
    "circuito": {
     "centro": [
-     "hacia",
-     "abajo"
+     "crédito a",
+     "hogares"
     ],
     "nodos": [
      [
@@ -249,19 +259,15 @@ window.EXCEDENTE = {
     "Por eso, de cada 100 pesos de [[excedente-bruto|excedente bruto]] de Elektra (lo que le queda después de pagar la mercancía y los demás insumos), entre 55 y 64 vienen de los intereses que cobra a esos hogares. Vender refrigeradores, motos y celulares aporta solo 13 a 15."
    ],
    "medidas": {
-    "brazo_pct_exc_oper": 41.0,
     "salarios_pct_bruto": 34.3,
     "acreedores_pct_exc_oper": 48.0,
     "estado_pct_exc_oper": 20.3,
     "pagos_familia_pct_exc_oper": 13.2,
     "inversion_pct_exc_oper": 148.7,
-    "reparto_pct_un": null
+    "reparto_pct_un": null,
+    "brazo_pct_exc_oper": 41.0
    },
    "aclaraciones": {
-    "brazo_pct_exc_oper": {
-     "corto": "solo Elektra",
-     "largo": "no se tiene para el conglomerado (Totalplay: la base son los segmentos de Elektra; esta emisora no entra en ella); por emisora: Elektra 41%"
-    },
     "salarios_pct_bruto": {
      "corto": "solo Elektra",
      "largo": "no se tiene para el conglomerado (Totalplay: no separa el excedente bruto (no entra a la cascada)); por emisora: Elektra 34%"
@@ -273,9 +279,18 @@ window.EXCEDENTE = {
     "pagos_familia_pct_exc_oper": {
      "corto": "solo Elektra",
      "largo": "no se tiene para el conglomerado (Totalplay: sus pagos a empresas privadas de la familia no se miden); por emisora: Elektra 13%"
+    },
+    "brazo_pct_exc_oper": {
+     "corto": "solo Elektra",
+     "largo": "no se tiene para el conglomerado (Totalplay: la base son los segmentos de Elektra; esta emisora no entra en ella); por emisora: Elektra 41%"
     }
    },
    "periodos": {},
+   "negocio_principal": {
+    "negocio": "Elektra, con Banco Azteca",
+    "pct": 85.45,
+    "nota": "sin TV Azteca, que no tiene cifras de 2023–2025"
+   },
    "tiene_datos": true
   },
   {
@@ -338,16 +353,21 @@ window.EXCEDENTE = {
     "Además compra y vende negocios. Entre 2023 y 2025 vendió su parte de Heineken por 140,820 millones de pesos, y en 2024–2025 repartió 92,779 millones entre sus accionistas en [[dividendos|dividendos]] y [[recompras|recompras]]. Cerca de 35 de cada 100 pesos de dividendos llegan al fideicomiso que controla la empresa."
    ],
    "medidas": {
-    "brazo_pct_exc_oper": null,
     "salarios_pct_bruto": 53.6,
     "acreedores_pct_exc_oper": 19.2,
     "estado_pct_exc_oper": 26.4,
     "pagos_familia_pct_exc_oper": null,
     "inversion_pct_exc_oper": 78.3,
-    "reparto_pct_un": 69.6
+    "reparto_pct_un": 69.6,
+    "brazo_pct_exc_oper": null
    },
    "aclaraciones": {},
    "periodos": {},
+   "negocio_principal": {
+    "negocio": "Coca-Cola FEMSA",
+    "pct": 55.9,
+    "nota": ""
+   },
    "tiene_datos": true
   },
   {
@@ -410,13 +430,13 @@ window.EXCEDENTE = {
     "Las empresas se compran y se prestan entre ellas: la telefónica le encarga su obra a Carso y asegura con Inbursa, y el banco le presta a Carso. La familia cobra sobre todo [[dividendos|dividendos]] de la telefónica, y con las [[recompras|recompras]] de acciones su parte de América Móvil sube de 60% a 70%."
    ],
    "medidas": {
-    "brazo_pct_exc_oper": 12.7,
     "salarios_pct_bruto": null,
     "acreedores_pct_exc_oper": 23.8,
     "estado_pct_exc_oper": 23.4,
     "pagos_familia_pct_exc_oper": null,
     "inversion_pct_exc_oper": 84.8,
-    "reparto_pct_un": 43.5
+    "reparto_pct_un": 43.5,
+    "brazo_pct_exc_oper": 12.7
    },
    "aclaraciones": {
     "salarios_pct_bruto": {
@@ -425,6 +445,11 @@ window.EXCEDENTE = {
     }
    },
    "periodos": {},
+   "negocio_principal": {
+    "negocio": "América Móvil",
+    "pct": 74.05,
+    "nota": "IDEAL entra desde 2019"
+   },
    "tiene_datos": true
   }
  ]

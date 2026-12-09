@@ -32,19 +32,19 @@
 
 <!-- 2. La cifra que los separa: una por grupo, la retícula crece en renglones -->
 <section class="cifras reticula" aria-labelledby="t-cifras">
-  <h2 id="t-cifras" class="rotulo">El brazo financiero, como parte del excedente de operación del grupo</h2>
+  <h2 id="t-cifras" class="rotulo">El negocio que más excedente da en cada grupo, como parte del excedente de operación</h2>
   <div class="cifras-lista" id="cifras"></div>
-  <p class="fuente">2018–2025. Fuente: <code>sistema/medidas.csv</code> de cada grupo (pasos 3 y 7). Ya no medimos el brazo financiero por sus activos: los de un banco y los de una empresa no se pueden sumar (ver la metodología).</p>
+  <p class="fuente" id="cifras-fuente">2018–2025. Fuente: <code>comparacion/negocio_principal.csv</code>.</p>
 </section>
 
 <!-- 3. Tesis -->
 <section class="tesis reticula">
   <p class="rotulo">La pregunta</p>
   <div class="texto">
-    <p class="grande">¿Cómo se comporta el gran capital en una economía periférica, dentro de un régimen global financiarizado y desregulado?</p>
-    <p>De dónde saca su excedente, a quién se lo reparte, cómo acumula y qué lugar ocupa frente al capital extranjero y frente al Estado. La <a class="termino" data-t="financiarizacion">financiarización</a> es una respuesta posible, no un punto de partida. La literatura suele describirla como empresas que dejan de invertir para repartir sus ganancias entre los accionistas.</p>
-    <p>Si esa fuera la regla en México, veríamos grupos que dejan de invertir en sus minas, plantas o tiendas para mandarles casi todo el dinero a sus accionistas. No es lo que encontramos.</p>
-    <p>Grupo BAL guarda más de la mitad de lo que gana (56%) para seguir invirtiendo. Grupo México sí reparte mucho a sus dueños, pero no a costa de sus minas: cada año invierte más de lo que se desgasta su equipo, 1.37 pesos por cada peso de <a class="termino" data-t="depreciacion">depreciación</a>. Grupo Salinas compra sus propias acciones en la bolsa (<a class="termino" data-t="recompras">recompras</a>), una práctica típica de las empresas financiarizadas, pero no para premiar a miles de pequeños inversionistas: lo hizo para que la familia recuperara el control completo y sacara a la empresa de la bolsa.</p>
+    <p class="grande">¿Cómo se comporta el gran capital en una economía periférica?</p>
+    <p>De dónde saca su excedente, a quién se lo reparte, cómo acumula y qué lugar ocupa frente al capital extranjero y frente al Estado.</p>
+    <p>Una idea común es que las grandes empresas dejan de invertir en sus minas, plantas o tiendas para mandarles casi todo el dinero a sus accionistas. No es lo que encontramos.</p>
+    <p>Grupo BAL guarda más de la mitad de lo que gana (56%) para seguir invirtiendo. Grupo México sí reparte mucho a sus dueños, pero no a costa de sus minas: cada año invierte más de lo que se desgasta su equipo, 1.37 pesos por cada peso de <a class="termino" data-t="depreciacion">depreciación</a>. Grupo Salinas compra sus propias acciones en la bolsa (<a class="termino" data-t="recompras">recompras</a>), pero no para premiar a miles de pequeños inversionistas: lo hizo para que la familia recuperara el control completo y sacara a la empresa de la bolsa.</p>
     <p>Por eso la pregunta útil no es si un grupo «tiene finanzas», sino <strong>de dónde sale su dinero</strong> —de una mina, de un banco que presta a los hogares, del ahorro obligatorio de los trabajadores— <strong>y por qué camino llega a la familia que lo controla</strong>.</p>
   </div>
 </section>
@@ -158,7 +158,7 @@
   <ol class="pasos">
     <li><span>1</span>Quién controla qué</li>
     <li><span>2</span>Subsidiarias por circuito</li>
-    <li><span>3</span>Peso del brazo financiero</li>
+    <li><span>3</span>Peso de bancos, seguros y pensiones</li>
     <li><span>4</span>Cuenta del excedente</li>
     <li><span>5</span>El circuito propio</li>
     <li><span>6</span>Flujos hacia la familia</li>
@@ -192,10 +192,11 @@
 
   // cifras: una por grupo; los que no tienen dato muestran una raya
   document.getElementById("cifras").innerHTML = todos.map(g => {
-    const v = g.medidas?.brazo_pct_exc_oper, ac = g.aclaraciones?.brazo_pct_exc_oper;
+    const n = g.negocio_principal, v = n?.pct;
     return `<a class="cifra" href="${P.enlaceGrupo(g)}" style="--cg:var(--c-${g.id})"><span class="numero">${v == null ? "—" : Math.round(v) + "<small>%</small>"}</span>` +
-      `<span class="quien">${esc(g.nombre)}</span><span class="que">${esc(g.forma || "")}</span>${v == null ? `<span class="que acl">${esc(P.estadoTexto(g) || "sin dato")}</span>` : ac ? `<span class="que acl" title="${esc(ac.largo)}">${esc(ac.corto)}</span>` : ""}</a>`;
+      `<span class="quien">${esc(g.nombre)}</span><span class="que">${esc(n?.negocio || P.estadoTexto(g) || "sin dato")}</span></a>`;
   }).join("");
+  document.getElementById("cifras-fuente").innerHTML = "Suma de 2018–2025. " + todos.filter(g => g.negocio_principal?.nota).map(g => `${esc(g.nombre)}: ${esc(g.negocio_principal.nota)}.`).join(" ") + " Fuente: <code>comparacion/negocio_principal.csv</code>, desde las cuentas de cada grupo.";
 
   // circuitos: un panel por grupo con circuito documentado, en un carrusel lateral.
   // Los grupos sin circuito (en preparación) entran al final como un panel corto.

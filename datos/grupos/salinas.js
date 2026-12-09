@@ -11,7 +11,7 @@
  "estado": "publicado",
  "actualizado": "2026-12-01",
  "fuente_sintesis": "08_grupo_salinas/SINTESIS.md",
- "forma": "Financiarización «hacia abajo»",
+ "forma": "Intereses de los hogares",
  "forma_larga": "Crédito caro a los hogares que depositan en el mismo banco",
  "titulo": "El crédito a los hogares",
  "tesis": "Un sistema para cobrar intereses a los hogares de bajos ingresos. La tienda es el canal; el banco, el centro; las remesas, la materia prima.",
@@ -26,8 +26,8 @@
  },
  "circuito": {
   "centro": [
-   "hacia",
-   "abajo"
+   "crédito a",
+   "hogares"
   ],
   "nodos": [
    [
@@ -93,8 +93,8 @@
     "d": "Banco Azteca capta más de lo que presta. Esos depósitos entran en buena parte por las remesas que pagan sus tiendas: casi la mitad de las remesas que llegan a México en número de operaciones y 27% en monto."
    },
    {
-    "t": "Es una financiarización «hacia abajo».",
-    "d": "Un grupo comercial que se vuelve financiero para apropiarse de una parte de los salarios, las remesas y las transferencias de sus clientes."
+    "t": "Es un comercio que se volvió banco.",
+    "d": "Por medio del interés se apropia de una parte de los salarios, las remesas y las transferencias de sus clientes."
    },
    {
     "t": "TV Azteca y Totalplay no generan excedente para la familia: lo consumen.",
@@ -237,10 +237,10 @@
     ]
    }
   },
-  "financiarizacion": {
-   "destacado": "La financiarización ocurre dentro de la empresa y sobre el consumo popular.",
+  "apropiacion": {
+   "destacado": "El grupo vive del crédito al consumo popular.",
    "texto": [
-    "No es una empresa productiva que deja de invertir: es un comerciante que descubrió que el crédito rinde más que la mercancía. El reparto no viene de dejar de invertir, y el destino final de las recompras no fue un mercado de accionistas dispersos sino la salida de bolsa: devolverle a la familia el control total."
+    "Es un comerciante que descubrió que el crédito rinde más que la mercancía. El destino final de las recompras no fue un mercado de accionistas dispersos sino la salida de bolsa: devolverle a la familia el control total."
    ]
   },
   "huecos": [
@@ -298,13 +298,13 @@
   "Por eso, de cada 100 pesos de [[excedente-bruto|excedente bruto]] de Elektra (lo que le queda después de pagar la mercancía y los demás insumos), entre 55 y 64 vienen de los intereses que cobra a esos hogares. Vender refrigeradores, motos y celulares aporta solo 13 a 15."
  ],
  "medidas": {
-  "brazo_pct_exc_oper": 41.0,
   "salarios_pct_bruto": 34.3,
   "acreedores_pct_exc_oper": 48.0,
   "estado_pct_exc_oper": 20.3,
   "pagos_familia_pct_exc_oper": 13.2,
   "inversion_pct_exc_oper": 148.7,
-  "reparto_pct_un": null
+  "reparto_pct_un": null,
+  "brazo_pct_exc_oper": 41.0
  },
  "cascada": {
   "pasos": [

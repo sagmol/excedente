@@ -11,10 +11,10 @@
  "estado": "publicado",
  "actualizado": "2026-12-07",
  "fuente_sintesis": "09_grupo_bal/SINTESIS.md",
- "forma": "Financiarización «como acreedor»",
+ "forma": "Minería, seguros y pensiones",
  "forma_larga": "El ahorro obligatorio se convierte en deuda pública",
  "titulo": "El ahorro obligatorio",
- "tesis": "La minería produce el excedente; el brazo financiero lo estabiliza con dinero ajeno que le presta al Estado.",
+ "tesis": "La minería produce el excedente; GNP y Profuturo lo estabilizan con dinero ajeno que le prestan al Estado.",
  "cifra": {
   "valor": "358",
   "unidad": "mil millones de pesos en reservas",
@@ -22,13 +22,13 @@
   "tipo": "dato"
  },
  "portada": {
-  "resumen": "Las reservas de GNP y Profuturo Pensiones pasaron de 124 a 358 mil millones de pesos entre 2015 y 2025; entre 78% y 97% está en deuda del gobierno. Peñoles produce el excedente y se mueve con los metales; el brazo financiero lo estabiliza.",
+  "resumen": "Las reservas de GNP y Profuturo Pensiones pasaron de 124 a 358 mil millones de pesos entre 2015 y 2025; entre 78% y 97% está en deuda del gobierno. Peñoles produce el excedente y se mueve con los metales; GNP y Profuturo lo estabilizan.",
   "inferencia": "estimación: unos 20 mil millones de su excedente de 2025 son intereses que paga el presupuesto público (la fórmula no separa intereses de valuación)."
  },
  "circuito": {
   "centro": [
-   "como",
-   "acreedor"
+   "deuda",
+   "pública"
   ],
   "nodos": [
    [
@@ -72,7 +72,7 @@
   {
    "dt": "Reservas, 2025",
    "dd": "358",
-   "p": "mil millones de pesos; 9.5 veces el capital propio del brazo"
+   "p": "mil millones de pesos; 9.5 veces el capital propio de GNP y Profuturo"
   },
   {
    "dt": "A la familia, 2017–2025",
@@ -83,16 +83,16 @@
  "secciones": {
   "respuesta": [
    {
-    "t": "Un sistema con dos motores: la minería produce el excedente y el brazo financiero lo estabiliza.",
+    "t": "Un sistema con dos motores: la minería produce el excedente; GNP y Profuturo lo estabilizan.",
     "d": "Peñoles (con Fresnillo) genera 61% del excedente de operación de 2016–2025, pero se mueve con el precio de los metales: 1,695 millones en 2023 y 48,344 en 2025. GNP y Profuturo generan 28%, de forma estable."
    },
    {
-    "t": "El brazo financiero no presta a los hogares: guarda el dinero que la ley obliga a apartar y se lo presta al Estado.",
+    "t": "GNP y Profuturo guardan el dinero que la ley obliga a apartar y se lo prestan al Estado.",
     "d": "Las reservas pasan de 124 a 358 mil millones entre 2015 y 2025, y la afore administra además 1.6 billones. Entre 78% y 97% de las reservas está en deuda del gobierno."
    },
    {
-    "t": "Es una financiarización «como acreedor».",
-    "d": "El grupo casi no debe: los acreedores se llevan 14% de su excedente de operación (2018–2025). <em>Estimación:</em> una parte de su excedente son intereses que paga el presupuesto público (unos 20 mil millones en 2025, con una fórmula que no separa intereses de valuación) y comisiones sobre el ahorro obligatorio."
+    "t": "Casi no debe, y cobra intereses del gobierno.",
+    "d": "Los acreedores se llevan 14% de su excedente de operación (2018–2025). <em>Estimación:</em> una parte de su excedente son intereses que paga el presupuesto público (unos 20 mil millones en 2025, con una fórmula que no separa intereses de valuación) y comisiones sobre el ahorro obligatorio."
    },
    {
     "t": "La familia cobra por dos canales de tamaño parecido.",
@@ -100,7 +100,7 @@
    },
    {
     "t": "El grupo retiene y reinvierte.",
-    "d": "Entre 2018 y 2025 retuvo 56% de su utilidad neta. Peñoles reparte apenas 15% de la suya. Es lo contrario del reparto al accionista que describe la literatura."
+    "d": "Entre 2018 y 2025 retuvo 56% de su utilidad neta. Peñoles reparte apenas 15% de la suya."
    }
   ],
   "control": {
@@ -245,16 +245,16 @@
    }
   },
   "sistema": {
-   "destacado": "El brazo financiero genera 30% del excedente de operación y 34% de la utilidad, pero de él sale 69% de los dividendos que llegan a la familia (2018–2025). No desplaza a la producción: Peñoles sigue invirtiendo y dando la mayor parte del excedente."
+   "destacado": "GNP y Profuturo generan 30% del excedente de operación y 34% de la utilidad, pero de ahí sale 69% de los dividendos que llegan a la familia (2018–2025). No desplazan a la producción: Peñoles sigue invirtiendo y dando la mayor parte del excedente."
   },
   "acumulacion": {
    "destacado": "BAL les compra a sus socios extranjeros dentro de México: es lo contrario de Grupo México, que compra afuera."
   },
-  "financiarizacion": {
-   "destacado": "Una financiarización «como acreedor», sobre el ahorro obligatorio y sobre el Estado.",
+  "apropiacion": {
+   "destacado": "La minería pone la mayor parte del excedente; GNP y Profuturo guardan el dinero que la ley obliga a ahorrar y se lo prestan al Estado.",
    "texto": [
-    "No hay recompras, los dividendos son 32% de la utilidad neta y la deuda pesa poco. El canal que crece es la cuota corporativa, que ni la literatura de reparto al accionista ni los estados consolidados registran como reparto.",
-    "Salinas presta a los hogares; BAL guarda el dinero que la ley obliga a ahorrar y se lo presta al Estado."
+    "No hay recompras, los dividendos son 32% de la utilidad neta y la deuda pesa poco. El canal que crece es la cuota corporativa, que los estados consolidados no registran como reparto.",
+    "Salinas les presta a los hogares; BAL, al Estado."
    ]
   },
   "huecos": [
@@ -311,13 +311,13 @@
   "Así, una parte de la ganancia del grupo sale del ahorro obligatorio de los trabajadores y del presupuesto público. La mayor parte la producen las minas de Peñoles, pero esa sube y baja con el precio de los metales; el ahorro y los seguros dan una parte más estable."
  ],
  "medidas": {
-  "brazo_pct_exc_oper": 29.8,
   "salarios_pct_bruto": 16.2,
   "acreedores_pct_exc_oper": 13.9,
   "estado_pct_exc_oper": 23.7,
   "pagos_familia_pct_exc_oper": 6.8,
   "inversion_pct_exc_oper": 69.6,
-  "reparto_pct_un": 43.5
+  "reparto_pct_un": 43.5,
+  "brazo_pct_exc_oper": 29.8
  },
  "cascada": {
   "pasos": [
@@ -414,7 +414,7 @@
    "Palacio"
   ],
   "notas": [
-   "El total de la cascada suma Penoles y Palacio. Quedan fuera del total, aunque cada una conserva su propia cuenta: GNP y Profuturo (brazo financiero: su excedente bruto es margen financiero, otra magnitud)."
+   "El total de la cascada suma Penoles y Palacio. Quedan fuera del total, aunque cada una conserva su propia cuenta: GNP y Profuturo (negocio financiero: su excedente bruto es margen financiero, otra magnitud)."
   ],
   "archivo": "sistema/cascada_homogenea.csv",
   "resumen": {

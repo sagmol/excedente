@@ -11,8 +11,8 @@
  "estado": "publicado",
  "actualizado": "2026-11-30",
  "fuente_sintesis": "10_grupo_mexico/SINTESIS.md",
- "forma": "Sin brazo financiero",
- "forma_larga": "La renta del cobre va a dividendos y a una caja que cobra intereses",
+ "forma": "Renta del cobre",
+ "forma_larga": "Va a dividendos y a una caja que cobra intereses",
  "titulo": "La renta del cobre",
  "tesis": "Vive de una renta: la del cobre. Casi no debe, reinvierte poco y reparte mucho.",
  "cifra": {
@@ -27,8 +27,8 @@
  },
  "circuito": {
   "centro": [
-   "sin brazo",
-   "financiero"
+   "renta del",
+   "cobre"
   ],
   "nodos": [
    [
@@ -89,7 +89,7 @@
     "d": "El excedente de operación es 59% del excedente bruto (Peñoles: 30%). El margen en efectivo por libra de Southern Copper pasó de 0.85 a 2.34 dólares entre 2015 y 2025, con la producción estable."
    },
    {
-    "t": "No tiene brazo financiero ni lo necesita para estabilizarse.",
+    "t": "No tiene banco ni aseguradora, y no los necesita para estabilizarse.",
     "d": "El ferrocarril no amortigua el ciclo del cobre. Lo amortigua la caja."
    },
    {
@@ -333,10 +333,10 @@
   "sistema": {
    "destacado": "Grupo México es el que más reparte y el que menos reinvierte de los grupos estudiados. También es el que menos debe y el que más le paga al Estado en proporción.",
    "aparte": {
-    "titulo": "La caja como brazo financiero",
+    "titulo": "La caja protege y cobra intereses",
     "texto": [
      "Sin otra división que lo estabilice, lo que protege al grupo es la calidad de los yacimientos y la caja. Los intereses que cobra pasaron de 24 millones de dólares en 2015 a 440 en 2025: de 1% a 5–6% de la utilidad antes de impuestos.",
-     "<em>Inferencia:</em> la caja es el equivalente funcional del brazo financiero; protege y además cobra renta."
+     "<em>Inferencia:</em> la caja hace en Grupo México el papel que GNP y Profuturo hacen en BAL: estabiliza, y además cobra intereses."
     ]
    },
    "grafica": "caja"
@@ -347,10 +347,10 @@
     "De filial de Asarco a dueño de Asarco: la mexicanización (1965–1978) pasa la filial mexicana a manos mexicanas y luego a los Larrea; en 1999 compran la matriz en EUA. Es lo contrario de BAL, que les compra a sus socios extranjeros dentro de México."
    ]
   },
-  "financiarizacion": {
-   "destacado": "No es la financiarización «hacia abajo» de Salinas ni la «como acreedor» de BAL. Es una tercera forma: sin brazo financiero, la renta minera va a dividendos y a la caja.",
+  "apropiacion": {
+   "destacado": "La renta minera va a dividendos y a la caja.",
    "texto": [
-    "No encaja en el «reparto al accionista a costa de la inversión» de la literatura (Powell, Zeolla-Santarcangelo), porque su inversión no cae: el activo fijo cubre 1.37 veces la depreciación.",
+    "No reparte a costa de la inversión: el activo fijo cubre 1.37 veces la depreciación.",
     "<em>Inferencia:</em> reparte mucho porque la renta es grande, no porque deje de invertir. Si hay un rasgo financiero, es la tesorería, un capital de renta que acumula dinero y cobra interés por él."
    ]
   },
@@ -771,13 +771,13 @@
   "No tiene banco ni lo necesita. Guarda parte de lo que gana en efectivo, 9,260 millones de dólares en 2025, y ese dinero guardado le paga a su vez 440 millones de dólares al año en intereses. Otra parte se reparte entre los dueños como [[dividendos|dividendos]]: 60% de las acciones son de la familia Larrea."
  ],
  "medidas": {
-  "brazo_pct_exc_oper": 0.0,
   "salarios_pct_bruto": 14.6,
   "acreedores_pct_exc_oper": 6.4,
   "estado_pct_exc_oper": 31.7,
   "pagos_familia_pct_exc_oper": 0.1,
   "inversion_pct_exc_oper": 26.6,
-  "reparto_pct_un": 57.8
+  "reparto_pct_un": 57.8,
+  "brazo_pct_exc_oper": 0.0
  },
  "cascada": {
   "pasos": [

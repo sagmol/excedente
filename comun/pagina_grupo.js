@@ -95,8 +95,8 @@
         : ev.length ? `<figure class="figura ancha">${lineaTiempo(ev)}<figcaption><span class="clave clave-priv"></span>compra al Estado <span class="clave clave-compra"></span>compra <span class="clave clave-otro"></span>crea, se asocia o reorganiza <span class="clave clave-venta"></span>venta. ${ev.length} movimientos. Fuente: <code>${d.carpeta}/acumulacion/eventos.csv</code>.</figcaption></figure>` : ""}`);
 
     /* 08–10 */
-    const fi = S.financiarizacion;
-    agregar("financiarizacion", "Qué dice sobre la financiarización", "", fi && `<div class="s-texto">${fi.destacado ? `<p class="destacado">${fi.destacado}</p>` : ""}${parrafos(fi.texto)}</div>`);
+    const ap = S.apropiacion;
+    agregar("apropiacion", "Cómo circula el excedente y quién se lo queda", "", ap && `<div class="s-texto">${ap.destacado ? `<p class="destacado">${ap.destacado}</p>` : ""}${parrafos(ap.texto)}</div>`);
     agregar("huecos", "Lo que no sabemos", "", S.huecos && `<ol class="huecos">${S.huecos.map(h => `<li>${h}</li>`).join("")}</ol>`);
     const fu = S.fuentes || {}, archivos = [...new Set(Object.values(d.graficas || {}).map(x => x.archivo).concat(ca ? [ca.archivo] : [], ev.length ? ["acumulacion/eventos.csv"] : [], subs.length ? ["subsidiarias/subsidiarias_circuitos.csv"] : []))];
     agregar("fuentes", "Documentos y fuentes", "", (fu.documentos || fu.tabla || archivos.length) && `
@@ -269,7 +269,7 @@
     return `<section class="reticula pendiente-grupo"><div class="pg-texto"><p class="rotulo">En preparación</p>
       <p class="destacado">${esc(d.nota || "Esta investigación todavía no tiene cifras.")}</p>
       <p>Cuando el grupo pase por los ocho pasos del método con la plantilla común, esta página se llena sola con su cascada, sus medidas, su línea de tiempo y sus gráficas. Los textos se agregan en <code>grupos/${esc(id)}.json</code>.</p>
-      <ol class="pasos-pend">${["Quién controla qué", "Subsidiarias por circuito", "Peso del brazo financiero", "Cuenta del excedente", "El circuito propio", "Flujos hacia la familia", "El grupo como sistema", "Estrategia de acumulación"].map((p, i) => `<li><span>${i + 1}</span>${p}</li>`).join("")}</ol></div></section>`;
+      <ol class="pasos-pend">${["Quién controla qué", "Subsidiarias por circuito", "Peso de bancos, seguros y pensiones", "Cuenta del excedente", "El circuito propio", "Flujos hacia la familia", "El grupo como sistema", "Estrategia de acumulación"].map((p, i) => `<li><span>${i + 1}</span>${p}</li>`).join("")}</ol></div></section>`;
   }
 
   function siguientes() {
