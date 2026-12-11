@@ -94,10 +94,11 @@ section { border-top: 1px solid var(--linea); }
 .cifras .rotulo { grid-column: 1 / 13; }
 /* tantas cifras como grupos; la retícula crece en renglones. Con muchos grupos, más chicas */
 .cifras-lista { grid-column: 1 / 13; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); column-gap: var(--gutter); row-gap: 34px; }
-.cifra { display: flex; flex-direction: column; border-top: 1px solid var(--linea); padding-top: 10px; text-decoration: none; color: var(--cg); }
+.cifra { display: flex; flex-direction: column; border-top: 1px solid var(--linea); padding-top: 10px; text-decoration: none; color: var(--cg); container-type: inline-size; }
 .muchos .cifras-lista { grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); }
 .muchos .numero { font-size: clamp(64px, 7vw, 110px); }
-.numero { font-size: clamp(110px, 17vw, 300px); font-weight: 300; line-height: 0.82; letter-spacing: -0.06em; margin: 8px 0 20px -0.05em; }
+/* el número se mide contra su columna (cqi), no contra la ventana: así no se encima con el de al lado */
+.numero { font-size: min(62cqi, 300px); white-space: nowrap; font-weight: 300; line-height: 0.82; letter-spacing: -0.06em; margin: 8px 0 20px -0.05em; }
 .numero small { font-size: 0.32em; letter-spacing: 0; font-weight: 400; vertical-align: top; margin-left: 4px; }
 
 .quien { font-weight: 700; font-size: 20px; color: var(--tinta); }
