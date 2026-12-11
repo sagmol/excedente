@@ -112,7 +112,7 @@ window.EXCEDENTE = {
    "periodos": {},
    "negocio_principal": {
     "negocio": "la minería, sobre todo cobre",
-    "pct": 84.47,
+    "pct": 84.29,
     "nota": "por división, utilidad bruta menos gastos de administración; los «otros gastos» no se publican por división"
    },
    "tiene_datos": true
@@ -194,7 +194,7 @@ window.EXCEDENTE = {
    "periodos": {},
    "negocio_principal": {
     "negocio": "Peñoles, con Fresnillo",
-    "pct": 57.83,
+    "pct": 56.75,
     "nota": ""
    },
    "tiene_datos": true
@@ -288,7 +288,7 @@ window.EXCEDENTE = {
    "periodos": {},
    "negocio_principal": {
     "negocio": "Elektra, con Banco Azteca",
-    "pct": 85.45,
+    "pct": 85.95,
     "nota": "sin TV Azteca, que no tiene cifras de 2023–2025"
    },
    "tiene_datos": true
@@ -365,7 +365,7 @@ window.EXCEDENTE = {
    "periodos": {},
    "negocio_principal": {
     "negocio": "Coca-Cola FEMSA",
-    "pct": 55.9,
+    "pct": 55.95,
     "nota": ""
    },
    "tiene_datos": true
@@ -447,7 +447,7 @@ window.EXCEDENTE = {
    "periodos": {},
    "negocio_principal": {
     "negocio": "América Móvil",
-    "pct": 74.05,
+    "pct": 74.64,
     "nota": "IDEAL entra desde 2019"
    },
    "tiene_datos": true

@@ -196,7 +196,7 @@
     return `<a class="cifra" href="${P.enlaceGrupo(g)}" style="--cg:var(--c-${g.id})"><span class="numero">${v == null ? "—" : Math.round(v) + "<small>%</small>"}</span>` +
       `<span class="quien">${esc(g.nombre)}</span><span class="que">${esc(n?.negocio || P.estadoTexto(g) || "sin dato")}</span></a>`;
   }).join("");
-  document.getElementById("cifras-fuente").innerHTML = "Suma de 2018–2025. " + todos.filter(g => g.negocio_principal?.nota).map(g => `${esc(g.nombre)}: ${esc(g.negocio_principal.nota)}.`).join(" ") + " Fuente: <code>comparacion/negocio_principal.csv</code>, desde las cuentas de cada grupo.";
+  document.getElementById("cifras-fuente").innerHTML = "Suma de 2018–2025, en pesos de 2025. " + todos.filter(g => g.negocio_principal?.nota).map(g => `${esc(g.nombre)}: ${esc(g.negocio_principal.nota)}.`).join(" ") + " Fuente: <code>comparacion/negocio_principal.csv</code>, desde las cuentas de cada grupo.";
 
   // circuitos: un panel por grupo con circuito documentado, en un carrusel lateral.
   // Los grupos sin circuito (en preparación) entran al final como un panel corto.
