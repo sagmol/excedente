@@ -251,7 +251,7 @@ window.EXCEDENTE = {
    "nota": null,
    "canal": {
     "titulo": "Recompras → salida de bolsa",
-    "texto": "Elektra recompró 19,750 millones y pagó 8,803 de dividendos en 2016–2025. Que las recompras subieran la parte de la familia sin que pusiera dinero es hipótesis."
+    "texto": "Elektra recompró 19,750 millones y pagó 8,803 de dividendos en 2016–2025. La parte de la familia subió un poco: de cerca de 74% en 2017 a 74.9% en 2023, el último dato."
    },
    "explicacion": [
     "Muchas familias de ingresos bajos cobran en una tienda Elektra las remesas que les mandan sus parientes desde Estados Unidos. Una parte de ese dinero se queda depositada en Banco Azteca, que está dentro de la misma tienda.",
@@ -422,12 +422,12 @@ window.EXCEDENTE = {
    "nota": "Actualizada el 2026-12-03: IDEAL entra al perímetro principal (control familiar acotado). La forma es provisional.",
    "canal": {
     "titulo": "Dividendos de AMX y recompras",
-    "texto": "163,924 millones de pesos a la familia en 2018–2025: 16.5% de la utilidad neta del grupo, 79.6% de AMX. En 2021–2025 AMX recompró 111,911 millones y la parte de la familia subió de 60.4% a 70.5%; que lo uno explique lo otro es hipótesis."
+    "texto": "163,924 millones de pesos a la familia en 2018–2025: 16.5% de la utilidad neta del grupo, 79.6% de AMX. En 2021–2025 AMX recompró 111,911 millones y la parte de la familia subió de 60.4% a 70.5%; en el fideicomiso familiar está comprobado (mismas acciones, de 28.1% a 29.5% entre 2022 y 2025); que explique todo el aumento es hipótesis."
    },
    "explicacion": [
     "La familia Slim no tiene una sola empresa sino varias que cotizan por separado. La más grande es América Móvil, que vende telefonía e internet en 23 países. Las otras son un banco y aseguradora (Inbursa), un conglomerado de tiendas, fábricas y construcción (Carso), una minera (Frisco) y una concesionaria de autopistas (IDEAL).",
     "De cada 100 pesos que sobran después de pagar los costos de operación, 74 los genera la telefónica. Para construir su red se endeuda en dólares, y por eso casi una cuarta parte de ese sobrante se va a los [[acreedores|acreedores]], más en los años en que el peso se cae.",
-    "Las empresas se compran y se prestan entre ellas: la telefónica le encarga su obra a Carso y asegura con Inbursa, y el banco le presta a Carso. La familia cobra sobre todo [[dividendos|dividendos]] de la telefónica, y con las [[recompras|recompras]] de acciones su parte de América Móvil sube de 60% a 70%."
+    "Las empresas se compran y se prestan entre ellas: la telefónica le encarga su obra a Carso y asegura con Inbursa, y el banco le presta a Carso. La familia cobra sobre todo [[dividendos|dividendos]] de la telefónica, y las [[recompras|recompras]] de acciones le suben su parte de América Móvil, porque quedan menos acciones en circulación."
    ],
    "medidas": {
     "salarios_pct_bruto": null,

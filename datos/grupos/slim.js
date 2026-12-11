@@ -25,7 +25,7 @@
  },
  "portada": {
   "resumen": "Son dos conglomerados encimados. América Móvil genera 74.1% del excedente de operación de las cinco emisoras, y su deuda en divisas hace que los acreedores se lleven casi una cuarta parte. Sin AMX, Inbursa genera 48.9% del excedente de Carso, Inbursa, Frisco e IDEAL. A la familia le llegaron 163,924 millones de pesos en dividendos, 79.6% de AMX, y su parte de AMX subió de 60.4% a 70.5% mientras AMX recompraba.",
-  "inferencia": "hipótesis: el banco no es el motor del conglomerado, sino su tesorería; y las recompras le concentran la propiedad a la familia."
+  "inferencia": "hipótesis: el banco no es el motor del conglomerado, sino su tesorería."
  },
  "circuito": {
   "centro": [
@@ -261,7 +261,7 @@
     "titulo": "¿Las recompras reparten efectivo o concentran la propiedad?",
     "texto": [
      "AMX recompró 111,911 millones en 2021–2025, y la parte de la familia subió de 60.4% a 70.5%. Inbursa, sin dividendos en 2021–2022, recompró 5,706 y 4,539 millones, y la familia pasó de 58.7% a 61.6%.",
-     "No se suman a los dividendos porque no le pasan efectivo a la familia. <em>Hipótesis:</em> la familia no vendió y los demás accionistas sí, así que las recompras le suben su parte; falta la serie de su tenencia.",
+     "No se suman a los dividendos porque no le pasan efectivo a la familia. Pero le suben su parte: el fideicomiso de la familia tiene las mismas 17,743 millones de acciones en los informes de 2022 y de 2025, y su parte sube de 28.1% a 29.5%. <em>Hipótesis:</em> que las recompras expliquen todo el aumento de la familia. El 60.4% es un cálculo nuestro, y Control Empresarial de Capitales, que le atribuimos a la familia, también compró acciones.",
      "Hay además un canal que va al revés: la familia sostiene a Frisco. En 2020, Control Empresarial de Capitales (CEC), su vehículo privado, tomó el crédito subordinado que Banco Inbursa le había dado a la minera; al cierre de 2021 eran 10,500 millones al 1.0% en dólares. En 2025 Frisco le pagó 5,717. Los accionistas también pusieron 6,000 millones de capital en 2019 y 8,000 en 2020, cuando el excedente de operación de Frisco era negativo. No se encontró una empresa privada de la familia que cobre a todas las emisoras, como Servicios Corporativos BAL."
     ]
    }
@@ -290,7 +290,7 @@
    "texto": [
     "<b>¿Cuánto pesa el banco?</b> Depende de qué se mire. Con AMX, poco: el banco produce 12.7% del excedente y 18.7% de la utilidad, y da 6.9% de los dividendos que llegan a la familia. Sin AMX, cerca de la mitad: Inbursa produce 48.9% del excedente de las otras cuatro emisoras y 54.3% de su utilidad, y da 34.0% de sus dividendos a la familia.",
     "<b>¿Reparte en lugar de invertir?</b> No. La deuda pesa: los acreedores se llevan casi una cuarta parte del excedente, casi todo por AMX. Hay recompras: 0.5 veces los dividendos. Pero el grupo retiene 56.5% de su utilidad, y AMX, Carso, Frisco e IDEAL reinvierten 84.8% de su excedente de operación.",
-    "<em>Hipótesis:</em> la recompra no le reparte efectivo a la familia; si le concentra la propiedad, se parece más a la salida de bolsa gradual de Salinas que a un reparto entre accionistas dispersos. El banco cierra el círculo: el dinero que una rama paga como seguro o como interés lo cobra otra rama del mismo dueño."
+    "La recompra no le reparte efectivo a la familia, pero le sube su parte. <em>Hipótesis:</em> que ese sea su propósito. El banco cierra el círculo: el dinero que una rama paga como seguro o como interés lo cobra otra rama del mismo dueño."
    ]
   },
   "huecos": [
@@ -728,12 +728,12 @@
  },
  "canal": {
   "titulo": "Dividendos de AMX y recompras",
-  "texto": "163,924 millones de pesos a la familia en 2018–2025: 16.5% de la utilidad neta del grupo, 79.6% de AMX. En 2021–2025 AMX recompró 111,911 millones y la parte de la familia subió de 60.4% a 70.5%; que lo uno explique lo otro es hipótesis."
+  "texto": "163,924 millones de pesos a la familia en 2018–2025: 16.5% de la utilidad neta del grupo, 79.6% de AMX. En 2021–2025 AMX recompró 111,911 millones y la parte de la familia subió de 60.4% a 70.5%; en el fideicomiso familiar está comprobado (mismas acciones, de 28.1% a 29.5% entre 2022 y 2025); que explique todo el aumento es hipótesis."
  },
  "explicacion": [
   "La familia Slim no tiene una sola empresa sino varias que cotizan por separado. La más grande es América Móvil, que vende telefonía e internet en 23 países. Las otras son un banco y aseguradora (Inbursa), un conglomerado de tiendas, fábricas y construcción (Carso), una minera (Frisco) y una concesionaria de autopistas (IDEAL).",
   "De cada 100 pesos que sobran después de pagar los costos de operación, 74 los genera la telefónica. Para construir su red se endeuda en dólares, y por eso casi una cuarta parte de ese sobrante se va a los [[acreedores|acreedores]], más en los años en que el peso se cae.",
-  "Las empresas se compran y se prestan entre ellas: la telefónica le encarga su obra a Carso y asegura con Inbursa, y el banco le presta a Carso. La familia cobra sobre todo [[dividendos|dividendos]] de la telefónica, y con las [[recompras|recompras]] de acciones su parte de América Móvil sube de 60% a 70%."
+  "Las empresas se compran y se prestan entre ellas: la telefónica le encarga su obra a Carso y asegura con Inbursa, y el banco le presta a Carso. La familia cobra sobre todo [[dividendos|dividendos]] de la telefónica, y las [[recompras|recompras]] de acciones le suben su parte de América Móvil, porque quedan menos acciones en circulación."
  ],
  "medidas": {
   "salarios_pct_bruto": null,

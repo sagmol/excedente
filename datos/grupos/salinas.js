@@ -102,7 +102,7 @@
    },
    {
     "t": "La familia recibe por Elektra, y más por recompras que por dividendos.",
-    "d": "Entre 2016 y 2025 Elektra devolvió 28,553 millones: 8,803 en dividendos y 19,750 en recompras netas, 77% de su utilidad neta. Las recompras prepararon la salida de bolsa (2025–2026)."
+    "d": "Entre 2016 y 2025 Elektra devolvió 28,553 millones: 8,803 en dividendos y 19,750 en recompras netas, 77% de su utilidad neta. La empresa salió de la bolsa en 2025–2026."
    }
   ],
   "control": {
@@ -207,7 +207,7 @@
     "valor": "19,750",
     "unidad": "millones de pesos en recompras netas, 2016–2025"
    },
-   "destacado": "contra 8,803 de dividendos. Las recompras prepararon la salida de bolsa. Que además subieran la parte de la familia sin que pusiera dinero es hipótesis: falta la serie de su tenencia.",
+   "destacado": "contra 8,803 de dividendos. Con menos acciones en circulación, la parte de la familia subió un poco: de cerca de 74% en 2017 a 74.9% en 2023, con un número parecido de acciones. Después de 2023 no hay cifra.",
    "tabla": {
     "caption": "Canales, 2016–2025, millones de pesos",
     "filas": [
@@ -240,7 +240,7 @@
   "apropiacion": {
    "destacado": "El grupo vive del crédito al consumo popular.",
    "texto": [
-    "Es un comerciante que descubrió que el crédito rinde más que la mercancía. El destino final de las recompras no fue un mercado de accionistas dispersos sino la salida de bolsa: devolverle a la familia el control total."
+    "Es un comerciante que descubrió que el crédito rinde más que la mercancía. Las recompras terminaron en la salida de bolsa. La familia ya tenía el control, con cerca de tres cuartas partes del capital."
    ]
   },
   "huecos": [
@@ -290,7 +290,7 @@
  },
  "canal": {
   "titulo": "Recompras → salida de bolsa",
-  "texto": "Elektra recompró 19,750 millones y pagó 8,803 de dividendos en 2016–2025. Que las recompras subieran la parte de la familia sin que pusiera dinero es hipótesis."
+  "texto": "Elektra recompró 19,750 millones y pagó 8,803 de dividendos en 2016–2025. La parte de la familia subió un poco: de cerca de 74% en 2017 a 74.9% en 2023, el último dato."
  },
  "explicacion": [
   "Muchas familias de ingresos bajos cobran en una tienda Elektra las remesas que les mandan sus parientes desde Estados Unidos. Una parte de ese dinero se queda depositada en Banco Azteca, que está dentro de la misma tienda.",
